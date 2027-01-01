@@ -11,6 +11,7 @@
 
 | 想读什么 | 入口 |
 |---|---|
+| 读第一篇与开源诞生史 | [开源是怎样诞生的](origins/chapter.md) · [编读说明](origins/README.md) · [40 份史料](origins/sources.md) · [20 幅图解](origins/figures) |
 | 读六个代表词条 | [试读本与编读说明](sampler/README.md) · [卷首与八篇导读](sampler/front.md) · [六篇正文与图解](sampler/stories.md) · [史料索引](sampler/sources.md) |
 | 看全书独立评审 | [全书选题独立评审与思想体系优化](research/review/README.md) · [120 题逐条审读](research/review/topics.md) · [新旧对照](research/review/selection.csv) · [Koha 九版复算](research/review/replication.py) |
 | 看全书怎样编排 | [学科体系、核心命题与全书选题规划](research/plan/README.md) · 八篇 120 题，含 24 个四页专题 · [三条主线对照表](research/plan/lenses.md) · [词条交叉索引](research/plan/crosswalk.csv) |
