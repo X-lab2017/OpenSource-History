@@ -1,0 +1,11 @@
+filter,min_versions,signatures,test_alone
+all,1,480,237
+all,2,210,61
+all,3,134,27
+all,5,60,8
+all,9,15,0
+multiword,1,445,210
+multiword,2,208,59
+multiword,3,134,27
+multiword,5,60,8
+multiword,9,15,0

@@ -11,6 +11,7 @@
 
 | 想读什么 | 入口 |
 |---|---|
+| 看全书独立评审 | [全书选题独立评审与思想体系优化](research/review/README.md) · [120 题逐条审读](research/review/topics.md) · [新旧对照](research/review/selection.csv) · [Koha 九版复算](research/review/replication.py) |
 | 看全书怎样编排 | [学科体系、核心命题与全书选题规划](research/plan/README.md) · 八篇 120 题，含 24 个四页专题 · [三条主线对照表](research/plan/lenses.md) · [词条交叉索引](research/plan/crosswalk.csv) |
 | 按时间看全局 | [全球开源发展史与思想史联合年表](timeline/README.md) · 1949—2026，八个时期，180 条记录 |
 | 先读一篇简史 | [八段历史](research/ideas/periods.md) · 同一时期的技术、制度与思想 |
