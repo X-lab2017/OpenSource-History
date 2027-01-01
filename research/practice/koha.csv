@@ -1,0 +1,10 @@
+﻿version,patch,test,both,patch_only,test_only,union,sponsor_rows,next_list,next_patch,multi_test_only,multi_union,url,blob
+18.05.00,69,80,40,29,40,109,7,13,0,36,105,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_18_05_00.md,32d962863a83a47ef7c1030aecfe2052e86a6b4d
+19.05.00,71,99,47,24,52,123,17,22,7,50,121,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_19_05_00.md,3a5061c82d7a8a4c555d7e728a91511cebe66f18
+20.05.00,79,101,48,31,53,132,34,15,3,53,132,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_20_05_00.md,ac2de194fe70240ba28048010f02652ecaf64f2e
+21.05.00,67,82,41,26,41,108,15,13,3,39,106,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_21_05_00.md,e325a7c362dc62edd095e8a01e215318472748ed
+22.05.00,64,70,32,32,38,102,17,13,2,33,97,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_22_05_00.md,b4e0ac8f9075935ea77d4e1f2968184091b01e74
+23.05.00,65,81,39,26,42,107,19,18,2,37,102,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_23_05_00.md,b9bf77f0810aa452eed34ee675c114611087e427
+24.05.00,68,96,38,30,58,126,28,21,8,57,125,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_24_05_00.md,b38ee3c2849172bfe2798e9e5a6a16dfad4b8f3e
+25.05.00,75,89,42,33,47,122,21,16,2,45,120,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_25_05_00.md,733f97eb01bd93ca2b28bd3ef6052290ed09b1ca
+26.05.00,84,109,41,43,68,152,26,,,60,136,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_26_05_00.md,3eea24a3a56aab81c7348a3977308b3c2d51687a
