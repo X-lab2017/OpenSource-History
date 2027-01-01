@@ -1,0 +1,848 @@
+﻿起点,关系,终点,说明
+https://en.wikipedia.org/wiki/EDSAC,相关百科主题,N001,剑桥大学的程序图书馆
+N001,补充史料,https://www.cl.cam.ac.uk/relics/elog.html,剑桥计算机实验室工作日志
+N001,重点学科,计算机科学,剑桥大学的程序图书馆
+N001,思想线索,更高的起点,能带走一段程序，下一位研究者就有机会换一道题。
+V001,前版关联,N001,纸带架上的 EDSAC
+V002,前版关联,N001,一本教人组装程序的书
+T001,前版引用年表,N001,供比照前版论题，未必覆盖新写的情节
+T002,前版引用年表,N001,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/A-0_System,相关百科主题,N002,格蕾丝·霍珀与 A-2
+N002,补充史料,https://cse.umn.edu/cbi/interfaces-vol-6-2025,巴贝奇研究所的早期软件史研究
+N002,重点学科,创新研究,格蕾丝·霍珀与 A-2
+N002,思想线索,更多的人,原作者交出做法，用户就可能带着自己的经验回来改进它。
+V003,前版关联,N002,霍珀的程序目录
+T003,前版引用年表,N002,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/SHARE_(computing),相关百科主题,N003,IBM 用户成立 SHARE
+N003,补充史料,https://archive.computerhistory.org/resources/access/text/2019/02/102785394-05-01-acc.pdf#page=96,SHARE 会议档案与阿默的报告
+N003,重点学科,组织与管理,IBM 用户成立 SHARE
+N003,思想线索,更多的人,先花一点工夫达成约定，各家才敢把一部分开发交给同行。
+V004,前版关联,N003,从用户聚会到程序图书馆
+T004,前版引用年表,N003,供比照前版论题，未必覆盖新写的情节
+T007,前版引用年表,N003,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GM-NAA_I/O,相关百科主题,N004,汽车厂和飞机厂合写操作系统
+N004,补充史料,https://softwarepreservation.computerhistory.org/os/gm.html,帕特里克回忆两家公司的分工
+N004,重点学科,经济学,汽车厂和飞机厂合写操作系统
+N004,思想线索,更高的起点,竞争压力各不相同的企业，也能合作解决一类共同的难题。
+V005,前版关联,N004,两家公司合写调度系统
+T005,前版引用年表,N004,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/DECUS,相关百科主题,N005,DECUS 与程序交换
+N005,补充史料,https://www.computerhistory.org/pdp-1/decus/,计算机历史博物馆的 DECUS 档案
+N005,重点学科,组织与管理,DECUS 与程序交换
+N005,思想线索,更多的人,把收集和寄送变成一份常设工作，分享才不会随着散会而结束。
+V004,前版关联,N005,从用户聚会到程序图书馆
+T004,前版引用年表,N005,供比照前版论题，未必覆盖新写的情节
+T007,前版引用年表,N005,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Spacewar!,相关百科主题,N006,《太空大战》与黑客文化
+N006,补充史料,https://www.computerhistory.org/pdp-1/3a91d3aec2d1221f2457172d3955cfc1/,博物馆藏星图源码与不同游戏版本
+N006,重点学科,社会学与人类学,《太空大战》与黑客文化
+N006,思想线索,更多的可能,别人能接手的作品，也给兴趣各异的人留下了创造的位置。
+https://en.wikipedia.org/wiki/Dartmouth_Time_Sharing_System,相关百科主题,N007,分时计算与 BASIC
+N007,补充史料,https://www.dartmouth.edu/basicfifty/basic.html,达特茅斯学院的 BASIC 校史
+N007,重点学科,教育与传播,分时计算与 BASIC
+N007,思想线索,更多的人,机器轮流分给每人一点时间，初学者就能当场改错、再试一次。
+V007,前版关联,N007,达特茅斯的两台终端
+T008,前版引用年表,N007,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Software_crisis,相关百科主题,N008,软件危机与软件工程
+N008,补充史料,https://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF#page=79,北约软件工程会议报告第 8.2 节
+N008,重点学科,软件工程,软件危机与软件工程
+N008,思想线索,更多的可能,当程序可以像零件一样供应，谁来生产、谁来付钱就成了新问题。
+V008,前版关联,N008,麦克罗伊的软件部件目录
+T009,前版引用年表,N008,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Request_for_Comments,相关百科主题,N009,阿帕网与征求意见书
+N009,补充史料,https://www.rfc-editor.org/rfc/rfc3.html,克罗克等人的 RFC 3 原文
+N009,重点学科,教育与传播,阿帕网与征求意见书
+N009,思想线索,更多的人,草稿发得早，远处的同行才来得及影响最后的设计。
+V009,前版关联,N009,RFC 草稿传统
+T010,前版引用年表,N009,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/History_of_software,相关百科主题,N010,IBM 把软件单独计价
+N010,补充史料,https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf#page=1,IBM 1969 年计价公告
+N010,重点学科,经济学,IBM 把软件单独计价
+N010,思想线索,更多的可能,软件有了自己的价格，付过钱以后能不能改，还要另看约定。
+V010,前版关联,N010,IBM 拆分计价
+T011,前版引用年表,N010,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/History_of_Unix,相关百科主题,N011,贝尔实验室与 UNIX
+N011,补充史料,https://pdos.csail.mit.edu/6.828/2009/readings/ritchie79evolution.html,里奇回忆 UNIX 的早期演进
+N011,重点学科,计算机科学,贝尔实验室与 UNIX
+N011,思想线索,更多的可能,一组能自由组合的小工具，让使用者也可以设计工作流程。
+V011,前版关联,N011,UNIX 走出实验室
+V012,前版关联,N011,信息隐藏
+T012,前版引用年表,N011,供比照前版论题，未必覆盖新写的情节
+T014,前版引用年表,N011,供比照前版论题，未必覆盖新写的情节
+T013,前版引用年表,N011,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/C_(programming_language),相关百科主题,N012,C 语言让 UNIX 走得更远
+N012,补充史料,https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html,里奇《C 语言的发展》
+N012,重点学科,计算机科学,C 语言让 UNIX 走得更远
+N012,思想线索,更高的起点,收到源码的人能省下多少工夫，也取决于代码和原机器绑得有多紧。
+V011,前版关联,N012,UNIX 走出实验室
+T012,前版引用年表,N012,供比照前版论题，未必覆盖新写的情节
+T014,前版引用年表,N012,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/SPICE,相关百科主题,N013,伯克利的电路模拟器 SPICE
+N013,补充史料,https://engineering.berkeley.edu/timeline/integrated-circuits/,伯克利工程学院的集成电路史
+N013,重点学科,科学技术与社会,伯克利的电路模拟器 SPICE
+N013,思想线索,更高的起点,把检验设计的工具交出去，同行就能同时改进设计和检验的方法。
+V013,前版关联,N013,伯克利的电路模拟程序 SPICE
+https://en.wikipedia.org/wiki/Homebrew_Computer_Club,相关百科主题,N014,家酿计算机俱乐部
+N014,补充史料,https://computerhistory.org/blog/the-homebrew-computer-club-2013-reunion/,计算机历史博物馆的俱乐部回顾
+N014,重点学科,社会学与人类学,家酿计算机俱乐部
+N014,思想线索,更多的人,在电脑商店尚不普遍的年代，邻近的爱好者就是彼此的技术支持。
+V014,前版关联,N014,从俱乐部通讯到新闻组
+T015,前版引用年表,N014,供比照前版论题，未必覆盖新写的情节
+T020,前版引用年表,N014,供比照前版论题，未必覆盖新写的情节
+T021,前版引用年表,N014,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open_Letter_to_Hobbyists,相关百科主题,N015,比尔·盖茨致爱好者的公开信
+N015,补充史料,https://archive.computerhistory.org/resources/access/text/2015/02/102740021-05-12-acc.pdf#page=2,盖茨的公开信影印件
+N015,重点学科,经济学,比尔·盖茨致爱好者的公开信
+N015,思想线索,更多的人,一份程序可以很便宜地复制，写出第一份的代价依然要有人承担。
+V016,前版关联,N015,盖茨致爱好者的公开信
+T017,前版引用年表,N015,供比照前版论题，未必覆盖新写的情节
+T022,前版引用年表,N015,供比照前版论题，未必覆盖新写的情节
+"https://en.wikipedia.org/wiki/Lions%27_Commentary_on_UNIX_6th_Edition,_with_Source_Code",相关百科主题,N016,澳大利亚的 UNIX 课堂
+N016,补充史料,https://www.unsw.edu.au/news/2024/07/the-life-and-times-of-professor-john-lions,新南威尔士大学纪念莱昂斯
+N016,重点学科,教育与传播,澳大利亚的 UNIX 课堂
+N016,思想线索,更高的起点,读者有机会逐行核对老师的判断，却未必有权把教材继续传下去。
+V017,前版关联,N016,莱昂斯的 UNIX 课堂
+T018,前版引用年表,N016,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Berkeley_Software_Distribution,相关百科主题,N017,两张标签与伯克利 BSD
+N017,补充史料,https://www.tuhs.org/cgi-bin/utree.pl?file=1BSD/TAPE,UNIX 档案馆的 1BSD 磁带标签
+N017,重点学科,法学,两张标签与伯克利 BSD
+N017,思想线索,更高的起点,接过一份改进，可能还得先向另一家机构取得原系统的许可。
+V018,前版关联,N017,伯克利的磁带
+T019,前版引用年表,N017,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Usenet,相关百科主题,N018,电话线上的 Usenet
+N018,补充史料,https://www.today.duke.edu/2010/05/usenet.html,杜克大学回顾校园新闻组
+N018,重点学科,教育与传播,电话线上的 Usenet
+N018,思想线索,更多的人,公开讨论让一次答疑有机会帮到许多遇见相同难题的人。
+V014,前版关联,N018,从俱乐部通讯到新闻组
+T015,前版引用年表,N018,供比照前版论题，未必覆盖新写的情节
+T020,前版引用年表,N018,供比照前版论题，未必覆盖新写的情节
+T021,前版引用年表,N018,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Software_copyright,相关百科主题,N019,计算机程序写入美国版权法
+N019,补充史料,https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg3015.pdf#page=14,美国第 96-517 号公法第 10 节
+N019,重点学科,法学,计算机程序写入美国版权法
+N019,思想线索,更多的可能,运行所必需的复制，与把改写版交给公众，需要分别讨论。
+V016,前版关联,N019,盖茨致爱好者的公开信
+T017,前版引用年表,N019,供比照前版论题，未必覆盖新写的情节
+T022,前版引用年表,N019,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/TeX,相关百科主题,N020,高德纳和排版系统 TeX
+N020,补充史料,https://www-cs.stanford.edu/~knuth/programs/tex.web,斯坦福大学存档的 TeX82 程序
+N020,重点学科,教育与传播,高德纳和排版系统 TeX
+N020,思想线索,更高的起点,源码留下了指令，解释保住了原作者作出取舍的理由。
+V020,前版关联,N020,一份程序，两种读法
+T026,前版引用年表,N020,供比照前版论题，未必覆盖新写的情节
+T023,前版引用年表,N020,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/History_of_free_and_open-source_software,相关百科主题,N021,IBM 收紧源码供应
+N021,补充史料,https://www.landley.net/history/mirror/ibm/oco.html,IBM 第 283-016 号公告
+N021,重点学科,经济学,IBM 收紧源码供应
+N021,思想线索,更多的可能,软件单独计价与停止供应源码，是两次不同的变化。
+https://en.wikipedia.org/wiki/GNU_Project,相关百科主题,N022,斯托曼发起 GNU 计划
+N022,补充史料,https://www.gnu.org/doc/Press-use/fsfs3-hardcover.pdf#page=38,斯托曼《GNU 最初的公告》
+N022,重点学科,组织与管理,斯托曼发起 GNU 计划
+N022,思想线索,更多的人,把缺少的部件逐项列出来，远方的同伴才知道该从哪里动手。
+V019,前版关联,N022,GNU 招募信
+T024,前版引用年表,N022,供比照前版论题，未必覆盖新写的情节
+T025,前版引用年表,N022,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_Emacs,相关百科主题,N023,GNU Emacs 的磁带
+N023,补充史料,https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=26,斯托曼回忆编辑器与邮购磁带
+N023,重点学科,经济学,GNU Emacs 的磁带
+N023,思想线索,更多的人,同一套自由软件，有人上网取走，有人花钱请作者寄来。
+V022,前版关联,N023,有价的磁带
+T029,前版引用年表,N023,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_Manifesto,相关百科主题,N024,《GNU 宣言》
+N024,补充史料,https://www.gnu.org/philosophy/fsfs2/scrap1.pdf#page=47,《GNU 宣言》对报酬问题的回答
+N024,重点学科,社会学与人类学,《GNU 宣言》
+N024,思想线索,更多的可能,谁来支付开发费，和收件人能不能再给朋友一份，可以分开谈。
+V021,前版关联,N024,《GNU 宣言》
+T028,前版引用年表,N024,供比照前版论题，未必覆盖新写的情节
+T027,前版引用年表,N024,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Free_Software_Foundation,相关百科主题,N025,自由软件基金会成立
+N025,补充史料,https://www.fsf.org/history/,自由软件基金会大事记
+N025,重点学科,组织与管理,自由软件基金会成立
+N025,思想线索,更高的起点,一位程序员发出的邀请，有了一个可以长期履行承诺的组织。
+V023,前版关联,N025,自由软件基金会
+T030,前版引用年表,N025,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/The_Free_Software_Definition,相关百科主题,N026,自由软件的早期定义
+N026,补充史料,https://www.fsf.org/history/,基金会回顾自由软件定义的演变
+N026,重点学科,法学,自由软件的早期定义
+N026,思想线索,更多的可能,要判断程序给了人多少自由，可以从收到副本的那个人问起。
+V024,前版关联,N026,自由软件的早期定义
+T031,前版引用年表,N026,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_Compiler_Collection,相关百科主题,N027,GCC 编译器问世
+N027,补充史料,https://gcc.gnu.org/releases.html,GCC 早期发布记录
+N027,重点学科,计算机科学,GCC 编译器问世
+N027,思想线索,更高的起点,工具本身也能自由取得，更多人才有条件检验自己的修改。
+V026,前版关联,N027,编译器与教学系统
+T032,前版引用年表,N027,供比照前版论题，未必覆盖新写的情节
+T033,前版引用年表,N027,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Minix,相关百科主题,N028,写进教科书的 MINIX
+N028,补充史料,https://mirror.math.princeton.edu/pub/unixarchive/Documentation/AUUGN/AUUGN-V08.6.pdf#page=28,塔嫩鲍姆 1987 年 MINIX 介绍
+N028,重点学科,教育与传播,写进教科书的 MINIX
+N028,思想线索,更高的起点,学生能把书上的原理同运转中的程序逐行对照，才有机会质疑它。
+V026,前版关联,N028,编译器与教学系统
+T032,前版引用年表,N028,供比照前版论题，未必覆盖新写的情节
+T033,前版引用年表,N028,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/X_Window_System,相关百科主题,N029,X 窗口系统的共同账单
+N029,补充史料,https://www.x.org/XConsortium/,X 联盟组织沿革
+N029,重点学科,经济学,X 窗口系统的共同账单
+N029,思想线索,更多的人,厂商可以各卖自己的机器，也有理由合出一笔钱维护共同的工具。
+V027,前版关联,N029,X 窗口系统的会费
+T034,前版引用年表,N029,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Copyleft,相关百科主题,N030,GPL 与传下去的自由
+N030,补充史料,https://opensource.org/license/gpl-1.0,GNU GPL 第一版原文
+N030,重点学科,法学,GPL 与传下去的自由
+N030,思想线索,更多的人,把条件写进许可，才有办法替尚未见面的下一位收件人着想。
+V029,前版关联,N030,GPL 与伯克利网络代码
+T036,前版引用年表,N030,供比照前版论题，未必覆盖新写的情节
+T037,前版引用年表,N030,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Berkeley_Software_Distribution,相关百科主题,N031,伯克利的网络代码
+N031,补充史料,https://www.oreilly.com/openbook/opensources/book/kirkmck.html_original,麦库锡《伯克利 UNIX 史》
+N031,重点学科,法学,伯克利的网络代码
+N031,思想线索,更多的可能,给改编者多一种发布选择，也可能让收件人少一份源码保证。
+V029,前版关联,N031,GPL 与伯克利网络代码
+T036,前版引用年表,N031,供比照前版论题，未必覆盖新写的情节
+T037,前版引用年表,N031,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_Hurd,相关百科主题,N032,GNU Hurd 与迟来的内核
+N032,补充史料,https://www.gnu.org/philosophy/fsfs2/scrap1.pdf#page=30,斯托曼回忆 GNU 内核的取舍
+N032,重点学科,软件工程,GNU Hurd 与迟来的内核
+N032,思想线索,更多的可能,先把做好的部件交出去，别的团队就能从未完成的工程中起步。
+https://en.wikipedia.org/wiki/History_of_Python,相关百科主题,N033,Python 走上新闻组
+N033,补充史料,https://docs.python.org/3/faq/general.html#why-was-python-created-in-the-first-place,Python 官方问答中的作者回忆
+N033,重点学科,教育与传播,Python 走上新闻组
+N033,思想线索,更多的人,把工具送进同行讨论的地方，第一批读者就可能成为试用者。
+V031,前版关联,N033,Python 与 Ruby 的第一批读者
+T039,前版引用年表,N033,供比照前版论题，未必覆盖新写的情节
+T050,前版引用年表,N033,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_General_Public_License,相关百科主题,N034,GPL 第二版的源码要求
+N034,补充史料,https://opensource.org/license/gpl-2.0,GPL 第二版第 3 条
+N034,重点学科,法学,GPL 第二版的源码要求
+N034,思想线索,更高的起点,拿到与运行版本对应的源码，才有机会追查眼前的毛病。
+V032,前版关联,N034,与手中版本相符的源码
+T040,前版引用年表,N034,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/History_of_Linux,相关百科主题,N035,托瓦兹发布 Linux
+N035,补充史料,https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01,Linux 0.01 发布说明
+N035,重点学科,创新研究,托瓦兹发布 Linux
+N035,思想线索,更多的人,让别人知道作者手边缺什么，用户恰好拥有的东西就有了用场。
+V033,前版关联,N035,Linux 的两次起步
+T041,前版引用年表,N035,供比照前版论题，未必覆盖新写的情节
+T042,前版引用年表,N035,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Linux_kernel,相关百科主题,N036,Linux 改用 GPL
+N036,补充史料,https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.12,Linux 0.12 发布说明
+N036,重点学科,经济学,Linux 改用 GPL
+N036,思想线索,更多的可能,两拨人分别完成的工作，给第三拨人留下了组装和发行的机会。
+V033,前版关联,N036,Linux 的两次起步
+T041,前版引用年表,N036,供比照前版论题，未必覆盖新写的情节
+T042,前版引用年表,N036,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web,相关百科主题,N037,万维网软件进入公有领域
+N037,补充史料,https://home.cern/science/computing/the-birth-of-the-web/licensing-web,欧洲核子研究中心的授权回顾
+N037,重点学科,政治学与公共政策,万维网软件进入公有领域
+N037,思想线索,更多的人,读网页和发布网页的工具一起交出，读者也就有机会成为出版者。
+V034,前版关联,N037,万维网的两份声明
+T043,前版引用年表,N037,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Debian,相关百科主题,N038,大家一起做 Debian
+N038,补充史料,https://wiki.debian.org/DebianHistory,Debian 项目创立记录
+N038,重点学科,组织与管理,大家一起做 Debian
+N038,思想线索,更多的人,谁来决定一套系统装进哪些软件，本身就是一项值得共享的工作。
+V036,前版关联,N038,Debian 的发行计划
+T045,前版引用年表,N038,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Lua_(programming_language),相关百科主题,N039,巴西工程师的 Lua
+N039,补充史料,https://www.lua.org/versions.html,Lua 团队的版本记录
+N039,重点学科,计算机科学,巴西工程师的 Lua
+N039,思想线索,更多的可能,把改规则的办法留给使用者，工具就能跟着现场的需要一起变。
+V035,前版关联,N039,里约的 Lua
+T044,前版引用年表,N039,供比照前版论题，未必覆盖新写的情节
+T046,前版引用年表,N039,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/FreeBSD,相关百科主题,N040,FreeBSD 重新出发
+N040,补充史料,https://www.freebsd.org/releases/2.0/announce/,FreeBSD 2.0 发布公告
+N040,重点学科,法学,FreeBSD 重新出发
+N040,思想线索,更高的起点,一套来历清楚的代码，能让接手的人有把握继续发布自己的版本。
+V038,前版关联,N040,FreeBSD 重建
+T047,前版引用年表,N040,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Apache_HTTP_Server,相关百科主题,N041,网站管理员合做 Apache
+N041,补充史料,https://httpd.apache.org/ABOUT_APACHE,Apache 服务器项目早期史
+N041,重点学科,软件工程,网站管理员合做 Apache
+N041,思想线索,更高的起点,各自救急的补丁，经过共同挑选和检验，才成了大家敢用的版本。
+V039,前版关联,N041,Apache 的补丁桌
+T048,前版引用年表,N041,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/R_(programming_language),相关百科主题,N042,R 与瑞士来信
+N042,补充史料,https://cloud.r-project.org/doc/html/interface98-paper/paper_2.html,伊哈卡回忆 R 的早期历史
+N042,重点学科,社会学与人类学,R 与瑞士来信
+N042,思想线索,更多的人,一个试用者的建议，可以改变后来所有试用者能拿到的东西。
+V037,前版关联,N042,R 语言和一封来自瑞士的建议
+https://en.wikipedia.org/wiki/Red_Hat,相关百科主题,N043,红帽的 Linux 光盘
+N043,补充史料,https://www.redhat.com/en/about/brand/standards/history,红帽公司创业史
+N043,重点学科,经济学,红帽的 Linux 光盘
+N043,思想线索,更多的可能,顾客肯花钱买一套配好的软件，同时也可以保有复制它的自由。
+V040,前版关联,N043,红帽的两位合伙人
+T049,前版引用年表,N043,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Ruby_(programming_language),相关百科主题,N044,Ruby 的第一批读者
+N044,补充史料,https://archive.ruby-lang.org/ruby-list/6,Ruby 首日邮件档案
+N044,重点学科,教育与传播,Ruby 的第一批读者
+N044,思想线索,更多的人,能用熟悉的语言说明哪里出了错，远方的读者才容易搭上第一句话。
+V031,前版关联,N044,Python 与 Ruby 的第一批读者
+T039,前版引用年表,N044,供比照前版论题，未必覆盖新写的情节
+T050,前版引用年表,N044,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/KDE,相关百科主题,N045,KDE 发出桌面邀请
+N045,补充史料,https://dot.kde.org/2011/10/05/freedom-15-years-party/,KDE 社区回顾最初的邀请
+N045,重点学科,软件工程,KDE 发出桌面邀请
+N045,思想线索,更多的人,照顾普通使用者，有时要请许多互不相识的作者共同改变习惯。
+V041,前版关联,N045,KDE 的桌面邀请
+T051,前版引用年表,N045,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Internet_Standard,相关百科主题,N046,互联网标准的互通考试
+N046,补充史料,https://www.rfc-editor.org/rfc/rfc2026#section-4.1.2,RFC 2026 第 4.1.2 节
+N046,重点学科,科学技术与社会,互联网标准的互通考试
+N046,思想线索,更多的可能,同一份程序运行两次，发现不了两拨人对同一句话的不同理解。
+V042,前版关联,N046,互联网标准的晋级
+T052,前版引用年表,N046,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar,相关百科主题,N047,《大教堂与集市》
+N047,补充史料,https://web.stanford.edu/class/me228/pdf/cathedral-bazaar.pdf#page=12,雷蒙记述收信程序的改造
+N047,重点学科,创新研究,《大教堂与集市》
+N047,思想线索,更多的可能,用户参与得早，连程序原本打算做哪些事，都还有重新商量的余地。
+V043,前版关联,N047,《大教堂与集市》
+T053,前版引用年表,N047,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines,相关百科主题,N048,Debian 的社会契约
+N048,补充史料,https://www.debian.org/social_contract.1.0,Debian《社会契约》第一版
+N048,重点学科,组织与管理,Debian 的社会契约
+N048,思想线索,更高的起点,软件离开原来的发行版，使用者享有的权利也应跟着它走。
+V044,前版关联,N048,Debian 的两份承诺
+T054,前版引用年表,N048,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Netscape_Communications_Corporation,相关百科主题,N049,网景决定公开浏览器
+N049,补充史料,https://www.oreilly.com/openbook/opensources/book/netrev.html,网景团队回忆决策经过
+N049,重点学科,经济学,网景决定公开浏览器
+N049,思想线索,更多的人,企业有时愿意交出独家掌握的代码，换取更多人来拓展市场。
+V045,前版关联,N049,网景与 Mozilla
+T055,前版引用年表,N049,供比照前版论题，未必覆盖新写的情节
+T058,前版引用年表,N049,供比照前版论题，未必覆盖新写的情节
+T083,前版引用年表,N049,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open_Source_Initiative,相关百科主题,N050,开源运动与开源定义
+N050,补充史料,https://opensource.org/about/history-of-the-open-source-initiative,开源促进会沿革
+N050,重点学科,法学,开源运动与开源定义
+N050,思想线索,更高的起点,有了共同的判断依据，陌生项目之间才容易辨认彼此的承诺。
+V046,前版关联,N050,开源的名字与定义
+T056,前版引用年表,N050,供比照前版论题，未必覆盖新写的情节
+T057,前版引用年表,N050,供比照前版论题，未必覆盖新写的情节
+T060,前版引用年表,N050,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Mozilla,相关百科主题,N051,Mozilla 交出第一批源码
+N051,补充史料,https://blog.mozilla.org/blogarchive/blog/2018/03/31/mozilla-turns-twenty/,米切尔·贝克回忆 Mozilla 的诞生
+N051,重点学科,软件工程,Mozilla 交出第一批源码
+N051,思想线索,更高的起点,一次公开发布，往往是清理多年合作关系的结果。
+V045,前版关联,N051,网景与 Mozilla
+T055,前版引用年表,N051,供比照前版论题，未必覆盖新写的情节
+T058,前版引用年表,N051,供比照前版论题，未必覆盖新写的情节
+T083,前版引用年表,N051,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Halloween_documents,相关百科主题,N052,微软的万圣节文件
+N052,补充史料,https://www.catb.org/~esr/halloween/,雷蒙整理的万圣节文件档案
+N052,重点学科,经济学,微软的万圣节文件
+N052,思想线索,更多的可能,同一种协作办法，能给一家企业带来帮手，也会改变对手的算盘。
+https://en.wikipedia.org/wiki/Apache_Software_Foundation,相关百科主题,N053,Apache 软件基金会
+N053,补充史料,https://apache.org/history/,Apache 软件基金会历史
+N053,重点学科,组织与管理,Apache 软件基金会
+N053,思想线索,更高的起点,当许多企业都依赖一件工具，保管它就成了一项专门的工作。
+V048,前版关联,N053,Apache 基金会
+T061,前版引用年表,N053,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Red_Hat,相关百科主题,N054,红帽带着 Linux 上市
+N054,补充史料,https://www.redhat.com/en/about/brand/standards/history,红帽公司沿革
+N054,重点学科,经济学,红帽带着 Linux 上市
+N054,思想线索,更多的可能,一家公司的所有权与一份软件授予用户的权利，可以分开安排。
+V049,前版关联,N054,红帽卖给客户的承诺
+T062,前版引用年表,N054,供比照前版论题，未必覆盖新写的情节
+T072,前版引用年表,N054,供比照前版论题，未必覆盖新写的情节
+T094,前版引用年表,N054,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Red_Flag_Linux,相关百科主题,N055,红旗 Linux 在中国诞生
+N055,补充史料,https://www.ccf.org.cn/Computing_history/Updates/2021-04-28/727170.shtml,中国计算机学会软件藏品回顾
+N055,重点学科,创新研究,红旗 Linux 在中国诞生
+N055,思想线索,更多的人,一个流传很广的系统，仍要有人替本地用户做最后的选择。
+V050,前版关联,N055,中文套件与红旗 Linux
+T063,前版引用年表,N055,供比照前版论题，未必覆盖新写的情节
+T064,前版引用年表,N055,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/SourceForge,相关百科主题,N056,SourceForge 托管软件
+N056,补充史料,https://sourceforge.net/about,SourceForge 项目沿革
+N056,重点学科,组织与管理,SourceForge 托管软件
+N056,思想线索,更多的人,把各家重复搭建的工具共用起来，小团队也能面向公众交付。
+V051,前版关联,N056,SourceForge
+T065,前版引用年表,N056,供比照前版论题，未必覆盖新写的情节
+T066,前版引用年表,N056,供比照前版论题，未必覆盖新写的情节
+T136,前版引用年表,N056,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OpenOffice.org,相关百科主题,N057,办公软件也能开源
+N057,补充史料,https://www.openoffice.org/about_us/accomplishments.html,开放办公项目首年大事记
+N057,重点学科,计算机科学,办公软件也能开源
+N057,思想线索,更多的可能,程序与文件各有一道门，打开后一扇，用户换工具时才带得走作品。
+V059,前版关联,N057,同行生产与企业边界
+T077,前版引用年表,N057,供比照前版论题，未必覆盖新写的情节
+T080,前版引用年表,N057,供比照前版论题，未必覆盖新写的情节
+T085,前版引用年表,N057,供比照前版论题，未必覆盖新写的情节
+T068,前版引用年表,N057,供比照前版论题，未必覆盖新写的情节
+T069,前版引用年表,N057,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Linux_on_IBM_Z,相关百科主题,N058,IBM 押注 Linux
+N058,补充史料,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2000.pdf#page=62,IBM 二〇〇〇年年报
+N058,重点学科,经济学,IBM 押注 Linux
+N058,思想线索,更高的起点,即便无法独占一套系统，企业也有理由为它的普及出钱。
+V059,前版关联,N058,同行生产与企业边界
+T077,前版引用年表,N058,供比照前版论题，未必覆盖新写的情节
+T080,前版引用年表,N058,供比照前版论题，未必覆盖新写的情节
+T085,前版引用年表,N058,供比照前版论题，未必覆盖新写的情节
+T068,前版引用年表,N058,供比照前版论题，未必覆盖新写的情节
+T069,前版引用年表,N058,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Wikipedia,相关百科主题,N059,维基百科让读者改稿
+N059,补充史料,https://wikimediafoundation.org/wikipedia25/,维基媒体基金会周年纪事
+N059,重点学科,教育与传播,维基百科让读者改稿
+N059,思想线索,更多的人,让人看得见一处改动的来历，许多双手才容易接着写同一篇文章。
+V054,前版关联,N059,维基百科与知识共享
+T071,前版引用年表,N059,供比照前版论题，未必覆盖新写的情节
+T078,前版引用年表,N059,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux,相关百科主题,N060,红帽向企业卖什么
+N060,补充史料,https://www.redhat.com/en/about/press-releases/215,红帽高级服务器版发布公告
+N060,重点学科,经济学,红帽向企业卖什么
+N060,思想线索,更高的起点,改软件的自由可以人人都有，替客户长期照料一个版本却要花钱。
+V049,前版关联,N060,红帽卖给客户的承诺
+T062,前版引用年表,N060,供比照前版论题，未必覆盖新写的情节
+T072,前版引用年表,N060,供比照前版论题，未必覆盖新写的情节
+T094,前版引用年表,N060,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Internationalization_and_localization,相关百科主题,N061,南非人给浏览器换语言
+N061,补充史料,https://lwn.net/Articles/12919/,南非翻译团队十月通讯
+N061,重点学科,教育与传播,南非人给浏览器换语言
+N061,思想线索,更多的人,一份翻译可以随软件跨过好几种系统，把母语读者带进来。
+V058,前版关联,N061,科萨语浏览器
+T076,前版引用年表,N061,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/SCO–Linux_disputes,相关百科主题,N062,SCO 起诉 IBM
+N062,补充史料,https://www.sec.gov/Archives/edgar/data/1102542/000110465906004452/a06-2250_110k.htm,SCO 向美国证券监管部门提交的年报
+N062,重点学科,法学,SCO 起诉 IBM
+N062,思想线索,更高的起点,一套软件经手的人越多，后来者越需要留下每项贡献的出处。
+https://en.wikipedia.org/wiki/Ubuntu,相关百科主题,N063,Ubuntu 另做发行版
+N063,补充史料,https://lists.ubuntu.com/archives/ubuntu-announce/2004-October/000003.html,Ubuntu 首版发布邮件
+N063,重点学科,组织与管理,Ubuntu 另做发行版
+N063,思想线索,更多的可能,把同一批软件重新挑选、安排交付时间，也能办出不同的发行版。
+V061,前版关联,N063,Ubuntu 的发行日历
+T082,前版引用年表,N063,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Firefox,相关百科主题,N064,火狐浏览器正式问世
+N064,补充史料,https://blog.mozilla.org/press/2004/11/mozilla-foundation-releases-the-highly-anticipated-mozilla-firefox-1-0-web-browser/,Mozilla 火狐首版公告
+N064,重点学科,创新研究,火狐浏览器正式问世
+N064,思想线索,更多的可能,开源给开发者的选择，经过多年的维护，才成了用户手里的选择。
+V045,前版关联,N064,网景与 Mozilla
+T055,前版引用年表,N064,供比照前版论题，未必覆盖新写的情节
+T058,前版引用年表,N064,供比照前版论题，未必覆盖新写的情节
+T083,前版引用年表,N064,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Git,相关百科主题,N065,托瓦兹写出 Git
+N065,补充史料,https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html,Git 官方简史
+N065,重点学科,软件工程,托瓦兹写出 Git
+N065,思想线索,更多的可能,各自保管一份完整的历史，人们才更容易放心地分头试验。
+V064,前版关联,N065,Git 与维护权的交接
+T087,前版引用年表,N065,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/WenQuanYi,相关百科主题,N066,文泉驿把汉字分给大家画
+N066,补充史料,https://wenq.org/legacy/index.cgi?action=browse&id=ReleaseSchedule&revision=2,文泉驿当年发布计划
+N066,重点学科,教育与传播,文泉驿把汉字分给大家画
+N066,思想线索,更多的人,把任务分到一个字那么小，就能请来懂字形的普通读者。
+V066,前版关联,N066,文泉驿的字与字号
+T090,前版引用年表,N066,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/KITE_Kerala,相关百科主题,N067,喀拉拉邦的校园 Linux
+N067,补充史料,https://spb.kerala.gov.in/sites/default/files/2021-02/KDR_02_21.pdf#page=44,喀拉拉邦发展报告
+N067,重点学科,教育与传播,喀拉拉邦的校园 Linux
+N067,思想线索,更高的起点,会操作一套软件的人，还得把教别人操作的办法传下去。
+V067,前版关联,N067,喀拉拉邦的教师手册
+T091,前版引用年表,N067,供比照前版论题，未必覆盖新写的情节
+T092,前版引用年表,N067,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OpenJDK,相关百科主题,N068,Java 走向开源
+N068,补充史料,https://wiki.openjdk.org/spaces/flyingpdf/pdfpageexport.action?pageId=16318506#page=1,OpenJDK 开发史料
+N068,重点学科,计算机科学,Java 走向开源
+N068,思想线索,更多的可能,能用一门语言表达想法，和能改造这门语言的工具，隔着一层许可。
+https://en.wikipedia.org/wiki/Linux_Foundation,相关百科主题,N069,Linux 基金会成立
+N069,补充史料,https://www.linuxfoundation.org/blog/how-does-the-linux-foundation-work-and-what-does-it-do,Linux 基金会机构史
+N069,重点学科,组织与管理,Linux 基金会成立
+N069,思想线索,更高的起点,许多企业要靠同一套技术谋生，出资维护它便有了共同的理由。
+V069,前版关联,N069,Linux 基金会的合并起点
+T096,前版引用年表,N069,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Adoption_of_free_and_open-source_software_by_public_institutions,相关百科主题,N070,巴西政府设立公共软件门户
+N070,补充史料,https://www.gov.br/governodigital/pt-br/plataformas-e-servicos-digitais/software-publico/sobre,巴西数字政府门户沿革
+N070,重点学科,政治学与公共政策,巴西政府设立公共软件门户
+N070,思想线索,更高的起点,公共资金付过一次开发费，还能给多少地方省下同一笔开销？
+V068,前版关联,N070,政府软件怎样跨部门流通
+T095,前版引用年表,N070,供比照前版论题，未必覆盖新写的情节
+T097,前版引用年表,N070,供比照前版论题，未必覆盖新写的情节
+T102,前版引用年表,N070,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_General_Public_License,相关百科主题,N071,GPL 第三版与设备里的锁
+N071,补充史料,https://opensource.org/license/gpl-3.0,GNU GPL 第三版第六条
+N071,重点学科,法学,GPL 第三版与设备里的锁
+N071,思想线索,更多的可能,有权修改软件，还得有办法让自己的设备运行改好的版本。
+V070,前版关联,N071,设备与远程服务
+T098,前版引用年表,N071,供比照前版论题，未必覆盖新写的情节
+T101,前版引用年表,N071,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License,相关百科主题,N072,网络服务与 AGPL
+N072,补充史料,https://opensource.org/license/agpl-3.0,GNU AGPL 第三版第十三条
+N072,重点学科,法学,网络服务与 AGPL
+N072,思想线索,更多的人,程序运行的地方变了，许可也得重新辨认谁是软件的使用者。
+V070,前版关联,N072,设备与远程服务
+T098,前版引用年表,N072,供比照前版论题，未必覆盖新写的情节
+T101,前版引用年表,N072,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Ushahidi,相关百科主题,N073,肯尼亚的目击者地图
+N073,补充史料,https://www.ushahidi.com/about/blog/our-efforts-in-response-to-haitis-earthquake,海地震后行动记录
+N073,重点学科,科学技术与社会,肯尼亚的目击者地图
+N073,思想线索,更多的人,可以跨海带走的是绘图工具，读懂一条求助还得靠当地知识。
+V074,前版关联,N073,从肯尼亚到海地的地图
+T104,前版引用年表,N073,供比照前版论题，未必覆盖新写的情节
+T107,前版引用年表,N073,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/GitHub,相关百科主题,N074,GitHub 向公众开放
+N074,补充史料,https://github.blog/news-insights/the-library/we-launched/,GitHub 上线公告
+N074,重点学科,社会学与人类学,GitHub 向公众开放
+N074,思想线索,更多的人,工具让人能够分开工作，网站让各走各路的人又能找到彼此。
+V075,前版关联,N074,GitHub 的公开记录
+T105,前版引用年表,N074,供比照前版论题，未必覆盖新写的情节
+T114,前版引用年表,N074,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Chromium_(web_browser),相关百科主题,N075,谷歌开源 Chromium
+N075,补充史料,https://developers.googleblog.com/google-chrome-chromium-and-v8-launch-today/,谷歌开发者发布公告
+N075,重点学科,创新研究,谷歌开源 Chromium
+N075,思想线索,更多的可能,后来者可以从同一份源码起步，却不必把产品做成同一个样子。
+https://en.wikipedia.org/wiki/Android_(operating_system),相关百科主题,N076,安卓把 Linux 带进口袋
+N076,补充史料,https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html,安卓团队源码发布公告
+N076,重点学科,计算机科学,安卓把 Linux 带进口袋
+N076,思想线索,更高的起点,平台可以共同开发，消费者买到的整部手机仍由许多选择拼成。
+V076,前版关联,N076,Android 离一部手机有多远
+T106,前版引用年表,N076,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Sun_Microsystems,相关百科主题,N077,甲骨文收购太阳微系统
+N077,补充史料,https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1,甲骨文收购问答
+N077,重点学科,组织与管理,甲骨文收购太阳微系统
+N077,思想线索,更多的可能,源码可以留在千万人手中，影响开发方向的资源却可能集中易手。
+https://en.wikipedia.org/wiki/RISC-V,相关百科主题,N078,伯克利启动 RISC-V
+N078,补充史料,https://riscv.org/blog/14-years-of-risc-v-a-journey-of-innovation-and-firsts/,RISC-V 国际组织回顾
+N078,重点学科,计算机科学,伯克利启动 RISC-V
+N078,思想线索,更多的可能,一套共用的指令让不同设计能够相遇，具体图纸仍有各自的主人。
+V078,前版关联,N078,从 RISC-V 指令到硬件图纸
+T108,前版引用年表,N078,供比照前版论题，未必覆盖新写的情节
+T111,前版引用年表,N078,供比照前版论题，未必覆盖新写的情节
+T112,前版引用年表,N078,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OpenStack,相关百科主题,N079,合建云平台 OpenStack
+N079,补充史料,https://docs.openstack.org/project-team-guide/introduction.html,OpenStack 项目史
+N079,重点学科,组织与管理,合建云平台 OpenStack
+N079,思想线索,更高的起点,把各自最拿手的部分接起来，第三方就多了自行建造的选择。
+V079,前版关联,N079,OpenStack 与 LibreOffice
+T109,前版引用年表,N079,供比照前版论题，未必覆盖新写的情节
+T110,前版引用年表,N079,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/LibreOffice,相关百科主题,N080,新分支 LibreOffice
+N080,补充史料,https://listarchives.documentfoundation.org/www/announce/msg00000.html,文档基金会发起公告
+N080,重点学科,组织与管理,新分支 LibreOffice
+N080,思想线索,更多的可能,另起一支可以沿用前人的代码，用户的信任要靠自己赢得。
+V079,前版关联,N080,OpenStack 与 LibreOffice
+T109,前版引用年表,N080,供比照前版论题，未必覆盖新写的情节
+T110,前版引用年表,N080,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/CERN_Open_Hardware_Licence,相关百科主题,N081,欧洲核子研究中心开放硬件
+N081,补充史料,https://home.cern/cern-launches-open-hardware-initiative/,欧洲核子研究中心硬件公告
+N081,重点学科,科学技术与社会,欧洲核子研究中心开放硬件
+N081,思想线索,更高的起点,把软件共享的经验带进实验室，先要说清哪一份图纸足以供人制造。
+V078,前版关联,N081,从 RISC-V 指令到硬件图纸
+T108,前版引用年表,N081,供比照前版论题，未必覆盖新写的情节
+T111,前版引用年表,N081,供比照前版论题，未必覆盖新写的情节
+T112,前版引用年表,N081,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Microsoft_and_open_source,相关百科主题,N082,微软成立开放技术公司
+N082,补充史料,https://news.microsoft.com/source/asia/2016/01/25/%E5%BC%80%E6%94%BE%E8%83%B8%E6%80%80%EF%BC%8C%E8%AE%A9%E5%BE%AE%E8%BD%AF%E4%B8%8E%E6%97%B6%E4%BF%B1%E8%BF%9B/?lang=zh-hans,微软回顾开放技术公司沿革
+N082,重点学科,经济学,微软成立开放技术公司
+N082,思想线索,更多的可能,用户同时采用多家产品，能让竞争对手之间的合作变得有利可图。
+https://en.wikipedia.org/wiki/Docker_(software),相关百科主题,N083,Docker 把运行环境一起带走
+N083,补充史料,https://www.docker.com/blog/docker-nine-years-young/,Docker 团队回顾首次演示
+N083,重点学科,软件工程,Docker 把运行环境一起带走
+N083,思想线索,更高的起点,交给别人一份程序时，连同它赖以运行的条件也值得留下。
+V080,前版关联,N083,清单、容器与设计说明
+T113,前版引用年表,N083,供比照前版论题，未必覆盖新写的情节
+T115,前版引用年表,N083,供比照前版论题，未必覆盖新写的情节
+T117,前版引用年表,N083,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Ubuntu_Kylin,相关百科主题,N084,优麒麟与中国用户的桌面
+N084,补充史料,https://ubuntu.com/blog/canonical-and-chinese-standards-body-announce-ubuntu-collaboration,中英团队合作公告
+N084,重点学科,创新研究,优麒麟与中国用户的桌面
+N084,思想线索,更多的人,今天的使用者能带出下一批创造者，创新才有机会一代代传下去。
+V082,前版关联,N084,优麒麟与中文用户的日历
+T118,前版引用年表,N084,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Heartbleed,相关百科主题,N085,“心脏出血”与 OpenSSL
+N085,补充史料,https://www.linuxfoundation.org/press/press-release/the-linux-foundations-core-infrastructure-initiative-announces-new-backers-first-projects-to-receive-support-and-advisory-board-members,Linux 基金会首批资助公告
+N085,重点学科,经济学,“心脏出血”与 OpenSSL
+N085,思想线索,更多的人,一项工具越是人人离不开，越值得追问谁有时间照料它。
+V083,前版关联,N085,一次故障之后，谁为维护付费
+T119,前版引用年表,N085,供比照前版论题，未必覆盖新写的情节
+T129,前版引用年表,N085,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Kubernetes,相关百科主题,N086,谷歌公开 Kubernetes
+N086,补充史料,https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/,Kubernetes 社区十年回顾
+N086,重点学科,组织与管理,谷歌公开 Kubernetes
+N086,思想线索,更多的可能,企业把内部难题的解法交出来，也请同行参与决定它的将来。
+V085,前版关联,N086,Kubernetes 的第二次交接
+T121,前版引用年表,N086,供比照前版论题，未必覆盖新写的情节
+T124,前版引用年表,N086,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Microsoft_and_open_source,相关百科主题,N087,微软开放 .NET
+N087,补充史料,https://news.microsoft.com/source/2014/11/12/microsoft-takes-net-open-source-and-cross-platform-adds-new-development-capabilities-with-visual-studio-2015-net-2015-and-visual-studio-online/,微软跨平台开发公告
+N087,重点学科,经济学,微软开放 .NET
+N087,思想线索,更多的可能,一家企业放宽了工具的使用范围，也扩大了潜在用户群。
+https://en.wikipedia.org/wiki/TensorFlow,相关百科主题,N088,谷歌开源 TensorFlow
+N088,补充史料,https://blog.google/innovation-and-ai/products/tensorflow-smarter-machine-learning-for/,皮查伊谈 TensorFlow 发布
+N088,重点学科,计算机科学,谷歌开源 TensorFlow
+N088,思想线索,更高的起点,训练模型的工具可以共用，教给模型的材料仍由各家准备。
+V088,前版关联,N088,三套深度学习框架
+T125,前版引用年表,N088,供比照前版论题，未必覆盖新写的情节
+T130,前版引用年表,N088,供比照前版论题，未必覆盖新写的情节
+T131,前版引用年表,N088,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Npm_left-pad_incident,相关百科主题,N089,消失的 left-pad
+N089,补充史料,https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm.html,npm 对撤包事件的复盘
+N089,重点学科,软件工程,消失的 left-pad
+N089,思想线索,更高的起点,谁都能重写几行代码，但旧程序还要在老地方认出它。
+V089,前版关联,N089,被撤下的 left-pad 软件包
+T127,前版引用年表,N089,供比照前版论题，未必覆盖新写的情节
+T134,前版引用年表,N089,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Software_Heritage,相关百科主题,N090,法国启动软件遗产计划
+N090,补充史料,https://www.softwareheritage.org/software-heritage-faq/,软件遗产计划自述
+N090,重点学科,教育与传播,法国启动软件遗产计划
+N090,思想线索,更高的起点,给旧代码留一份有来历的存档，才有机会复查当年的工作。
+V090,前版关联,N090,Software Heritage
+T128,前版引用年表,N090,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Baidu,相关百科主题,N091,百度的飞桨走出公司
+N091,补充史料,https://cloud.baidu.com/support/news?action=detail&id=100,百度世界大会飞桨报道
+N091,重点学科,创新研究,百度的飞桨走出公司
+N091,思想线索,更高的起点,公开一件反复用过的工具，也让别人接手了长期调试的成果。
+V088,前版关联,N091,三套深度学习框架
+T125,前版引用年表,N091,供比照前版论题，未必覆盖新写的情节
+T130,前版引用年表,N091,供比照前版论题，未必覆盖新写的情节
+T131,前版引用年表,N091,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/PyTorch,相关百科主题,N092,研究者用上 PyTorch
+N092,补充史料,https://engineering.fb.com/2019/01/08/ai-research/ai-2018/,脸书人工智能研究年度回顾
+N092,重点学科,计算机科学,研究者用上 PyTorch
+N092,思想线索,更多的可能,能随时停下来查看和改动，研究者就更容易试出新办法。
+V088,前版关联,N092,三套深度学习框架
+T125,前版引用年表,N092,供比照前版论题，未必覆盖新写的情节
+T130,前版引用年表,N092,供比照前版论题，未必覆盖新写的情节
+T131,前版引用年表,N092,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Microsoft_and_open_source,相关百科主题,N093,微软收购 GitHub
+N093,补充史料,https://github.blog/jp/2018-10-26-github-and-microsoft/,GitHub 宣布收购完成
+N093,重点学科,组织与管理,微软收购 GitHub
+N093,思想线索,更多的可能,分散在全世界的开发者，可以把协作集中在少数网站上。
+https://en.wikipedia.org/wiki/GitHub,相关百科主题,N094,GitHub 推出开发者赞助
+N094,补充史料,https://github.blog/news-insights/product-news/announcing-github-sponsors-a-new-way-to-contribute-to-open-source/,GitHub Sponsors 发布公告
+N094,重点学科,经济学,GitHub 推出开发者赞助
+N094,思想线索,更多的人,使用者能直接资助一个人，维护劳动就多了一种收入来源。
+https://en.wikipedia.org/wiki/Red_Hat,相关百科主题,N095,IBM 收购红帽
+N095,补充史料,https://uk.newsroom.ibm.com/2019-07-09-IBM-Closes-Landmark-Acquisition-of-Red-Hat-for-34-Billion-Defines-Open-Hybrid-Cloud-Future,IBM 收购完成公告
+N095,重点学科,经济学,IBM 收购红帽
+N095,思想线索,更高的起点,代码可以自由取得，靠得住的交付和服务依然有人出钱购买。
+V049,前版关联,N095,红帽卖给客户的承诺
+T062,前版引用年表,N095,供比照前版论题，未必覆盖新写的情节
+T072,前版引用年表,N095,供比照前版论题，未必覆盖新写的情节
+T094,前版引用年表,N095,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open-source_license,相关百科主题,N096,木兰宽松许可证
+N096,补充史料,https://opensource.org/license/MulanPSL-2.0,开源促进会收录的木兰许可原文
+N096,重点学科,法学,木兰宽松许可证
+N096,思想线索,更多的人,一份双语许可，连双方读出不同意思时怎么办也写了进去。
+V095,前版关联,N096,木兰宽松许可证
+T138,前版引用年表,N096,供比照前版论题，未必覆盖新写的情节
+T140,前版引用年表,N096,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OpenAtom_Foundation,相关百科主题,N097,开放原子基金会成立
+N097,补充史料,https://www.openatom.org/about,开放原子基金会简介
+N097,重点学科,组织与管理,开放原子基金会成立
+N097,思想线索,更多的人,把项目交给共同机构，给各方长期商量事情留出了位置。
+V097,前版关联,N097,开放原子与开源鸿蒙
+T141,前版引用年表,N097,供比照前版论题，未必覆盖新写的情节
+T143,前版引用年表,N097,供比照前版论题，未必覆盖新写的情节
+T179,前版引用年表,N097,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open_Source_Security_Foundation,相关百科主题,N098,开源安全基金会
+N098,补充史料,https://openssf.org/press-release/2020/08/03/technology-and-enterprise-leaders-combine-efforts-to-improve-open-source-security/,开源安全基金会成立公告
+N098,重点学科,组织与管理,开源安全基金会
+N098,思想线索,更高的起点,同一个问题在许多项目里出现，就值得合力做一套公用工具。
+V098,前版关联,N098,安全协作与软件清单
+T142,前版引用年表,N098,供比照前版论题，未必覆盖新写的情节
+T148,前版引用年表,N098,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OpenHarmony,相关百科主题,N099,开源鸿蒙的第一版
+N099,补充史料,https://www-file.huawei.com/-/media/corp2020/annual-report/2020-pdf/annual_report_2020_en.pdf?la=en#page=49,华为《2020 年年度报告》第 49 页
+N099,重点学科,软件工程,开源鸿蒙的第一版
+N099,思想线索,更多的可能,公开项目能做什么，得分清开源版本和厂商交付的具体产品。
+V097,前版关联,N099,开放原子与开源鸿蒙
+T141,前版引用年表,N099,供比照前版论题，未必覆盖新写的情节
+T143,前版引用年表,N099,供比照前版论题，未必覆盖新写的情节
+T179,前版引用年表,N099,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Machine_translation,相关百科主题,N100,非洲语言走进机器翻译
+N100,补充史料,https://aclanthology.org/2020.findings-emnlp.195.pdf#page=1,Masakhane 参与式翻译研究
+N100,重点学科,教育与传播,非洲语言走进机器翻译
+N100,思想线索,更多的人,会说这种语言的人，也能决定机器的回答算不算好。
+V100,前版关联,N100,Masakhane 的译文评审
+T145,前版引用年表,N100,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/14th_Five-Year_Plan,相关百科主题,N101,开源写入“十四五”规划
+N101,补充史料,https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/202103/P020210313315693279320.pdf#page=45,中国“十四五”规划纲要
+N101,重点学科,政治学与公共政策,开源写入“十四五”规划
+N101,思想线索,更多的人,公开一份成果以后，还得有组织能把下一轮工作接下来。
+V099,前版关联,N101,两份开源政策，两种政府角色
+T144,前版引用年表,N101,供比照前版论题，未必覆盖新写的情节
+T147,前版引用年表,N101,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Software_Package_Data_Exchange,相关百科主题,N102,SPDX 成为国际标准
+N102,补充史料,https://www.linuxfoundation.org/press/featured/spdx-becomes-internationally-recognized-standard-for-software-bill-of-materials,Linux 基金会发布标准消息
+N102,重点学科,软件工程,SPDX 成为国际标准
+N102,思想线索,更高的起点,软件里装了什么，各家用同一种写法，责任才容易追查。
+V098,前版关联,N102,安全协作与软件清单
+T142,前版引用年表,N102,供比照前版论题，未必覆盖新写的情节
+T148,前版引用年表,N102,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OpenEuler,相关百科主题,N103,开源欧拉捐给基金会
+N103,补充史料,https://www.openeuler.org/zh/news/20221228-summit,开源欧拉社区回顾
+N103,重点学科,组织与管理,开源欧拉捐给基金会
+N103,思想线索,更多的人,代码什么时候公开，项目什么时候交给共同机构，是两件事。
+V096,前版关联,N103,开源欧拉的选票
+T139,前版引用年表,N103,供比照前版论题，未必覆盖新写的情节
+T149,前版引用年表,N103,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open_science,相关百科主题,N104,联合国教科文组织与开放科学
+N104,补充史料,https://www.unesco.org/en/legal-affairs/recommendation-open-science,联合国教科文组织建议书
+N104,重点学科,科学技术与社会,联合国教科文组织与开放科学
+N104,思想线索,更高的起点,有些结论只有把生成它的工具一同交出，旁人才有机会复查。
+V102,前版关联,N104,开放科学的研究材料
+T150,前版引用年表,N104,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/BLOOM_(language_model),相关百科主题,N105,BLOOM 的四十六种语言
+N105,补充史料,https://huggingface.co/bigscience/bloom,BigScience 的 BLOOM 模型卡
+N105,重点学科,科学技术与社会,BLOOM 的四十六种语言
+N105,思想线索,更多的人,一群人可以合力训练模型，却未必同意把所有用途都放开。
+V104,前版关联,N105,BLOOM 的多语言协作
+T153,前版引用年表,N105,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/PyTorch,相关百科主题,N106,PyTorch 交给基金会
+N106,补充史料,https://pytorch.org/blog/pytorchfoundation/,PyTorch 治理安排公告
+N106,重点学科,组织与管理,PyTorch 交给基金会
+N106,思想线索,更多的人,企业有了共同议事的地方，技术判断仍要落到熟悉代码的人身上。
+V106,前版关联,N106,PyTorch 的治理迁移
+T155,前版引用年表,N106,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Sovereign_Tech_Agency,相关百科主题,N107,德国设立主权技术基金
+N107,补充史料,https://www.sovereign.tech/public/files/SovereignTechFund_Evaluation_Report_Pilot_Phase.pdf#page=2,主权技术基金试点评估
+N107,重点学科,政治学与公共政策,德国设立主权技术基金
+N107,思想线索,更高的起点,政府购买软件之外，还可以替许多使用者分担保养的费用。
+V105,前版关联,N107,谁来分担跨国维护费用
+T154,前版引用年表,N107,供比照前版论题，未必覆盖新写的情节
+T174,前版引用年表,N107,供比照前版论题，未必覆盖新写的情节
+T177,前版引用年表,N107,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/ChatGPT,相关百科主题,N108,ChatGPT 的对话框
+N108,补充史料,https://openai.com/index/chatgpt/,OpenAI 发布 ChatGPT
+N108,重点学科,教育与传播,ChatGPT 的对话框
+N108,思想线索,更多的人,使用一项技术变得很容易时，独立研究它仍可能很难。
+https://en.wikipedia.org/wiki/EleutherAI,相关百科主题,N109,Pythia 的训练存档
+N109,补充史料,https://proceedings.mlr.press/v202/biderman23a.html,比德曼等人发表的 Pythia 论文
+N109,重点学科,科学技术与社会,Pythia 的训练存档
+N109,思想线索,更高的起点,留下成长记录，别人就能研究一种本领究竟是怎样长出来的。
+V111,前版关联,N109,Pythia 与 OLMo 的训练记录
+T161,前版引用年表,N109,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Llama_(language_model),相关百科主题,N110,Llama 2 算开源吗？
+N110,补充史料,https://opensource.org/blog/metas-llama-2-license-is-not-open-source,开源促进会对 Llama 2 的评论
+N110,重点学科,法学,Llama 2 算开源吗？
+N110,思想线索,更多的可能,下载得到权重，和人人享有同样的使用自由，还隔着一份许可。
+V110,前版关联,N110,Llama 2 的名称之争
+T158,前版引用年表,N110,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/OLMo_%28language_model%29,相关百科主题,N111,OLMo 公开训练材料
+N111,补充史料,https://allenai.org/blog/olmo-open-language-model-87ccfc95f580,艾伦人工智能研究所发布说明
+N111,重点学科,科学技术与社会,OLMo 公开训练材料
+N111,思想线索,更高的起点,把原料和步骤一起留下，后来者才有条件追查差别从哪里来。
+V111,前版关联,N111,Pythia 与 OLMo 的训练记录
+T161,前版引用年表,N111,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Valkey,相关百科主题,N112,Redis 与 Valkey
+N112,补充史料,https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community,Linux 基金会宣布成立 Valkey
+N112,重点学科,法学,Redis 与 Valkey
+N112,思想线索,更多的可能,老版本留下的权利，能让意见不同的人从共同的起点再出发。
+V113,前版关联,N112,Redis 与 Valkey
+T162,前版引用年表,N112,供比照前版论题，未必覆盖新写的情节
+T163,前版引用年表,N112,供比照前版论题，未必覆盖新写的情节
+T172,前版引用年表,N112,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/AI_agent_benchmark,相关百科主题,N113,SWE-bench 给模型出题
+N113,补充史料,https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html,SWE-bench 原始论文
+N113,重点学科,软件工程,SWE-bench 给模型出题
+N113,思想线索,更高的起点,开源社区留下的工作记录，成了检验新工具的一批真实考题。
+V114,前版关联,N113,SWE-bench 的试题从何而来
+T165,前版引用年表,N113,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open-source_artificial_intelligence,相关百科主题,N114,《开源人工智能定义》
+N114,补充史料,https://opensource.org/ai/open-source-ai-definition,开源促进会定义正文
+N114,重点学科,法学,《开源人工智能定义》
+N114,思想线索,更高的起点,开源的老问题换了对象，别人要修改一个模型，究竟需要拿到什么？
+V115,前版关联,N114,开源人工智能定义之争
+T166,前版引用年表,N114,供比照前版论题，未必覆盖新写的情节
+T167,前版引用年表,N114,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Software_Freedom_Conservancy,相关百科主题,N115,自由软件阵营的异议
+N115,补充史料,https://sfconservancy.org/blog/2024/oct/31/open-source-ai-definition-osaid-erodes-foss/,库恩对数据要求的质疑
+N115,重点学科,科学技术与社会,自由软件阵营的异议
+N115,思想线索,更多的可能,能造出相似的东西，和能查清原来怎样造出来，考验不同的条件。
+V115,前版关联,N115,开源人工智能定义之争
+T166,前版引用年表,N115,供比照前版论题，未必覆盖新写的情节
+T167,前版引用年表,N115,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/DeepSeek,相关百科主题,N116,DeepSeek-R1 的六个学生
+N116,补充史料,https://github.com/deepseek-ai/DeepSeek-R1,DeepSeek-R1 项目说明
+N116,重点学科,创新研究,DeepSeek-R1 的六个学生
+N116,思想线索,更高的起点,沿一份模型往回找，教它的示例和已有的本领可能来自不同团队。
+V118,前版关联,N116,DeepSeek-R1 的六个蒸馏模型
+T170,前版引用年表,N116,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Redis,相关百科主题,N117,Redis 再添开源选项
+N117,补充史料,https://redis.io/docs/latest/operate/oss_and_stack/stack-with-enterprise/release-notes/redisce/redisos-8.0-release-notes/,Redis 8.0 发布说明
+N117,重点学科,法学,Redis 再添开源选项
+N117,思想线索,更多的可能,原项目可以重开一扇门，沿另一条路出发的人也能独立前行。
+V113,前版关联,N117,Redis 与 Valkey
+T162,前版引用年表,N117,供比照前版论题，未必覆盖新写的情节
+T163,前版引用年表,N117,供比照前版论题，未必覆盖新写的情节
+T172,前版引用年表,N117,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/METR,相关百科主题,N118,人工智能帮程序员省时了吗？
+N118,补充史料,https://arxiv.org/abs/2507.09089,METR 随机试验论文
+N118,重点学科,软件工程,人工智能帮程序员省时了吗？
+N118,思想线索,更多的人,工具能答对多少题，和熟手能省下多少时间，要分开测量。
+V119,前版关联,N118,谁愿意停用智能助手
+T173,前版引用年表,N118,供比照前版论题，未必覆盖新写的情节
+T176,前版引用年表,N118,供比照前版论题，未必覆盖新写的情节
+https://en.wikipedia.org/wiki/Open_weights,相关百科主题,N119,OpenAI 发布开放权重模型
+N119,补充史料,https://openai.com/index/introducing-gpt-oss/,OpenAI 发布 gpt-oss
+N119,重点学科,计算机科学,OpenAI 发布开放权重模型
+N119,思想线索,更多的可能,有了在本地运行的选择，一批资料就可以留在原来的地方。
+https://en.wikipedia.org/wiki/Large_language_model,相关百科主题,N120,拉美的 Latam-GPT
+N120,补充史料,https://huggingface.co/latam-gpt/Llama-3.1-70B-LatamGPT-SFT-1.0,Latam-GPT 1.0 模型卡
+N120,重点学科,科学技术与社会,拉美的 Latam-GPT
+N120,思想线索,更多的人,能把自己的问题和经验写进下一版，使用者也就成了创造者。
+V120,前版关联,N120,拉丁美洲怎样接着训练模型
+T175,前版引用年表,N120,供比照前版论题，未必覆盖新写的情节
+N001,延伸阅读 · 比较,N002,给程序找一个家
+N002,延伸阅读 · 比较,N003,给程序找一个家
+N003,延伸阅读 · 比较,N005,给程序找一个家
+N005,延伸阅读 · 比较,N056,给程序找一个家
+N056,延伸阅读 · 比较,N074,给程序找一个家
+N074,延伸阅读 · 比较,N090,给程序找一个家
+N011,延伸阅读 · 项目沿革,N012,把一个能用的东西交出去
+N012,延伸阅读 · 项目沿革,N016,把一个能用的东西交出去
+N016,延伸阅读 · 项目沿革,N017,把一个能用的东西交出去
+N017,延伸阅读 · 项目沿革,N031,把一个能用的东西交出去
+N031,延伸阅读 · 项目沿革,N040,把一个能用的东西交出去
+N010,延伸阅读 · 比较,N015,钱和自由分开看
+N015,延伸阅读 · 比较,N021,钱和自由分开看
+N021,延伸阅读 · 比较,N023,钱和自由分开看
+N023,延伸阅读 · 比较,N030,钱和自由分开看
+N030,延伸阅读 · 比较,N043,钱和自由分开看
+N043,延伸阅读 · 比较,N060,钱和自由分开看
+N060,延伸阅读 · 比较,N095,钱和自由分开看
+N022,延伸阅读 · 协作与技术沿革,N027,两个计划接到一起
+N027,延伸阅读 · 协作与技术沿革,N032,两个计划接到一起
+N032,延伸阅读 · 协作与技术沿革,N035,两个计划接到一起
+N035,延伸阅读 · 协作与技术沿革,N036,两个计划接到一起
+N036,延伸阅读 · 协作与技术沿革,N038,两个计划接到一起
+N038,延伸阅读 · 协作与技术沿革,N063,两个计划接到一起
+N063,延伸阅读 · 协作与技术沿革,N084,两个计划接到一起
+N048,延伸阅读 · 规则演变,N050,一套挑选规则走出 Debian
+N050,延伸阅读 · 规则演变,N096,一套挑选规则走出 Debian
+N096,延伸阅读 · 规则演变,N110,一套挑选规则走出 Debian
+N110,延伸阅读 · 规则演变,N114,一套挑选规则走出 Debian
+N114,延伸阅读 · 规则演变,N115,一套挑选规则走出 Debian
+N047,延伸阅读 · 历史关联,N049,一封建议与一款浏览器
+N049,延伸阅读 · 历史关联,N051,一封建议与一款浏览器
+N051,延伸阅读 · 历史关联,N061,一封建议与一款浏览器
+N061,延伸阅读 · 历史关联,N064,一封建议与一款浏览器
+N064,延伸阅读 · 历史关联,N075,一封建议与一款浏览器
+N052,延伸阅读 · 同一机构,N082,换一家公司以后
+N082,延伸阅读 · 同一机构,N087,换一家公司以后
+N087,延伸阅读 · 同一机构,N093,换一家公司以后
+N057,延伸阅读 · 比较,N077,旧代码怎样长出两条路
+N077,延伸阅读 · 比较,N080,旧代码怎样长出两条路
+N080,延伸阅读 · 比较,N112,旧代码怎样长出两条路
+N112,延伸阅读 · 比较,N117,旧代码怎样长出两条路
+N085,延伸阅读 · 比较,N089,谁替一段公共代码付账
+N089,延伸阅读 · 比较,N094,谁替一段公共代码付账
+N094,延伸阅读 · 比较,N098,谁替一段公共代码付账
+N098,延伸阅读 · 比较,N102,谁替一段公共代码付账
+N102,延伸阅读 · 比较,N107,谁替一段公共代码付账
+N055,延伸阅读 · 中国案例对读,N066,让中文用户用得上
+N066,延伸阅读 · 中国案例对读,N084,让中文用户用得上
+N084,延伸阅读 · 中国案例对读,N096,让中文用户用得上
+N096,延伸阅读 · 中国案例对读,N097,让中文用户用得上
+N097,延伸阅读 · 中国案例对读,N099,让中文用户用得上
+N099,延伸阅读 · 中国案例对读,N103,让中文用户用得上
+N061,延伸阅读 · 比较,N100,谁能教机器说自己的语言
+N100,延伸阅读 · 比较,N105,谁能教机器说自己的语言
+N105,延伸阅读 · 比较,N120,谁能教机器说自己的语言
+N108,延伸阅读 · 比较,N109,给模型保留一份可查的过去
+N109,延伸阅读 · 比较,N110,给模型保留一份可查的过去
+N110,延伸阅读 · 比较,N111,给模型保留一份可查的过去
+N111,延伸阅读 · 比较,N114,给模型保留一份可查的过去
+N114,延伸阅读 · 比较,N116,给模型保留一份可查的过去
+N116,延伸阅读 · 比较,N119,给模型保留一份可查的过去
+N113,延伸阅读 · 比较,N118,改对了，是否还省时间
