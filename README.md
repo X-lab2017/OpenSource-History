@@ -9,6 +9,7 @@
 
 | 想读什么 | 入口 |
 |---|---|
+| 看全书怎样编排 | [学科体系、核心命题与全书选题规划](research/plan/README.md) · 八篇 120 题，含 24 个四页专题 · [词条交叉索引](research/plan/crosswalk.csv) |
 | 按时间看全局 | [全球开源发展史与思想史联合年表](timeline/README.md) · 1949—2026，八个时期，180 条记录 |
 | 先读一篇简史 | [八段历史](research/ideas/periods.md) · 同一时期的技术、制度与思想 |
 | 按问题深入 | [全球开源思想史与经典文献谱系](research/ideas/README.md) · 十个学科视角，三十个专题 |

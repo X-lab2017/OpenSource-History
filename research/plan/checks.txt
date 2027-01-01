@@ -1,0 +1,24 @@
+1|剑桥大学 · Edsac|校史说明可定位机器与开发团队。纸带如何进入下一份程序，须合读机房档案与 C01。
+10|S. Crocker · RFC 3|原文列出工作札记的格式，容许意见和不完整想法进入交流。写成札记并不使它获得标准资格。|https://www.rfc-editor.org/rfc/rfc3.html
+13|D. Parnas · On the Criteria To Be Used in Decomposing Systems into Modules|论文对同一问题作两种分解。用它解释协作成本是本书的分析，不能据此推定后来项目读过该文。
+28|自由软件基金会 · FSF History|组织回顾有助于分清宣言、项目和机构的日期。作者的规范性论证仍以宣言原文为准。
+36|自由软件基金会 · GNU GPL v1|第 1 至 3 条分开处理复制、改作与目标代码。后续版本新增的规定不能写进这一版。
+43|CERN · Licensing the Web|1993 年声明指明客户端、服务器与公共代码库。后续授权另有历史，不能把所有网页作品纳入声明。
+54|Debian · Social Contract v1.0|社会契约和自由软件准则同页可查。前者含面向用户的承诺，后者逐项列出软件收录条件。
+57|OSI · History of the Open Source Initiative|机构回忆交代命名动机及准则来源。对照 T054 可查文本承接，企业是否因此采用须另取材料。
+61|Apache Software Foundation · History|基金会说明其为项目提供组织、法律和财务支持，不能用这段自述认定每个项目均有相同表决机制。
+70|Koha 社区 · History|2000 年 12 月 16 日记有 Katipo 以外的首次补丁。年表中的跨国需求与此补丁不能认作同一人所为。
+100|S. O’Mahony 与 F. Ferraro · The Emergence of Governance in an Open Source Community|研究分析 Debian 正式权威的形成及民主约束。案例不能直接代表所有依靠志愿者的团体。
+111|OSHWA · Open Source Hardware Definition|设计文档应便于修改。仅凭一份可阅读的说明，无法判断接收者能否改图、采购和制造。
+119|Linux Foundation · Core Infrastructure Initiative|首批支持涉及 OpenSSL、OpenSSH 和网络时间协议项目。首轮名单无法证明后续投入足够。
+153|BigScience · Introducing BLOOM|项目发布文说明协作和语言覆盖，决定训练内容的实际权力分配还需会议与工作组资料。
+163|Linux Foundation · Launch of Valkey|公告明确从 Redis 7.2.4 继续开发。分支起点有据，用户是否转移须观察部署与升级记录。
+165|Jimenez 等 · SWE-bench / ICLR|论文把跨函数、跨文件修改纳入问题解决。测试通过率无法直接衡量项目维护者实际节约的时间。
+166|OSI · Open Source AI Definition 1.0|定义将数据信息、代码、参数分别列出。要求足够详细的信息，与要求所有原始数据一律可取有区别。|https://opensource.org/ai/open-source-ai-definition
+167|B. Kuhn · Software Freedom Conservancy 评论|批评焦点是训练数据的可得性与授权。这是具名的反对意见，应与规范原文并读。
+170|DeepSeek · DeepSeek-R1 模型说明|模型仓库区分 R1 与基于 Qwen、Llama 的蒸馏版本。单一仓库标题不足以说明各底座的条件。|https://github.com/deepseek-ai/DeepSeek-R1
+173|Becker 等 · Measuring the Impact of Early-2025 AI|首轮随机试验中，受试者在熟悉的项目上获准使用当时工具，任务耗时平均增加约 19%。对象和时期均有限。
+175|CENIA · Latam-GPT 发布说明|公告说明拉美区域协作与材料选择。具体底座和训练阶段另见 C32 引用的 SFT 1.0 模型卡。
+176|METR · 试验设计更新|作者披露招募与留存困难。越来越多开发者不愿停用工具，后续样本不能直接解释为同群体的趋势。
+178|联合国信息和通信技术厅 · Open Source Week 2026|会后稿摘要记载 6 月 22 至 26 日纽约活动。仅用来确认会议规模与时间，未据此评价合作绩效。
+87|Git 开发者论文 · Git 的对象与历史|技术论文解释记录方式。维护者如何交班另据 C05 的项目资料，两类证据各有用途。
