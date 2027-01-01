@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>全球开源发展史与思想史联合年表 · 1949—2026</title>
+<style>
+:root{--paper:#fbfaf5;--ln:#c9cecc;--ink:#121d2d;--dim:#536276;--blu:#143db9;--org:#ac3819;--yellow:#ffdc2d;--ser:Georgia,"Noto Serif CJK SC","Songti SC","Source Han Serif SC",SimSun,serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:106px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+a{color:var(--blu);text-underline-offset:4px;text-decoration-color:#a7b8eb}
+button,select,input{font:inherit;color:inherit;cursor:pointer}input[type=search]{cursor:text}button{border:0;padding:0;background:none}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #79aaee;outline-offset:2px}
+button:hover{text-decoration:underline;text-underline-offset:4px}h1,h2,h3,p{margin:0}
+main,header>div,.tools>div,footer>div,.track>div{width:min(1180px,92%);margin:auto}
+header{background:var(--ink);color:#fff;border-top:6px solid var(--yellow)}
+.eyebrow,.micro,.row,.mainnav,.yrtop,.colheads,.way,.footnav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.eyebrow{padding:17px 0 13px;border-bottom:1px solid #485360;font-size:13px}
+.eyebrow span{color:#c6cfde;font:12px Georgia,serif;letter-spacing:1.1px}
+header button{font-size:13px;color:var(--yellow)}
+.big{display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:6%;padding:26px 0 29px}
+h1{font-size:clamp(26px,3.05vw,43px);font-weight:850;line-height:1.4;letter-spacing:.015em}
+h1 mark{display:inline-block;padding:0 10px 3px;background:var(--yellow);color:var(--ink);margin:10px 12px 0 0}
+h1 small{color:white;font-weight:500;font-family:Georgia,serif;font-size:.78em}
+.topnotes{font:13px/1.6 sans-serif;color:#ced6e6}
+.micro{font-size:12px;font-weight:500;letter-spacing:.6px}.micro b{font-size:19px}
+.graph{display:flex;height:96px;gap:0;border-bottom:1px solid #627185;padding:10px 0 0}.graph button{display:flex;flex:1;vertical-align:bottom;flex-direction:column-reverse;gap:2px;min-width:1.8px;padding:0 1px 2px;justify-content:flex-start}.graph .block{height:6px;background:#6486ff;display:block}.graph .block.r{background:var(--yellow)}.graph button:disabled{border-bottom:2px solid #5a6879;cursor:default}.graph button:not(:disabled):is(:hover,:focus),.graph button.on{background:#536581;outline:1px solid white}.graph button.fade{opacity:.45}.yrtop{font:11px Georgia,serif;margin-top:4px}
+.mainnav{border-bottom:2px solid var(--ink);justify-content:flex-start;gap:24px;padding-top:8px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+.mainnav button{font-weight:700;display:inline-block;color:var(--dim);font-size:16px;padding:10px 2px 12px;border-bottom:4px solid transparent}
+.mainnav button.active{color:var(--blu);border-color:var(--blu)}.mainnav i{font:13px Arial,sans-serif;margin-left:6px}.mainnav button.last{margin-left:auto}
+.tools{background:var(--paper);border-bottom:1px solid var(--ln);z-index:4;position:sticky;top:0}
+.filter{display:flex;gap:9px;padding:14px 0 8px;flex-wrap:wrap;align-items:center}
+select,input[type=search]{border:1px solid #b6bfc8;border-radius:3px;background:white;height:36px;padding:4px 7px;max-width:100%;font-size:13px;min-width:0}
+#q{flex:1;min-width:188px}#era{max-width:195px}#topic{max-width:161px}#year{max-width:95px}
+.reset,.ctrl button{font-size:13px;color:var(--blu);font-weight:550}.reset{padding:3px 1px 3px 4px}
+.ctrl{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:2px 0 11px;color:var(--dim);font-size:13px}
+.ctrl label{display:inline-flex;gap:4px;align-items:center;cursor:pointer}.ctrl input{accent-color:var(--blu)}.ctrl output{font-weight:bold;color:var(--ink);margin-right:auto}.ctrl button{white-space:nowrap}
+main{min-height:44vh;padding:6px 0 60px}
+.info{background:#edf0f3;margin:15px 0;padding:15px 22px;border-left:4px solid var(--blu);font-size:14px;line-height:1.8}
+.colheads{font-weight:750;font-size:17px;align-items:baseline;border-bottom:1px solid var(--ln);padding:10px 0}
+.colheads>div{flex:1}.colheads small{display:inline-block;margin-left:8px;font-weight:400;font-size:12px;color:var(--dim)}
+.colheads>div:first-child{color:var(--blu)}.colheads>div:last-child{color:var(--org);padding-left:4%}
+.colheads i{display:inline-block;height:.8em;width:.8em;background:currentColor;margin-right:9px}
+.era{padding:17px 0 12px;margin:12px 0 0;border-bottom:1.7px solid var(--ink);display:flex;align-items:center;gap:16px}
+.era h2{font-size:20px;line-height:1.5;letter-spacing:.01em}
+.era b{background:var(--ink);color:var(--yellow);font:700 17px/1.7 Georgia,sans-serif;min-width:43px;text-align:center}
+.era small{margin-left:auto;font-size:14px;color:var(--dim);white-space:nowrap}
+.year{display:grid;position:relative;grid-template-columns:1fr 96px 1fr;border-bottom:1px solid var(--ln);align-items:stretch}
+.yr{grid-column:2;grid-row:1;position:relative;text-align:center;padding-top:13px}
+.yr::before{content:'';height:100%;background:#d6d8d7;width:1px;position:absolute;top:0;left:50%}
+.yr button{position:sticky;top:117px;font:700 23px/1.4 Georgia,serif;padding:1px 6px;background:var(--paper);letter-spacing:-.5px}
+.left{grid-column:1;grid-row:1}.right{grid-column:3;grid-row:1}
+.cell:empty:after{display:block;content:'·';margin:20px 0;color:#c5c8cb;text-align:center}
+.item{--cl:var(--blu);padding:18px 0 19px;position:relative}.idea{--cl:var(--org)}
+.item+.item{border-top:1px dashed var(--ln)}
+.meta{display:flex;align-items:center;gap:9px;color:var(--dim);font-size:12px;margin:0 0 5px}
+.meta b{color:var(--cl);font-size:13px}.id{font:12px monospace;color:var(--dim)}
+.anchor{background:#ffeb8b;color:var(--ink);font-weight:600;font-size:11px;line-height:1.6;padding:1px 5px}
+.item h3,.pair h3{font-size:19px;line-height:1.5;margin:0 0 6px}
+.item h3 button{text-align:left;font-weight:inherit}.item h3 button:hover{color:var(--cl)}
+.item p,.pair p,.way p,.introText{font:16px/1.8 var(--ser);overflow-wrap:anywhere}
+.item .question{line-height:1.65;color:var(--cl);font-family:inherit;font-size:14px;font-weight:600;margin:6px 0 0}
+.links{font-size:12px;line-height:1.9;display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
+.links button{color:var(--cl);font-weight:600}.links a{color:var(--dim)}
+.jump{background:#e5ecfa;color:#173ca2;padding:3px 8px;line-height:1.65;font-size:13px;text-align:left;border-radius:2px}.jump.idea{color:var(--org);background:#f9e7dc}
+.pair{padding:23px 0;border-bottom:1px solid var(--ln);max-width:930px}
+.pair h3{font-size:21px;margin-top:8px}.pair p{margin:9px 0 13px}.pair .meta{color:var(--org);font-weight:600}
+.series{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.way{border-bottom:1px solid var(--ln);gap:30px;padding:22px 0}.way p{font-size:15px}
+.way h3{font-size:18px;line-height:1.55;margin-bottom:5px}.way button{padding:9px 16px;background:var(--ink);font-size:14px;color:white;white-space:nowrap}
+.rel{display:grid;grid-template-columns:1fr 76px 1fr 1.45fr;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--ln)}
+.rel p{font-size:14px}.rel a{font-size:12px}.edge{text-align:center;font-size:13px;color:var(--dim)}.rel .jump{padding:7px 10px}
+footer{background:var(--ink);color:#e6ebf0;font-size:13px;padding:24px 0;line-height:1.8}footer button{color:var(--yellow)}
+dialog{width:min(745px,96%);max-height:89dvh;overflow-y:auto;border:0;background:var(--paper);color:var(--ink);padding:0 27px 24px;box-shadow:0 8px 80px #0f192c3d}
+dialog::backdrop{background:#101a2cb0}
+dialog .row{position:sticky;z-index:9;top:0;background:var(--paper);padding:13px 0;border-bottom:1px solid var(--ink);font-size:14px;color:var(--dim)}
+dialog .row button{color:var(--ink);font-size:15px}dialog h4{margin:19px 0 8px}dialog h2{margin:15px 0 7px}
+dialog .item h3{font-size:24px}dialog .item p{font-size:17px}dialog .item .question{font-size:15px}
+dialog li{margin-bottom:9px}dialog ul{padding-left:21px}dialog .footnav{margin-top:18px;border-top:1px solid var(--ln);padding:15px 0 0;color:var(--blu)}
+dialog :disabled{color:var(--ln);cursor:default}.rbtn{display:flex;justify-content:flex-start;gap:12px;align-items:center;flex-wrap:wrap;padding:7px 0}.rbtn span{font-size:13px}
+.none{padding:45px 0;font-size:16px}.back{display:none;position:fixed;right:12px;bottom:18px;height:41px;width:41px;font-size:24px;background:var(--yellow);color:var(--ink);border-radius:50%;box-shadow:0 2px 8px #1b25344d;z-index:6}
+#confirm{color:var(--blu);font-size:12px}
+@media(max-width:1080px){.tools{position:static}.yr button{top:10px}.filter select{flex:1 1 13%}.ctrl{gap:8px 12px}.year{grid-template-columns:1fr 80px 1fr}}
+@media(max-width:760px){
+ html{scroll-padding-top:12px}
+ .big{grid-template-columns:1fr;gap:20px;padding:18px 0 15px}.eyebrow{padding:12px 0}.eyebrow span{display:none}.micro{font-size:11px}.micro b{font-size:15px}.graph{height:55px;padding-top:3px}.graph .block{height:3px}.graph button{gap:1.5px;padding:0 .65px 1px}
+ h1{font-size:clamp(21px,6.4vw,32px)}.mainnav{gap:15px;padding-top:0}.mainnav button{font-size:14px;padding:10px 0 8px}.mainnav i{display:none}.mainnav button.last{margin-left:0}
+ .filter{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:12px 0 9px}.filter #q{grid-column:1/3;min-width:0}.filter #era,.filter #topic,.filter #year{max-width:100%}select,input[type=search]{font-size:14px;padding:3px;width:100%}
+ .ctrl{font-size:12px;gap:7px 12px}.ctrl button{font-size:12px}.ctrl output{flex:1 0 100%}
+ .colheads{font-size:14px;padding:6px 0}.colheads small{display:none}.colheads>div:last-child{padding:0;text-align:right}.year{display:block;padding-left:0}
+ .yr{padding:7px 0 0;text-align:left}.yr:before{display:none}.yr button{padding:0;font-size:23px}.cell:empty{display:none}
+ .era{margin:5px 0 0;padding:9px 0;gap:8px}.era h2{font-size:17px}.era b{min-width:31px;font-size:15px}.era small{display:none}
+ .item{padding:9px 0 14px}.item p{font-size:16px;line-height:1.8}.meta{gap:6px;flex-wrap:wrap}.meta b{border-left:4px solid currentColor;padding-left:6px}
+ .item h3{font-size:18px}.rel{grid-template-columns:1fr 46px 1fr;gap:4px}.rel>div{grid-column:1/-1;margin-top:7px}.rel .jump{padding:6px}.edge{font-size:12px}
+ .way{display:block}.way button{margin-top:10px}.way h3{font-size:17px}.pair h3{font-size:18px}dialog{padding:0 16px 15px}dialog .item h3{font-size:21px}dialog .item p{font-size:16px}
+}
+@media print{.tools,.track,button.back,.links button,header button,footer,.graph,.yrtop{display:none}header{background:white;color:black;border:0}.big{display:block;padding:10px 0}.year,.way,.rel,.item{break-inside:avoid}.yr button{position:static}.year{grid-template-columns:1fr 65px 1fr}h1 small,.micro{color:#222}.item p{font-size:11pt}.eyebrow span{color:#555}.item h3 button{font-size:12pt}h1{font-size:22px}}
+
+#exit{white-space:nowrap}.yrtop{position:relative;display:block;height:12px;margin-top:5px}.yrtop>span{position:absolute;transform:translateX(-50%)}.yrtop span:first-child{transform:none;left:0}.yrtop span:last-child{right:0;transform:none}
+@media(min-width:1081px){.filter{display:grid;grid-template-columns:minmax(190px,1fr) 85px minmax(130px,160px) minmax(108px,125px) minmax(112px,129px) minmax(108px,135px) 105px 63px;gap:6px} .filter select{width:100%} .ctrl{padding-top:0} }
+@media(min-width:761px) and (max-width:1080px){.filter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.filter #q{min-width:0}.filter #era,.filter #topic,.filter #year{max-width:none}}
+@media(max-width:760px){.yrtop span:nth-last-child(2){display:none}.ctrl{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}.ctrl output{grid-column:1/3}.ctrl button{text-align:left}.ctrl input{margin:0}.ctrl label{gap:5px}.micro{letter-spacing:0}.filter select{font-size:13px}.yrtop span{font-size:10px}}
+@media(max-width:370px){.filter select{font-size:12px}.mainnav{gap:10px}.mainnav button{font-size:13px}}
+.mono{grid-template-columns:84px 1fr}.mono .cell:empty{display:none}.mono .yr{grid-column:1}.mono .cell:not(:empty){grid-column:2;margin-left:30px}.mono .item{max-width:830px}button:disabled{cursor:default;opacity:.6}
+@media(max-width:760px){.mono .cell:not(:empty){margin-left:0}}
+</style></head>
+<body><header><div>
+<div class="eyebrow"><strong>开源科技百科　/　联合年表</strong><span>A GLOBAL HISTORY OF OPEN SOURCE</span><button id="guide">编选与来源说明 ↗</button></div>
+<div class="big"><h1>全球开源发展史与思想史<br><mark>联合年表</mark><small>1949 — 2026</small></h1><div class="topnotes"><div class="micro"><span id="guideText">每格一条　蓝色为实践，黄色为思想</span><span><b>180</b> 条　<b>8</b> 篇</span></div><div class="graph" id="graph" aria-label="选择年份"></div><div class="yrtop" aria-hidden="true"><span>1949</span><span>1960</span><span>1970</span><span>1980</span><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div></div></div>
+</div></header>
+<div class="track"><div class="mainnav"><button class="active" data-tab="all">联合年表<i>180</i></button><button data-tab="pairs">专题对读<i>16</i></button><button data-tab="links">史料关系<i>59</i></button><button data-tab="topics">阅读路径<i>12</i></button><button class="last" data-tab="saved">我的选题<i id="selcount">0</i></button></div></div>
+<div class="tools"><div>
+<div class="filter"><input type="search" id="q" placeholder="搜索人物、机构、概念或编号" aria-label="关键词"><select id="year" aria-label="年份"></select><select id="era" aria-label="篇目"></select><select id="topic" aria-label="主题"></select><select id="loc" aria-label="地区"></select><select id="field" aria-label="学科视角"></select><select id="lane" aria-label="两条线"></select><button class="reset" id="reset">清空筛选</button></div>
+<div class="ctrl"><output id="report" aria-live="polite"></output><label><input type="checkbox" id="anchor">原样目 32 条</label><label><input type="checkbox" id="ex">含摘录引注</label><button id="csv">导出当前记录 CSV</button><button id="json">全部数据 JSON</button></div>
+</div></div>
+<main id="content"><noscript>请在启用 JavaScript 的浏览器中打开此文件，或使用配套的 56 页 PDF 阅读版。</noscript></main>
+<footer><div class="row"><span>选题研究版 1.0　·　2027 年 1 月 1 日<br>年表可离线浏览，打开资料链接需要联网。星号表示依据检索摘录定位。</span><button onclick="window.scrollTo(0,0)">回页首 ↑</button></div></footer>
+<dialog id="detail"><div class="row"><b id="dhead"></b><button id="exit">关闭 ×</button></div><section id="inside"></section></dialog><button class="back" aria-label="回到顶部" onclick="window.scrollTo(0,0)">↑</button>
+<script type="application/json" id="timelineData">__DATA__</script><script>
+'use strict';
+const $=id=>document.getElementById(id),D=JSON.parse($('timelineData').textContent),A=D.items,
+ I=Object.fromEntries(A.map(a=>[a.id,a])),nums=n=>String(n).padStart(2,'0'),
+ thought=a=>a.line==='思想与研究', cls=a=>thought(a)?' idea':'', escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),
+ B=(t,k,v,c='')=>'<button class="'+c+'" data-'+k+'="'+escapeText(v)+'">'+escapeText(t)+'</button>',
+ showRef=s=>'<a target="_blank" rel="noopener noreferrer" href="'+escapeText(s.url)+'">'+escapeText(s.label)+(s.access==='检索摘录'?' *':'')+' ↗</a>',
+ YY=[...new Set(A.map(a=>a.year))], keys=['year','era','topic','loc','lane','field'],get=id=>$(id).value;
+let view='all',chosen=new Set(),live=true,now=[],storeKey='OS_HIST_2027_V1',opened='',stack=[];
+try{const t=JSON.parse(localStorage.getItem(storeKey)||'[]');chosen=new Set(t.filter(x=>I[x]))}catch(e){live=false}
+function sel(k,def,arr){$(k).innerHTML='<option value="">'+def+'</option>'+arr.map(p=>'<option value="'+escapeText(p[0])+'">'+escapeText(p[1])+'</option>').join('')}
+sel('year','全部年份',YY.map(y=>[y,y+' 年']));sel('era','八篇通史',D.eras.map(e=>[e.num,nums(e.num)+' '+e.title]));sel('topic','全部主题',D.topics.map(t=>[t.title,t.title]));sel('loc','所有地区',[...new Set(A.flatMap(e=>e.regions))].map(s=>[s,s]));sel('field','学科视角',D.disciplines.map(t=>[t,t]));sel('lane','两条线并读',['实践与制度','思想与研究'].map(s=>[s,s]));
+document.querySelectorAll('.yrtop span').forEach((t,i,a)=>{if(i>0&&i<a.length-1)t.style.left=((Number(t.innerText)-1949+.5)*100/78)+'%'});
+let ticks='';for(let y=1949;y<=2026;y++){
+ const a=A.filter(x=>x.year===y),pr=a.filter(x=>!thought(x)).length,tip=y+' 年 · 实践 '+pr+' 条，思想 '+(a.length-pr)+' 条';
+ ticks+='<button data-y="'+y+'" title="'+tip+'" aria-label="'+tip+'" '+(!a.length?'disabled':'')+'>'+'<i class="block"></i>'.repeat(pr)+'<i class="block r"></i>'.repeat(a.length-pr)+'</button>'
+}
+$('graph').innerHTML=ticks;
+for(let el of $('graph').children){
+ el.onmouseenter=el.onfocus=()=>{$('guideText').textContent=el.title};
+ el.onmouseleave=el.onblur=()=>{$('guideText').textContent='每格一条　蓝色为实践，黄色为思想'}
+}
+function related(id){return D.links.filter(r=>r.start===id||r.end===id)}
+function jump(id,year=true){let a=I[id];return B((year?a.year+'　':'')+a.title,'open',id,'jump'+cls(a))}
+function bookmark(id){return B(chosen.has(id)?'已选 ✓':'＋ 选题','save',id,'save')}
+function card(a,one=false){
+ const n=related(a.id).length;
+ return '<article class="item'+cls(a)+'" id="'+(one?'dialog':'tl')+a.id+'"><div class="meta">'+(one?'<b>'+a.year+'</b>':'')+'<b>'+a.kind+'</b><span>'+a.place+'</span><span class="id">'+a.id+'</span>'+(a.anchor?'<span class="anchor">样目 '+nums(a.anchor)+'</span>':'')+'</div><h3>'+(one?a.title:B(a.title,'open',a.id))+'</h3><p>'+a.account+'</p><p class="question">'+a.question+'</p><div class="links">'+a.sources.map(showRef).join('')+(one?'':B(n?'关系 '+n+' · 详读':'详读','open',a.id))+bookmark(a.id)+'</div></article>'
+}
+function eraHead(e){return '<div class="era"><b>'+nums(e.num)+'</b><h2>'+e.title+'</h2><small>'+e.start+' — '+e.end+'</small></div>'}
+function dual(rows){
+ const pr=rows.filter(x=>!thought(x)).length,both=pr>0&&pr<rows.length
+ let h='<div class="colheads"><div><i></i>实践与制度　'+pr+'<small>技术、组织和规则怎样演变</small></div><div><i></i>思想与研究　'+(rows.length-pr)+'<small>人们如何解释这些变化</small></div></div>';
+ for(const e of D.eras){
+  let z=rows.filter(a=>a.era===e.num);if(!z.length)continue;h+=eraHead(e)
+  for(let yr of new Set(z.map(a=>a.year))){
+   let c=z.filter(a=>a.year===yr),l=c.filter(q=>!thought(q)),r=c.filter(thought),fmt=ls=>ls.map(a=>card(a)).join('')
+   h+='<div class="year'+(both?'':' mono')+'"><div class="yr">'+B(yr,'narrow',yr)+'</div><div class="cell left">'+fmt(l)+'</div><div class="cell right">'+fmt(r)+'</div></div>'
+  }
+ }return h
+}
+function box(x){return '<div class="info">'+x+'</div>'}
+function matches(a){
+ let parts=get('q').toLowerCase().trim().split(/\s+/)
+ const hay=[a.id,a.year,a.line,a.kind,a.place,...a.fields,a.terms,...a.regions,a.title,a.account,a.question,...a.topics,...a.sources.map(s=>s.label),D.eras[a.era-1].title].join(' ').toLowerCase()
+ return (!get('year')||a.year==get('year'))&&(!get('era')||a.era==get('era'))&&(!get('topic')||a.topics.includes(get('topic')))&&(!get('field')||a.fields.includes(get('field')))&&(!get('loc')||a.regions.includes(get('loc')))&&(!get('lane')||a.line===get('lane'))&&(!$('anchor').checked||a.anchor)&&(!$('ex').checked||a.sources.some(s=>s.access==='检索摘录'))&&parts.every(t=>hay.includes(t))
+}
+const numsel=()=>$('selcount').textContent=chosen.size;
+function draw(){
+ document.querySelectorAll('[data-tab]').forEach(el=>{el.classList.toggle('active',el.dataset.tab===view);el.setAttribute('aria-pressed',el.dataset.tab===view?'true':'false')})
+ let rows=A.filter(matches);if(view==='saved')rows=rows.filter(a=>chosen.has(a.id));
+ let ids=new Set(rows.map(a=>a.id)),ys=new Set(rows.map(a=>a.year));
+ for(let el of $('graph').children){el.classList.toggle('fade',!ys.has(+el.dataset.y));el.classList.toggle('on',get('year')===el.dataset.y)}
+ numsel();let h='',report='',top=D.topics.find(t=>t.title===get('topic')),none=false;
+ if(view==='all'||view==='saved'){
+  if(view==='saved')h+=box('在任意记录下点“＋ 选题”，即可加入这里。'+(live?'勾选保存在当前浏览器，建议导出 CSV 留存。':'当前浏览器未开放本地存储，请在关页前导出。'))
+  if(top)h+=box('<strong>'+top.question+'</strong>　'+top.note)
+  if(get('era')&&!top)h+=box(D.eras[get('era')-1].intro)
+  if(get('year'))h+=box('正在查看 '+get('year')+' 年。'+B('取消年份限制','narrow',get('year'),'reset'))
+  if(rows.length)h+=dual(rows);else none=true
+  report=rows.length+' 条记录 · 涉及 '+ys.size+' 个年份'
+ }else if(view==='pairs'){
+  let ss=D.studies.filter(s=>s.items.some(k=>ids.has(k)));none=!ss.length
+  h+=box('编者选取三个节点提出一个问题。筛选命中任一节点时保留整组，并列阅读不据此认定直接影响。')
+  for(let a of ss)h+='<article class="pair"><div class="meta">对读 '+nums(D.studies.indexOf(a)+1)+'　/　'+a.label+'</div><h3>'+a.title+'</h3><p>'+a.note+'</p><div class="series">'+a.items.map(i=>jump(i)).join('')+'</div></article>'
+  ids=new Set(ss.flatMap(s=>s.items));rows=A.filter(a=>ids.has(a.id));report=ss.length+' 组 · '+rows.length+' 条相关记录'
+ }else if(view==='links'){
+  let ss=D.links.filter(s=>ids.has(s.start)||ids.has(s.end));none=!ss.length
+  h+=box('箭头上的词说明两条记录如何相连。每种关系都有单独的出处。检索命中任一端时保留两端，按后项年份排序。')
+  for(let r of ss)h+='<div class="rel">'+jump(r.start)+'<span class="edge">'+r.kind+' →</span>'+jump(r.end)+'<div><p>'+r.note+'</p>'+showRef(r.source)+'</div></div>'
+  ids=new Set(ss.flatMap(s=>[s.start,s.end]));rows=A.filter(a=>ids.has(a.id));report=ss.length+' 条关系 · '+rows.length+' 条相关记录'
+ }else{
+  let ss=D.topics.filter(t=>(!top||t===top)&&t.items.some(k=>ids.has(k)));none=!ss.length
+  h+=box('按问题跨篇阅读。每条路径串起分属不同年份的记录，同一事件可以进入多条路径。选择路径时会清除其余筛选。')
+  for(let r of ss)h+='<article class="way"><div><h3>'+nums(D.topics.indexOf(r)+1)+'　'+r.title+'　/　'+r.question+'</h3><p>'+r.note+'</p></div>'+B('读 '+r.items.length+' 条 →','read',r.title)+'</article>'
+  ids=new Set(ss.flatMap(s=>s.items));rows=A.filter(a=>ids.has(a.id));report=ss.length+' 条路径 · '+rows.length+' 条相关记录'
+ }
+ if(none)h+='<div class="none">'+(view==='saved'&&!chosen.size?'还没有选题。'+B('浏览联合年表','tab','all','reset'):'没有符合条件的结果。'+B('清空筛选','clear','1','reset'))+'</div>';
+ $('content').innerHTML=h;$('report').textContent=report;now=rows;$('csv').disabled=!now.length
+}
+function clear(){for(let k of [...keys,'q'])$(k).value='';$('anchor').checked=$('ex').checked=false}
+function display(key,ct){
+ $('dhead').textContent=key;$('inside').innerHTML=ct
+ if(!$('detail').open)$('detail').showModal();$('detail').scrollTop=0
+}
+function pop(id,add=true){
+ let a=I[id];if(!a)return;if(opened&&add&&id!==opened)stack.push(opened);opened=id
+ let es=related(id),ps=D.studies.filter(s=>s.items.includes(id)),c=card(a,true)
+ c+='<h4>学科视角</h4><div class="series">'+a.fields.map(x=>B(x,'field',x,'jump')).join('')+'</div>'
+ if(a.terms)c+='<p style="color:var(--dim);font:14px/1.75 Georgia,serif;margin-top:12px">'+escapeText(a.terms)+'</p>'
+ if(es.length)c+='<h4>有出处的关联</h4>'+es.map(r=>'<div class="rbtn">'+(r.start===id?'此条 →':'此条 ←')+jump(r.start===id?r.end:r.start)+'<span>'+r.note+'　'+showRef(r.source)+'</span></div>').join('')
+ if(ps.length)c+='<h4>专题对读</h4>'+ps.map(p=>'<div class="info"><strong>'+p.title+'</strong><p>'+p.note+'</p><div class="series">'+p.items.filter(k=>k!==id).map(k=>jump(k)).join('')+'</div></div>').join('')
+ c+='<h4>沿主题继续阅读</h4><div class="series">'+a.topics.map(t=>B(t,'read',t,'jump')).join('')+'</div>'
+ c+='<div class="footnav">'+(stack.length?B('← 返回上一条','prev','1'):'<span></span>')+B(chosen.has(id)?'移出我的选题':'加入我的选题','save',id)+'</div>'
+ display(a.id+'　/　'+D.eras[a.era-1].title+'　/　PDF 第 '+a.page+' 页',c)
+}
+$('detail').onclose=()=>{stack=[];opened='';$('inside').innerHTML=''};$('exit').onclick=()=>$('detail').close()
+$('guide').onclick=()=>display('编选与来源说明','<h2>'+D.title+'</h2><p>'+D.edition+'</p><h4>收录与引用</h4><p>180 条记录共列 '+D.stats.refs+' 处引注，计 '+D.stats.distinct+' 个不同来源网址。带星号的 '+D.stats.partial+' 处为检索摘录。每条记录至少有一个可定位页面，所引材料包括同期文件、作者回忆、研究论文、摘要和机构档案。正式引用前应对照原件。</p><ul>'+D.rules.map(t=>'<li>'+t+'</li>').join('')+'</ul><h4>选题与导出</h4><p>点选年份柱会切换到该年并清除其他筛选。在“联合年表”中点标题，可核对原文、查看关系、跳到专题。CSV 导出当前视图涉及的记录，JSON 保存完整年表、主题、出处和历史关系。我的选题只保存在本机浏览器，可用选题页的 CSV 单独留存。</p>')
+function focusList(){document.querySelector('.track').scrollIntoView({block:'start'})}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b)return;
+ let d=b.dataset;if(d.open){pop(d.open);return}
+ if(d.prev){pop(stack.pop(),false);return}
+ if(d.save){
+  let id=d.save;chosen.has(id)?chosen.delete(id):chosen.add(id);
+  try{localStorage.setItem(storeKey,JSON.stringify([...chosen]))}catch(err){live=false}
+  numsel();if(view==='saved')draw()
+  document.querySelectorAll('[data-save="'+id+'"]').forEach(el=>el.textContent=chosen.has(id)?'已选 ✓':'＋ 选题')
+  if($('detail').open&&opened)pop(opened,false)
+  return
+ }
+ if(d.y){let value=get('year')===d.y?'':d.y;clear();$('year').value=value;view='all';draw();return}
+ if(d.narrow){$('year').value=get('year')===d.narrow?'':d.narrow;draw();focusList();return}
+ if(d.field){$('detail').close();clear();$('field').value=d.field;view='all';draw();focusList();return}
+ if(d.read){$('detail').close();clear();$('topic').value=d.read;view='all';draw();focusList();return}
+ if(d.tab){view=d.tab;if(view==='saved')clear();draw();return}
+ if(d.clear||b.id==='reset'){clear();draw();return}
+})
+for(let k of [...keys,'anchor','ex'])$(k).onchange=draw;$('q').oninput=draw
+function file(name,type,txt){let u=URL.createObjectURL(new Blob([txt],{type}));let a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+$('csv').onclick=()=>{
+ let h=['编号','年份','篇名','主线','类别','学科视角','英文检索词','地点或社群','标题','史实或观点','编辑问题','专题','旧样目序号','PDF页','直接关联编号及动作','来源一','网址一','核对一','来源二','网址二','核对二','来源三','网址三','核对三'];
+ let data=now.map(a=>[a.id,a.year,D.eras[a.era-1].title,a.line,a.kind,a.fields.join('、'),a.terms,a.place,a.title,a.account,a.question,a.topics.join('、'),a.anchor||'',a.page,related(a.id).map(l=>l.start+' '+l.kind+' '+l.end).join(' / '),...[0,1,2].flatMap(i=>a.sources[i]?[a.sources[i].label,a.sources[i].url,a.sources[i].access]:['','',''])])
+ let enc=x=>'"'+String(x).replaceAll('"','""')+'"';file('全球开源联合年表_'+(view==='saved'?'我的选题_':'')+now.length+'条.csv','text/csv;charset=utf-8','\ufeff'+[h,...data].map(row=>row.map(enc).join(',')).join('\r\n'))
+}
+$('json').onclick=()=>file('全球开源联合年表_完整数据.json','application/json;charset=utf-8',JSON.stringify(D,null,2))
+window.addEventListener('scroll',()=>document.querySelector('.back').style.display=scrollY>650?'block':'none',{passive:true})
+draw()
+</script></body></html>

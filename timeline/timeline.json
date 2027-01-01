@@ -1,0 +1,7273 @@
+{
+ "title": "全球开源发展史与思想史联合年表",
+ "edition": "2027-01-01 · 选题研究版 1.0",
+ "span": [
+  1949,
+  2026
+ ],
+ "rules": [
+  "按年份编排，同年先后不表示具体日期或因果。前史和邻近实践保留各自当时的语义。",
+  "地点是事件、研究机构或协作社群的线索，不表示软件归某国所有。地区筛选可重复命中。",
+  "记录按主要内容归入一条线。标题、问题和专题连读为编者拟写，研究主张各有适用范围。",
+  "关联表的动作参照其独立出处。主题路径、专题对读只组织阅读，不推断因果。",
+  "页面记录指可定位的网页、摘要页或档案页。检索摘录指本次依据检索所见的节选，引用时应回查原页。出处数量按网址去掉页内锚点合并。",
+  "编号 T001 至 T180 对应该版记录。样目号对应前次讨论稿第 6 至 9 页的条目顺序。新增条目宜使用新编号。",
+  "学科视角与检索词由编者补入，同一条可以从多个视角阅读。英文检索词为人物或书目线索，正式引文以原件为准。"
+ ],
+ "stats": {
+  "entries": 180,
+  "studies": 51,
+  "refs": 235,
+  "distinct": 210,
+  "partial": 9,
+  "check": 0,
+  "years": 61
+ },
+ "eras": [
+  {
+   "num": 1,
+   "title": "程序共享的前史",
+   "question": "一段计算怎样留给下一个人？",
+   "start": 1949,
+   "end": 1968,
+   "intro": "一台机器的时间十分宝贵，已经调通的程序同样宝贵。机房保存纸带，用户协会交换程序，研究者开始为软件部件设想一份目录。这些实践发生在“开源”得名之前。",
+   "anchors": [
+    "T001",
+    "T002",
+    "T004",
+    "T007"
+   ],
+   "page": 5,
+   "count": 9,
+   "studies": 3
+  },
+  {
+   "num": 2,
+   "title": "软件成为独立的商品",
+   "question": "程序能复制，谁来付开发者的工钱？",
+   "start": 1969,
+   "end": 1982,
+   "intro": "机器、程序和服务开始分开计价。大学课堂、俱乐部、软件公司对复制程序各有期待。读同一时期的通讯与法律文件，才能理解后来人们为什么要重写共享的条件。",
+   "anchors": [
+    "T011",
+    "T012",
+    "T017",
+    "T019"
+   ],
+   "page": 8,
+   "count": 14,
+   "studies": 4
+  },
+  {
+   "num": 3,
+   "title": "使用软件的自由",
+   "question": "下一位使用者能保有哪些权利？",
+   "start": 1983,
+   "end": 1990,
+   "intro": "GNU 的倡导者把共享写成主张，再把主张写进许可。伯克利则先把可单独分发的网络代码分离出来。两条路都要回答使用者究竟能拿到什么。",
+   "anchors": [
+    "T024",
+    "T028",
+    "T036",
+    "T037"
+   ],
+   "page": 12,
+   "count": 15,
+   "studies": 6
+  },
+  {
+   "num": 4,
+   "title": "互联网上的远程协作",
+   "question": "陌生人怎样把各自的改动合到一起？",
+   "start": 1991,
+   "end": 1997,
+   "intro": "有人在新闻组招募伙伴，有人用邮件汇集补丁。系统越大，就越需要有人决定收哪些程序、怎样测试、以什么条件交给公众。规则与网络工具一起生长。",
+   "anchors": [
+    "T041",
+    "T043",
+    "T048",
+    "T054"
+   ],
+   "page": 16,
+   "count": 16,
+   "studies": 1
+  },
+  {
+   "num": 5,
+   "title": "开源得名，产业与学界的回应",
+   "question": "当软件可以分享，企业与学者看到了什么？",
+   "start": 1998,
+   "end": 2004,
+   "intro": "同一个词进入公司公告、社群章程和学术论文。经济学家研究动机，法学家追问生产怎样组织，工程师开始从邮件与版本记录中观察实际分工。",
+   "anchors": [
+    "T056",
+    "T061",
+    "T062",
+    "T077"
+   ],
+   "page": 21,
+   "count": 31,
+   "studies": 9
+  },
+  {
+   "num": 6,
+   "title": "协作工具与社区治理",
+   "question": "分散的工作，靠什么协调？",
+   "start": 2005,
+   "end": 2013,
+   "intro": "工具保存改动，章程分配权力，地方社群负责把软件译成另一种语言、带进学校或救援现场。每种工作都在改变后来者能从哪里起步。",
+   "anchors": [
+    "T087",
+    "T100",
+    "T105",
+    "T111"
+   ],
+   "page": 29,
+   "count": 33,
+   "studies": 9
+  },
+  {
+   "num": 7,
+   "title": "共同基础设施的维护与治理",
+   "question": "人人依赖的软件，谁来照管？",
+   "start": 2014,
+   "end": 2021,
+   "intro": "依赖关系把大量组织连接到同一批软件。维护者的时间和经费能否跟上？基金会、公共机构和企业开始寻找可持续的安排，研究者尝试把看不见的工作记录下来。",
+   "anchors": [
+    "T119",
+    "T124",
+    "T141",
+    "T150"
+   ],
+   "page": 37,
+   "count": 32,
+   "studies": 8
+  },
+  {
+   "num": 8,
+   "title": "人工智能与开放的边界",
+   "question": "模型能下载，研究能接着做吗？",
+   "start": 2022,
+   "end": 2026,
+   "intro": "训练材料、参数、评测方法和算力分别影响别人能接手什么。此时，旧问题仍在发展。软件的分支、维护经费和跨国治理，都能帮助理解人工智能带来的新争论。",
+   "anchors": [
+    "T153",
+    "T166",
+    "T170",
+    "T178"
+   ],
+   "page": 45,
+   "count": 30,
+   "studies": 11
+  }
+ ],
+ "topics": [
+  {
+   "title": "复用与模块",
+   "question": "程序怎样成为可以重组的部件？",
+   "note": "从纸带和子程序库读到容器。关注每一次复用还要补上哪些说明、工具与条件。",
+   "items": [
+    "T001",
+    "T002",
+    "T003",
+    "T004",
+    "T005",
+    "T006",
+    "T007",
+    "T008",
+    "T009",
+    "T012",
+    "T013",
+    "T014",
+    "T023",
+    "T026",
+    "T032",
+    "T033",
+    "T037",
+    "T041",
+    "T042",
+    "T047",
+    "T109",
+    "T117",
+    "T121",
+    "T124",
+    "T127",
+    "T134",
+    "T148"
+   ]
+  },
+  {
+   "title": "自由与许可",
+   "question": "后来者取得了什么权利？",
+   "note": "从软件计价与争论读到三代许可文本。比较看到、取得、修改和再分发的区别。",
+   "items": [
+    "T011",
+    "T017",
+    "T018",
+    "T019",
+    "T022",
+    "T024",
+    "T025",
+    "T028",
+    "T031",
+    "T036",
+    "T037",
+    "T040",
+    "T042",
+    "T043",
+    "T054",
+    "T056",
+    "T057",
+    "T060",
+    "T081",
+    "T095",
+    "T098",
+    "T101",
+    "T103",
+    "T113",
+    "T138",
+    "T140",
+    "T148",
+    "T162",
+    "T163",
+    "T168",
+    "T172"
+   ]
+  },
+  {
+   "title": "协作与分工",
+   "question": "没有共同雇主，工作怎样分配？",
+   "note": "从早期协会和俱乐部读到同行生产。用开发档案检验关于规模与协调的解释。",
+   "items": [
+    "T004",
+    "T007",
+    "T010",
+    "T015",
+    "T016",
+    "T020",
+    "T021",
+    "T027",
+    "T039",
+    "T041",
+    "T045",
+    "T048",
+    "T050",
+    "T051",
+    "T052",
+    "T053",
+    "T075",
+    "T077",
+    "T085",
+    "T087",
+    "T090",
+    "T093",
+    "T094",
+    "T105",
+    "T114",
+    "T116",
+    "T120",
+    "T122",
+    "T132"
+   ]
+  },
+  {
+   "title": "组织与权力",
+   "question": "谁有资格代表项目作决定？",
+   "note": "读成员资格、选举、托管和分支的历史，区分制度授权和个人威望。",
+   "items": [
+    "T030",
+    "T034",
+    "T038",
+    "T045",
+    "T054",
+    "T059",
+    "T061",
+    "T065",
+    "T085",
+    "T096",
+    "T100",
+    "T110",
+    "T123",
+    "T124",
+    "T126",
+    "T136",
+    "T139",
+    "T141",
+    "T143",
+    "T149",
+    "T155",
+    "T163",
+    "T174"
+   ]
+  },
+  {
+   "title": "企业与创新",
+   "question": "企业为什么投入可供对手使用的技术？",
+   "note": "分别查找投入、回收成本和获得新能力的证据。把开放式创新与开源许可分开。",
+   "items": [
+    "T005",
+    "T011",
+    "T017",
+    "T029",
+    "T035",
+    "T049",
+    "T055",
+    "T058",
+    "T062",
+    "T069",
+    "T072",
+    "T074",
+    "T079",
+    "T080",
+    "T083",
+    "T086",
+    "T094",
+    "T106",
+    "T109",
+    "T135",
+    "T136",
+    "T160",
+    "T169"
+   ]
+  },
+  {
+   "title": "本地社群与教育",
+   "question": "怎样让新语言和新地区的使用者也能参与？",
+   "note": "从校园机房读到本地化、安装节和课程。工具可得之后，人的参与条件仍会不同。",
+   "items": [
+    "T008",
+    "T015",
+    "T018",
+    "T033",
+    "T044",
+    "T046",
+    "T050",
+    "T063",
+    "T064",
+    "T067",
+    "T070",
+    "T076",
+    "T082",
+    "T088",
+    "T089",
+    "T090",
+    "T091",
+    "T092",
+    "T118",
+    "T123",
+    "T145",
+    "T175",
+    "T179"
+   ]
+  },
+  {
+   "title": "公共服务与政策",
+   "question": "公共机构怎样使用、改进和交还技术？",
+   "note": "从政府档案读到危机地图与跨国平台，分别辨认承诺、试点和实施。",
+   "items": [
+    "T066",
+    "T070",
+    "T073",
+    "T095",
+    "T097",
+    "T102",
+    "T104",
+    "T107",
+    "T115",
+    "T144",
+    "T146",
+    "T147",
+    "T151",
+    "T154",
+    "T156",
+    "T168",
+    "T171",
+    "T174",
+    "T177",
+    "T178"
+   ]
+  },
+  {
+   "title": "科学、硬件与知识",
+   "question": "什么样的材料能让人独立复查？",
+   "note": "比较论文、硬件设计、百科、地图和数据的共享条件。相邻领域有自己的规则。",
+   "items": [
+    "T006",
+    "T009",
+    "T014",
+    "T023",
+    "T026",
+    "T043",
+    "T052",
+    "T066",
+    "T068",
+    "T071",
+    "T078",
+    "T084",
+    "T099",
+    "T108",
+    "T111",
+    "T112",
+    "T113",
+    "T128",
+    "T150",
+    "T153",
+    "T161",
+    "T166",
+    "T167"
+   ]
+  },
+  {
+   "title": "平台与研究方法",
+   "question": "哪些贡献会在记录中消失？",
+   "note": "从研究者的样本和数据来源出发，对照平台数据、问卷、田野调查和随机试验。",
+   "items": [
+    "T010",
+    "T020",
+    "T021",
+    "T065",
+    "T075",
+    "T087",
+    "T089",
+    "T105",
+    "T114",
+    "T116",
+    "T120",
+    "T132",
+    "T133",
+    "T134",
+    "T145",
+    "T152",
+    "T159",
+    "T165",
+    "T173",
+    "T176"
+   ]
+  },
+  {
+   "title": "维护与资金",
+   "question": "谁来支付下一年的工作？",
+   "note": "比较用户付费、企业投入、基金会资助、个人赞助与公共预算。估值和现金流分别看。",
+   "items": [
+    "T029",
+    "T034",
+    "T038",
+    "T061",
+    "T072",
+    "T119",
+    "T127",
+    "T129",
+    "T137",
+    "T142",
+    "T154",
+    "T160",
+    "T169",
+    "T180"
+   ]
+  },
+  {
+   "title": "人工智能与开放",
+   "question": "模型可以用，能否改、能否重做？",
+   "note": "先认清框架、权重、训练材料和授权，继而看智能体如何利用已有的开源协作记录。",
+   "items": [
+    "T125",
+    "T130",
+    "T131",
+    "T145",
+    "T150",
+    "T153",
+    "T155",
+    "T157",
+    "T158",
+    "T159",
+    "T161",
+    "T164",
+    "T165",
+    "T166",
+    "T167",
+    "T170",
+    "T173",
+    "T175",
+    "T176",
+    "T179"
+   ]
+  },
+  {
+   "title": "中国与世界",
+   "question": "中国社群怎样进入全球协作？",
+   "note": "沿着中文支持、跨国孵化、许可证评审和基金会托管，追踪具体的人、文本与项目。",
+   "items": [
+    "T049",
+    "T057",
+    "T061",
+    "T063",
+    "T064",
+    "T082",
+    "T090",
+    "T118",
+    "T123",
+    "T126",
+    "T130",
+    "T138",
+    "T139",
+    "T140",
+    "T141",
+    "T143",
+    "T147",
+    "T149",
+    "T152",
+    "T170",
+    "T179"
+   ]
+  }
+ ],
+ "studies": [
+  {
+   "era": 1,
+   "title": "从收藏到再用",
+   "label": "两地对读",
+   "note": "霍珀要解决的是怎样把同事写过的程序找出来。剑桥的教材讨论怎样把已有程序装进新程序。十七年后，麦克罗伊又提出可以按性能挑选部件。三件事串出查找、理解和选择的不同成本。",
+   "items": [
+    "T003",
+    "T002",
+    "T009"
+   ]
+  },
+  {
+   "era": 1,
+   "title": "谁来保管别人写的程序",
+   "label": "跨代比较",
+   "note": "SHARE 的会员交换程序，DECUS 的用户办起图书馆。到了软件遗产计划，保存对象扩大到多个平台中的源码及历史。把对象、保管人、预期读者并排列出来，馆藏的意义便很清楚。",
+   "items": [
+    "T004",
+    "T007",
+    "T128"
+   ]
+  },
+  {
+   "era": 2,
+   "title": "一封公开信为什么引起争议",
+   "label": "观点对读",
+   "note": "俱乐部靠交换消息结识同好，盖茨追问复制者是否偿付了开发劳动。九年后，斯托曼靠邮寄自由软件磁带收费。可以从中辨认编程劳动、复制许可、交付服务这三种不同的交易对象。",
+   "items": [
+    "T015",
+    "T017",
+    "T029"
+   ]
+  },
+  {
+   "era": 2,
+   "title": "读懂程序和有权改写",
+   "label": "跨地比较",
+   "note": "论文让同行看见设计，源码评注让学生看见实现。再读美国版权局对 1980 年修法的记述，可追问当时哪些使用行为另有法律条件。澳大利亚的课堂与美国法律各有地域背景。",
+   "items": [
+    "T014",
+    "T018",
+    "T022"
+   ]
+  },
+  {
+   "era": 3,
+   "title": "怎样把自由交给下一位用户",
+   "label": "主张与实践",
+   "note": "《GNU 宣言》提出主张，GPL 把部分主张写成分发条件。Linux 在 1992 年采用的是第二版。三份材料分别回答为什么主张自由、怎样写出规则、哪个项目选择了它。",
+   "items": [
+    "T028",
+    "T036",
+    "T042"
+   ]
+  },
+  {
+   "era": 3,
+   "title": "一种方法可以有几条路",
+   "label": "同年对照",
+   "note": "1989 年，GNU 选择让后续分发者承担相应义务，伯克利则为网络程序提供宽松的再分发条件。后来通用的开源定义怎样给不同许可留出空间？读定义时可以回到这两种实践。",
+   "items": [
+    "T036",
+    "T037",
+    "T057"
+   ]
+  },
+  {
+   "era": 4,
+   "title": "一座集市里究竟谁在工作",
+   "label": "主张与检验",
+   "note": "邮件串起服务器补丁，《大教堂与集市》主张让使用者加入调试。研究者再把写代码、报告问题、修复问题分开统计。工作类型一换，能看见的人群就变了。",
+   "items": [
+    "T048",
+    "T053",
+    "T075"
+   ]
+  },
+  {
+   "era": 4,
+   "title": "一份规则怎样跨过行业边界",
+   "label": "文本传承",
+   "note": "软件离开 Debian 后，原有权利是否保留？社区指导方针把问题写进第八条。开源定义把它一般化，开源硬件定义又在第十条保留这项原则，另加设计文件和制造条件。",
+   "items": [
+    "T054",
+    "T057",
+    "T111"
+   ]
+  },
+  {
+   "era": 5,
+   "title": "一个贡献者，三种解释",
+   "label": "学科对读",
+   "note": "经济学家追问个人回报，本克勒追问工作如何分配，创新研究者则指出，使用者可能在公开之前就已经从改进中受益。三篇文章各自解释同一行为的不同环节。",
+   "items": [
+    "T074",
+    "T077",
+    "T079"
+   ]
+  },
+  {
+   "era": 5,
+   "title": "谁能代表整个项目",
+   "label": "制度与研究",
+   "note": "发起者可以号召别人写软件。项目变大后，Debian 章程分配表决与技术决策权限。社会学研究追踪威望如何同职位分开，项目的选举记录也就成为理解权力的材料。",
+   "items": [
+    "T045",
+    "T059",
+    "T100"
+   ]
+  },
+  {
+   "era": 6,
+   "title": "没有同时上线的人如何配合",
+   "label": "工具与研究",
+   "note": "Git 保存各自的修改历史，GitHub 让人更容易看到别人的活动。研究者发现，参与者还会借公开痕迹推断同伴的意图。记录能帮助判断，也可能误导。",
+   "items": [
+    "T087",
+    "T105",
+    "T114"
+   ]
+  },
+  {
+   "era": 6,
+   "title": "一件工具怎样跨越国界",
+   "label": "复用与比较",
+   "note": "海地救援实际使用了源自肯尼亚的 Ushahidi。把这条传播路径与非洲机器翻译的参与式研究并读，可以看清两者都需要当地语言知识。后者是比较材料。",
+   "items": [
+    "T104",
+    "T107",
+    "T145"
+   ]
+  },
+  {
+   "era": 7,
+   "title": "一个小包牵动多少人",
+   "label": "问题对读",
+   "note": "撤包事件让依赖链显形。跨生态实证研究提供比较依赖关系的方法，SPDX 则给不同机构一份交换软件组成信息的格式。三者分别记录事故、研究和标准。",
+   "items": [
+    "T127",
+    "T134",
+    "T148"
+   ]
+  },
+  {
+   "era": 7,
+   "title": "一次捐赠改变什么",
+   "label": "组织沿革",
+   "note": "openEuler 社区成立、开放原子成立、项目捐赠先后发生。把三份材料分开，才能继续追问哪些资产移交了，技术决策由谁负责，企业和开发者各自还有哪些角色。",
+   "items": [
+    "T139",
+    "T141",
+    "T149"
+   ]
+  },
+  {
+   "era": 8,
+   "title": "同一套软件为什么会有两条后续路线",
+   "label": "分支与版本",
+   "note": "Redis 对后续版本调整许可，Valkey 依据已有版本继续开发。次年 Redis 8 又增加 AGPL 选项。把这三件事放在一起，能看出版本、授权与社区延续各有自己的历史。",
+   "items": [
+    "T162",
+    "T163",
+    "T172"
+   ]
+  },
+  {
+   "era": 8,
+   "title": "一项试验为什么得换设计",
+   "label": "测量与修订",
+   "note": "基准题考察模型能否改好已有程序，随机试验观察熟练开发者实际花多久。到 2026 年，部分开发者已经不愿接受停用 AI 的条件。谁愿意参试，成了估计结果的一部分。",
+   "items": [
+    "T165",
+    "T173",
+    "T176"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "start": "T001",
+   "end": "T002",
+   "kind": "教学",
+   "note": "剑桥团队把程序设计经验写入著作。",
+   "source": {
+    "label": "剑桥大学大事记",
+    "url": "https://www.cst.cam.ac.uk/events/EDSAC99/statistics.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T012",
+   "end": "T014",
+   "kind": "记述",
+   "note": "两位开发者回顾包含早期版本的系统演化。",
+   "source": {
+    "label": "两位作者的论文",
+    "url": "https://archive.computerhistory.org/resources/access/text/2024/05/102734484-05-0008-acc.pdf#page=47",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T015",
+   "end": "T017",
+   "kind": "刊载",
+   "note": "公开信登在家酿计算机俱乐部通讯上。",
+   "source": {
+    "label": "俱乐部通讯所载公开信",
+    "url": "https://archive.computerhistory.org/resources/access/text/2015/02/102740021-05-12-acc.pdf#page=2",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T014",
+   "end": "T018",
+   "kind": "教学",
+   "note": "莱昂斯评注的是这套系统的第六版源码。",
+   "source": {
+    "label": "新南威尔士大学课程史料",
+    "url": "https://cgi.cse.unsw.edu.au/~cs3231/14s1/lectures/Intro.pdf#page=3",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T024",
+   "end": "T025",
+   "kind": "启动",
+   "note": "公告之后开始编写 GNU 软件。",
+   "source": {
+    "label": "斯托曼的 GNU 回忆",
+    "url": "https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=25",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T024",
+   "end": "T028",
+   "kind": "阐释",
+   "note": "宣言吸收了首次公告的部分文字。",
+   "source": {
+    "label": "自由软件基金会史",
+    "url": "https://www.fsf.org/history/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T025",
+   "end": "T029",
+   "kind": "交付",
+   "note": "开发者用磁带交付 GNU Emacs。",
+   "source": {
+    "label": "斯托曼演讲实录",
+    "url": "https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=170",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T030",
+   "end": "T031",
+   "kind": "刊载",
+   "note": "基金会公报刊出早期自由软件定义。",
+   "source": {
+    "label": "自由软件基金会史",
+    "url": "https://www.fsf.org/history/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T030",
+   "end": "T036",
+   "kind": "起草",
+   "note": "基金会发布第一版 GPL。",
+   "source": {
+    "label": "GPL 1.0 原文",
+    "url": "https://opensource.org/license/gpl-1.0",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T019",
+   "end": "T037",
+   "kind": "发行",
+   "note": "伯克利从系统成果中另发可再分发的网络代码。",
+   "source": {
+    "label": "麦库西克的 BSD 史",
+    "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html_original",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T036",
+   "end": "T040",
+   "kind": "修订",
+   "note": "GPL 第二版接续第一版。",
+   "source": {
+    "label": "GPL 第二版文本",
+    "url": "https://www.gnu.org/software/fsfe/projects/ftf/ftf-course.pdf#page=42",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T033",
+   "end": "T041",
+   "kind": "参照",
+   "note": "MINIX 是托瓦兹构思新系统时的教学背景，不能据此推定代码继承。",
+   "source": {
+    "label": "塔嫩鲍姆教材",
+    "url": "https://www.cs.vu.nl/~ast/books/mos2/sample-1.pdf#page=8",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T040",
+   "end": "T042",
+   "kind": "采用",
+   "note": "项目选用这一版许可。",
+   "source": {
+    "label": "Linux 基金会内核史",
+    "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026.pdf#page=9",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T041",
+   "end": "T042",
+   "kind": "改许可",
+   "note": "内核发布之后改用 GPL 第二版。",
+   "source": {
+    "label": "Linux 基金会内核史",
+    "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026.pdf#page=9",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T044",
+   "end": "T046",
+   "kind": "发行",
+   "note": "1.1 是版本史中的首次公开发布。",
+   "source": {
+    "label": "版本记录",
+    "url": "https://www.lua.org/versions.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T045",
+   "end": "T054",
+   "kind": "制规",
+   "note": "项目写下软件收录的准则。",
+   "source": {
+    "label": "Debian 第一版契约",
+    "url": "https://www.debian.org/social_contract.1.0",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T055",
+   "end": "T056",
+   "kind": "背景",
+   "note": "企业的决定成为命名讨论的背景。",
+   "source": {
+    "label": "OSI 组织史",
+    "url": "https://opensource.org/about/history-of-the-open-source-initiative",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T054",
+   "end": "T057",
+   "kind": "改写",
+   "note": "去除特定于 Debian 的指称，形成通用定义。",
+   "source": {
+    "label": "OSI 组织史",
+    "url": "https://opensource.org/about/history-of-the-open-source-initiative",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T055",
+   "end": "T058",
+   "kind": "履行",
+   "note": "预告之后向公众实际交付源码。",
+   "source": {
+    "label": "Mozilla 二十周年回顾",
+    "url": "https://blog.mozilla.org/blogarchive/blog/2018/03/31/mozilla-turns-twenty/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T045",
+   "end": "T059",
+   "kind": "制规",
+   "note": "社区表决通过章程。",
+   "source": {
+    "label": "通过章程的公告",
+    "url": "https://chronicles.debian.org/www/News/1998/19981214c",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T057",
+   "end": "T060",
+   "kind": "阐释",
+   "note": "起草参与者逐条解释规则。",
+   "source": {
+    "label": "佩伦斯论开源定义",
+    "url": "https://www.oreilly.com/openbook/opensources/book/perens.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T048",
+   "end": "T061",
+   "kind": "建制",
+   "note": "服务器开发者成立基金会。",
+   "source": {
+    "label": "Apache 软件基金会史",
+    "url": "https://apache.org/history/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T049",
+   "end": "T062",
+   "kind": "上市",
+   "note": "同一家公司走向公开市场。",
+   "source": {
+    "label": "红帽公司沿革",
+    "url": "https://www.redhat.com/en/about/brand/standards/history",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T049",
+   "end": "T072",
+   "kind": "产品",
+   "note": "红帽推出面向企业的服务器产品。",
+   "source": {
+    "label": "红帽当年发布公告",
+    "url": "https://www.redhat.com/en/about/press-releases/215",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T048",
+   "end": "T075",
+   "kind": "研究",
+   "note": "论文分析了服务器开发档案。",
+   "source": {
+    "label": "两项案例研究全文",
+    "url": "https://mockus.org/papers/mozilla.pdf#page=1",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T058",
+   "end": "T075",
+   "kind": "研究",
+   "note": "论文同时研究 Mozilla。",
+   "source": {
+    "label": "两项案例研究全文",
+    "url": "https://mockus.org/papers/mozilla.pdf#page=1",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T058",
+   "end": "T076",
+   "kind": "翻译",
+   "note": "南非社群翻译 Mozilla 软件。",
+   "source": {
+    "label": "南非团队十月通讯",
+    "url": "https://lwn.net/Articles/12919/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T045",
+   "end": "T082",
+   "kind": "继承",
+   "note": "Ubuntu 首版公告说明以 Debian 为基础。",
+   "source": {
+    "label": "Ubuntu 第一版发布邮件",
+    "url": "https://lists.ubuntu.com/archives/ubuntu-announce/2004-October/000003.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T058",
+   "end": "T083",
+   "kind": "发行",
+   "note": "Mozilla 基金会发布浏览器产品。",
+   "source": {
+    "label": "Mozilla 基金会发布公告",
+    "url": "https://www-archive.mozilla.org/press/mozilla-2004-11-09.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T041",
+   "end": "T087",
+   "kind": "工具",
+   "note": "Linux 内核的开发需要催生新工具。",
+   "source": {
+    "label": "《Pro Git》简史",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T091",
+   "end": "T092",
+   "kind": "配套",
+   "note": "发行版之后配套教材进入项目。",
+   "source": {
+    "label": "喀拉拉邦发展报告",
+    "url": "https://spb.kerala.gov.in/sites/default/files/2021-02/KDR_02_21.pdf#page=44",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T053",
+   "end": "T094",
+   "kind": "讨论",
+   "note": "论文重新讨论集市比喻在交付和支持中的适用性。",
+   "source": {
+    "label": "《开源软件的转变》",
+    "url": "https://aisel.aisnet.org/misq/vol30/iss3/3/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T040",
+   "end": "T098",
+   "kind": "修订",
+   "note": "GNU 通用公共许可证更新到第三版。",
+   "source": {
+    "label": "自由软件基金会许可史",
+    "url": "https://static.fsf.org/nosvn/cle/cle-2014-kuhn.pdf#page=20",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T059",
+   "end": "T100",
+   "kind": "研究",
+   "note": "研究以 Debian 的正式治理安排为对象。",
+   "source": {
+    "label": "《开源社区治理的形成》",
+    "url": "https://blog.iese.edu/ferraro/files/2011/05/The-emergence-of-governance-in-an-open-source-community.pdf#page=5",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T056",
+   "end": "T103",
+   "kind": "争鸣",
+   "note": "作者讨论自由软件与开源称谓的分歧。",
+   "source": {
+    "label": "斯托曼原文及首发说明",
+    "url": "https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=87",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T104",
+   "end": "T107",
+   "kind": "复用",
+   "note": "海地地震响应中使用了 Ushahidi。",
+   "source": {
+    "label": "地震次日行动记录",
+    "url": "https://www.ushahidi.com/about/blog/our-efforts-in-response-to-haitis-earthquake",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T068",
+   "end": "T110",
+   "kind": "分支",
+   "note": "部分成员用新的项目名称继续工作。",
+   "source": {
+    "label": "发起人当年声明",
+    "url": "https://listarchives.documentfoundation.org/www/announce/msg00000.html",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T057",
+   "end": "T111",
+   "kind": "借鉴",
+   "note": "硬件定义明示借鉴开源定义。",
+   "source": {
+    "label": "开源硬件定义",
+    "url": "https://oshwa.org/definition/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T105",
+   "end": "T114",
+   "kind": "研究",
+   "note": "研究者在 GitHub 上观察协作行为。",
+   "source": {
+    "label": "CSCW 研究论文",
+    "url": "https://www.cs.cmu.edu/~xia/resources/Documents/cscw2012_Github-paper-FinalVersion-1.pdf#page=1",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T082",
+   "end": "T118",
+   "kind": "协作",
+   "note": "Ubuntu 合作项目延伸到中文发行版。",
+   "source": {
+    "label": "Canonical 合作公告",
+    "url": "https://ubuntu.com/blog/canonical-and-chinese-standards-body-announce-ubuntu-collaboration",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T105",
+   "end": "T120",
+   "kind": "研究",
+   "note": "研究关注平台记录和仓库的可解释性。",
+   "source": {
+    "label": "MSR 会议论文摘要",
+    "url": "https://www.microsoft.com/en-us/research/publication/the-promises-and-perils-of-mining-github-2/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T121",
+   "end": "T124",
+   "kind": "托管",
+   "note": "项目移交新基金会。",
+   "source": {
+    "label": "CNCF 所存当年报道",
+    "url": "https://www.cncf.io/news/2015/07/21/techcrunch-as-kubernetes-hits-1-0-google-donates-technology-to-newly-formed-cloud-native-computing-foundation/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T105",
+   "end": "T132",
+   "kind": "调查",
+   "note": "平台发布参与者调查及数据。",
+   "source": {
+    "label": "GitHub 调查说明",
+    "url": "https://github.blog/news-insights/the-library/announcing-an-open-data-set-on-the-open-source-community/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T105",
+   "end": "T136",
+   "kind": "收购",
+   "note": "平台完成所有权转移。",
+   "source": {
+    "label": "GitHub 收购完成公告",
+    "url": "https://github.blog/jp/2018-10-26-github-and-microsoft/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T105",
+   "end": "T137",
+   "kind": "服务",
+   "note": "平台增加赞助渠道。",
+   "source": {
+    "label": "GitHub Sponsors 发布说明",
+    "url": "https://github.blog/news-insights/product-news/announcing-github-sponsors-a-new-way-to-contribute-to-open-source/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T138",
+   "end": "T140",
+   "kind": "修订",
+   "note": "同一许可的新版本接受 OSI 审查。",
+   "source": {
+    "label": "中国开源蓝皮书",
+    "url": "https://openinventionnetwork.cn/wp-content/uploads/2021/05/China-Open-Source-Blue-Book%E5%BC%80%E6%BA%90%E8%93%9D%E7%9A%AE%E4%B9%A6.pdf#page=87",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T119",
+   "end": "T142",
+   "kind": "整合",
+   "note": "启动公告列出整合的既有项目。",
+   "source": {
+    "label": "组织沿革",
+    "url": "https://openssf.org/press-release/2020/08/03/technology-and-enterprise-leaders-combine-efforts-to-improve-open-source-security/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T113",
+   "end": "T148",
+   "kind": "标准化",
+   "note": "软件包信息交换格式成为国际标准。",
+   "source": {
+    "label": "Linux 基金会标准公告",
+    "url": "https://www.linuxfoundation.org/press/featured/spdx-becomes-internationally-recognized-standard-for-software-bill-of-materials",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T139",
+   "end": "T149",
+   "kind": "捐赠",
+   "note": "社区启动后进入基金会。",
+   "source": {
+    "label": "社区负责人回顾",
+    "url": "https://www.openeuler.org/zh/news/20221228-summit",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T141",
+   "end": "T149",
+   "kind": "托管",
+   "note": "基金会接受项目捐赠。",
+   "source": {
+    "label": "社区负责人回顾",
+    "url": "https://www.openeuler.org/zh/news/20221228-summit",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T146",
+   "end": "T151",
+   "kind": "续约",
+   "note": "埃塞俄比亚与印度团队续签合作备忘录。",
+   "source": {
+    "label": "MOSIP 合作备忘录说明",
+    "url": "https://www.mosip.io/news_events/ethiopia-s-national-id-program-nidp-extends-their-partnership-with-mosip",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T131",
+   "end": "T155",
+   "kind": "托管",
+   "note": "框架转向基金会治理。",
+   "source": {
+    "label": "PyTorch 治理公告",
+    "url": "https://pytorch.org/blog/pytorchfoundation/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T162",
+   "end": "T163",
+   "kind": "分支",
+   "note": "在旧版本许可下独立延续 Redis 7.2.4。",
+   "source": {
+    "label": "Linux 基金会启动公告",
+    "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T166",
+   "end": "T167",
+   "kind": "争鸣",
+   "note": "批评文章直接针对这份定义。",
+   "source": {
+    "label": "库恩评论",
+    "url": "https://sfconservancy.org/blog/2024/oct/31/open-source-ai-definition-osaid-erodes-foss/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T101",
+   "end": "T172",
+   "kind": "采用",
+   "note": "第三版 AGPL 成为新的许可选项。",
+   "source": {
+    "label": "Redis 8.0 版本说明",
+    "url": "https://redis.io/docs/latest/operate/oss_and_stack/stack-with-enterprise/release-notes/redisce/redisos-8.0-release-notes/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T162",
+   "end": "T172",
+   "kind": "改许可",
+   "note": "Redis 8 在原双许可之外增加 AGPL 选项。",
+   "source": {
+    "label": "Redis 8.0 版本说明",
+    "url": "https://redis.io/docs/latest/operate/oss_and_stack/stack-with-enterprise/release-notes/redisce/redisos-8.0-release-notes/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T173",
+   "end": "T176",
+   "kind": "修订",
+   "note": "同一研究团队解释下一阶段的试验设计。",
+   "source": {
+    "label": "METR 方法更新",
+    "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "access": "页面记录"
+   }
+  },
+  {
+   "start": "T156",
+   "end": "T178",
+   "kind": "延续",
+   "note": "会议举办者回顾由研讨会发展为开源周的过程。",
+   "source": {
+    "label": "联合国会后报告",
+    "url": "https://unite.un.org/en/news/open-source-week-2026-forging-future-digital-cooperation",
+    "access": "检索摘录"
+   }
+  },
+  {
+   "start": "T137",
+   "end": "T180",
+   "kind": "统计",
+   "note": "运营者披露自服务推出以来的累计赞助金额。",
+   "source": {
+    "label": "GitHub 赞助里程碑报告",
+    "url": "https://github.blog/open-source/maintainers/100-million-for-open-source-a-milestone-built-by-the-community/",
+    "access": "页面记录"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "T001",
+   "year": 1949,
+   "era": 1,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "英国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "剑桥的 EDSAC 跑通程序",
+   "account": "5 月 6 日，威尔克斯领导建造的 EDSAC 打印出平方数。后来，机房把常用程序保存在纸带上，使用者可以复制后接入自己的程序。",
+   "question": "同一段计算步骤，怎样供许多人反复使用？",
+   "sources": [
+    {
+     "label": "剑桥大学模拟器说明",
+     "url": "https://www.cl.cam.ac.uk/~mr10/Edsac.html",
+     "access": "页面记录"
+    },
+    {
+     "label": "剑桥机房档案",
+     "url": "https://www.cst.cam.ac.uk/events/EDSAC99/booklet.pdf#page=29",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 1,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 6,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T002",
+   "year": 1951,
+   "era": 1,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "英国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "一本教人组装程序的书",
+   "account": "威尔克斯、惠勒与吉尔合著程序设计著作，介绍子程序的使用。书中的方法和机房的纸带库，让后来者能从已有程序出发。",
+   "question": "别人写的程序，需要配上怎样的说明？",
+   "sources": [
+    {
+     "label": "剑桥大学大事记",
+     "url": "https://www.cst.cam.ac.uk/events/EDSAC99/statistics.html",
+     "access": "页面记录"
+    },
+    {
+     "label": "EDSAC 馆藏手册",
+     "url": "https://www.cst.cam.ac.uk/events/EDSAC99/booklet.pdf#page=29",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 2,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 6,
+   "fields": [
+    "计算机科学",
+    "教育与传播"
+   ],
+   "terms": "Maurice Wilkes David Wheeler Stanley Gill The Preparation of Programs for an Electronic Digital Computer"
+  },
+  {
+   "id": "T003",
+   "year": 1951,
+   "era": 1,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "霍珀接手整理子程序的工作",
+   "account": "格蕾丝·霍珀在口述史中回忆，她受命把团队已有的子程序集中起来，建一座大家都能用的库，还得想办法让人找到所需的程序。",
+   "question": "程序多了，怎样找到合用的那一段？",
+   "sources": [
+    {
+     "label": "计算机历史博物馆口述史",
+     "url": "https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf#page=7",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 6,
+   "fields": [
+    "计算机科学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T004",
+   "year": 1955,
+   "era": 1,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "买同一种机器的用户成立 SHARE",
+   "account": "8 月，使用 IBM 计算机的代表在圣莫尼卡会面。成员交换自己写的程序和文档，别处的机房有机会少做一遍相同的工作。",
+   "question": "互相借程序，怎样成为一项长期安排？",
+   "sources": [
+    {
+     "label": "SHARE 会史",
+     "url": "https://blog.share.org/Article/65-years-of-shared-history-and-knowledge",
+     "access": "页面记录"
+    },
+    {
+     "label": "SHARE 手册馆藏",
+     "url": "https://www.computerhistory.org/revolution/mainframe-computers/7/172/696",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 3,
+   "topics": [
+    "复用与模块",
+    "协作与分工"
+   ],
+   "page": 6,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T005",
+   "year": 1956,
+   "era": 1,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "两家企业共制一套输入输出系统",
+   "account": "通用汽车与北美航空的人员合作，为 IBM 704 开发 GM-NAA I/O 系统并投入运行。两家企业要处理的作业不同，却需要相似的调度工具。",
+   "question": "企业愿意从哪部分工作开始合作？",
+   "sources": [
+    {
+     "label": "IT 史学会人物档案",
+     "url": "https://ithistory.org/honoree/owen-r-mock",
+     "access": "页面记录"
+    },
+    {
+     "label": "帕特里克口述史",
+     "url": "https://archive.computerhistory.org/resources/access/text/2013/05/102657941-05-01-acc.pdf#page=115",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "企业与创新"
+   ],
+   "page": 6,
+   "fields": [
+    "计算机科学",
+    "经济学",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T006",
+   "year": 1960,
+   "era": 1,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "欧洲与北美",
+   "regions": [
+    "欧洲",
+    "北美洲"
+   ],
+   "title": "怎样跨越机器的差异描述算法",
+   "account": "欧美研究者在 1958 年苏黎世会议后继续修订算法语言，发表 ALGOL 60 报告。各地实现者可以依照同一份公开说明编写自己的程序。",
+   "question": "共同的语言规范和共同的代码各解决什么问题？",
+   "sources": [
+    {
+     "label": "ALGOL 60 原始报告",
+     "url": "https://softwarepreservation.computerhistory.org/ALGOL/report/Algol60_report_CACM_1960_June.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "科学、硬件与知识"
+   ],
+   "page": 7,
+   "fields": [
+    "计算机科学",
+    "教育与传播"
+   ],
+   "terms": "Peter Naur Report on the Algorithmic Language ALGOL 60"
+  },
+  {
+   "id": "T007",
+   "year": 1961,
+   "era": 1,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "用户自己办起程序图书馆",
+   "account": "早期 PDP-1 用户在马萨诸塞州聚会，筹办程序库。由此起步的 DEC 用户协会 DECUS 收集和分发会员贡献的程序。",
+   "question": "谁来挑选、保管和传递捐来的程序？",
+   "sources": [
+    {
+     "label": "计算机历史博物馆 DECUS 史",
+     "url": "https://www.computerhistory.org/pdp-1/decus/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 4,
+   "topics": [
+    "复用与模块",
+    "协作与分工"
+   ],
+   "page": 7,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T008",
+   "year": 1964,
+   "era": 1,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "学生也能直接使用计算机",
+   "account": "5 月 1 日，达特茅斯学院两台终端上的 BASIC 程序同时运行成功。分时系统让更多师生能亲手写程序、试程序。",
+   "question": "给更多人使用机器的机会，还要教会他们什么？",
+   "sources": [
+    {
+     "label": "达特茅斯学院校史",
+     "url": "https://www.dartmouth.edu/basicfifty/basic.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "本地社群与教育"
+   ],
+   "page": 7,
+   "fields": [
+    "创新研究",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T009",
+   "year": 1968,
+   "era": 1,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "德国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "麦克罗伊建议为软件部件编目录",
+   "account": "在加米施举行的软件工程会议上，麦克罗伊提出，常用程序可以按精度、速度等条件组成系列，供人像挑选工业零件那样选用。",
+   "question": "复用一个部件以前，使用者得先知道什么？",
+   "sources": [
+    {
+     "label": "北约软件工程会议论文",
+     "url": "https://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF#page=79",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "科学、硬件与知识"
+   ],
+   "page": 7,
+   "fields": [
+    "计算机科学",
+    "经济学"
+   ],
+   "terms": "M. D. McIlroy Mass Produced Software Components NATO"
+  },
+  {
+   "id": "T010",
+   "year": 1969,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "一份未完成的想法也可以传阅",
+   "account": "4 月，史蒂夫·克罗克在 RFC 3 中说明网络工作组的写作惯例。作者可以提出尚无答案的问题，记录也可以很短。",
+   "question": "怎样让还没想清楚的人愿意先开口？",
+   "sources": [
+    {
+     "label": "RFC 3 原文",
+     "url": "https://www.rfc-editor.org/pdfrfc/rfc3.txt.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 9,
+   "fields": [
+    "软件工程",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T011",
+   "year": 1969,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "IBM 开始为部分软件单独定价",
+   "account": "6 月，IBM 宣布调整定价办法，对一部分程序产品另行收费。同期报道还列出了软件包的价格。软件作为独立商品更加显眼。",
+   "question": "买下计算机，是否也买到了程序的全部权利？",
+   "sources": [
+    {
+     "label": "Datamation 当期报道",
+     "url": "https://bitsavers.computerhistory.org/magazines/Datamation/196907.pdf#page=35",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 5,
+   "topics": [
+    "自由与许可",
+    "企业与创新"
+   ],
+   "page": 9,
+   "fields": [
+    "法学",
+    "经济学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T012",
+   "year": 1969,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "贝尔实验室的早期 UNIX",
+   "account": "汤普森和里奇等人在贝尔实验室开始探索新系统。两人后来把运行在 PDP-7 上的早期版本追溯到 1969 至 1970 年间。",
+   "question": "一个实验室的系统，怎样进入别处的机房？",
+   "sources": [
+    {
+     "label": "博物馆 UNIX 史",
+     "url": "https://www.computerhistory.org/timeline/1969/",
+     "access": "页面记录"
+    },
+    {
+     "label": "两位作者的论文",
+     "url": "https://archive.computerhistory.org/resources/access/text/2024/05/102734484-05-0008-acc.pdf#page=47",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 6,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 9,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T013",
+   "year": 1972,
+   "era": 2,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "模块的边界划在哪里",
+   "account": "戴维·帕纳斯用同一个程序比较两种拆分办法。他建议把可能变化的设计决定藏在模块内部，让其他部分尽量少受牵连。",
+   "question": "两组人能各改一处，又不必事事协调吗？",
+   "sources": [
+    {
+     "label": "帕纳斯论文",
+     "url": "https://john.cs.olemiss.edu/~hcc/csci658/notes/localcopy/Parnas_Criteria_Decomposing.pdf#page=4",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 9,
+   "fields": [
+    "软件工程",
+    "创新研究"
+   ],
+   "terms": "David L. Parnas On the Criteria To Be Used in Decomposing Systems into Modules information hiding"
+  },
+  {
+   "id": "T014",
+   "year": 1974,
+   "era": 2,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "一篇论文把 UNIX 讲给同行",
+   "account": "里奇和汤普森在《ACM 通讯》介绍 UNIX 的文件、进程和命令解释器。读者可以从公开论文理解设计，取得系统源码则另有途径。",
+   "question": "读到设计原理，和读到实现代码，差别在哪里？",
+   "sources": [
+    {
+     "label": "计算机历史博物馆所藏论文",
+     "url": "https://archive.computerhistory.org/resources/access/text/2024/05/102734484-05-0008-acc.pdf#page=47",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "科学、硬件与知识"
+   ],
+   "page": 9,
+   "fields": [
+    "计算机科学",
+    "教育与传播"
+   ],
+   "terms": "Dennis Ritchie Ken Thompson The UNIX Time-Sharing System"
+  },
+  {
+   "id": "T015",
+   "year": 1975,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "家酿计算机俱乐部印出第一期通讯",
+   "account": "在加州，业余爱好者带着各自的设备和难题参加聚会。弗雷德·摩尔把初次聚会的消息写进通讯，带到会场之外。",
+   "question": "爱好者怎样找到可以相互请教的伙伴？",
+   "sources": [
+    {
+     "label": "计算机历史博物馆藏创刊号",
+     "url": "https://www.computerhistory.org/revolution/personal-computers/17/312/1138",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "本地社群与教育"
+   ],
+   "page": 10,
+   "fields": [
+    "组织与管理",
+    "社会学与人类学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T016",
+   "year": 1975,
+   "era": 2,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《人月神话》质疑简单增员",
+   "account": "弗雷德·布鲁克斯据大型软件工程的经验提出，给进度落后的项目增派人手，培训与沟通的成本反而可能让项目更晚完工。",
+   "question": "开放参与以后，新增的协调成本由谁承担？",
+   "sources": [
+    {
+     "label": "计算机历史博物馆书目",
+     "url": "https://www.computerhistory.org/revolution/mainframe-computers/7/164/661",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 10,
+   "fields": [
+    "软件工程",
+    "经济学"
+   ],
+   "terms": "Frederick Brooks The Mythical Man-Month"
+  },
+  {
+   "id": "T017",
+   "year": 1976,
+   "era": 2,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "谁付写程序的工钱",
+   "account": "2 月 3 日，比尔·盖茨在致计算机爱好者的公开信中批评未经付费复制 BASIC 的做法，追问开发者怎样收回投入。",
+   "question": "软件容易复制，开发它的人靠什么生活？",
+   "sources": [
+    {
+     "label": "俱乐部通讯所载公开信",
+     "url": "https://archive.computerhistory.org/resources/access/text/2015/02/102740021-05-12-acc.pdf#page=2",
+     "access": "页面记录"
+    },
+    {
+     "label": "通讯影印件",
+     "url": "https://bitsavers.computerhistory.org/pdf/homebrewCC/HCC_Newsletter_V2_N01.pdf#page=2",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 7,
+   "topics": [
+    "自由与许可",
+    "企业与创新"
+   ],
+   "page": 10,
+   "fields": [
+    "法学",
+    "经济学"
+   ],
+   "terms": "Bill Gates An Open Letter to Hobbyists"
+  },
+  {
+   "id": "T018",
+   "year": 1977,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "澳大利亚",
+   "regions": [
+    "大洋洲"
+   ],
+   "title": "莱昂斯带学生逐行阅读 UNIX",
+   "account": "新南威尔士大学的约翰·莱昂斯为第六版 UNIX 源码写下评注。课堂可以沿着真实操作系统的代码，追问设计为何如此。",
+   "question": "能在课堂上读源码，能否把它分发给其他人？",
+   "sources": [
+    {
+     "label": "新南威尔士大学课程史料",
+     "url": "https://cgi.cse.unsw.edu.au/~cs3231/14s1/lectures/Intro.pdf#page=3",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "本地社群与教育"
+   ],
+   "page": 10,
+   "fields": [
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T019",
+   "year": 1978,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "伯克利把改进装进一盘磁带",
+   "account": "3 月，比尔·乔伊提供第一盘伯克利软件发行版 BSD 磁带。使用者可以一次取得一组工具。早期发行物仍处在 UNIX 原有的授权环境中。",
+   "question": "一套软件里的各部分，能否分别流通？",
+   "sources": [
+    {
+     "label": "USENIX 史料",
+     "url": "https://www.usenix.org/legacy/publications/login/2003-04/openpdfs/usenixnews.pdf#page=2",
+     "access": "页面记录"
+    },
+    {
+     "label": "麦库西克的 BSD 史",
+     "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html_original",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 8,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 10,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T020",
+   "year": 1978,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "拨一通电话，进入电子公告板",
+   "account": "芝加哥两位计算机爱好者克里斯滕森和苏斯建成 CBBS。使用者可以从远处拨入，留下信息给以后上线的人。",
+   "question": "人不必同时到场，讨论会怎样改变？",
+   "sources": [
+    {
+     "label": "1978 年 CBBS 使用手册",
+     "url": "https://archive.computerhistory.org/resources/access/text/2024/05/102734485-05-0002-acc.pdf#page=35",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 11,
+   "fields": [
+    "社会学与人类学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T021",
+   "year": 1979,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "大学生组织计算机之间的讨论组",
+   "account": "杜克大学研究生特拉斯科特和埃利斯发起 Usenet，借助相连的计算机传递讨论。这类新闻组后来成为发布软件和招募合作者的场所。",
+   "question": "一条求助消息能传到多远？",
+   "sources": [
+    {
+     "label": "杜克大学校史",
+     "url": "https://www.today.duke.edu/2010/05/usenet.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 11,
+   "fields": [
+    "社会学与人类学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T022",
+   "year": 1980,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "计算机程序写入美国版权法条文",
+   "account": "美国修法补入计算机程序的定义，并调整第 117 条，列出在特定条件下可以复制或改编程序的情形。",
+   "question": "法律已经规定的权利和作者另行授予的权利怎样衔接？",
+   "sources": [
+    {
+     "label": "美国版权局年度报告",
+     "url": "https://www.copyright.gov/reports/annual/archive/ar-1981.pdf#page=11",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 11,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T023",
+   "year": 1982,
+   "era": 2,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "排版系统把说明和程序写在一起",
+   "account": "斯坦福大学保存的 TeX 源文件中，克努特在程序片段之间穿插设计说明，并在开头提示读者另存修改。源码本身也可以成为一本读物。",
+   "question": "后人如何读懂当初写程序的理由？",
+   "sources": [
+    {
+     "label": "斯坦福所藏 TeX 源文件",
+     "url": "https://cs.stanford.edu/content/contacting-donald-knuth/programs/tex.web",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "科学、硬件与知识"
+   ],
+   "page": 11,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T024",
+   "year": 1983,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "一封招募信邀请人们合写操作系统",
+   "account": "9 月 27 日，理查德·斯托曼宣布 GNU 计划，列出要做的部件并征集帮助。目标是一套兼容 UNIX、用户能自由分享的操作系统。",
+   "question": "要让使用者有选择，需要补齐哪些部件？",
+   "sources": [
+    {
+     "label": "GNU 首次公告",
+     "url": "https://www.gnu.org/doc/Press-use/fsfs3-hardcover.pdf#page=38",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 9,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 13,
+   "fields": [
+    "组织与管理",
+    "科学技术与社会"
+   ],
+   "terms": "Richard Stallman Free Software"
+  },
+  {
+   "id": "T025",
+   "year": 1984,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "GNU 开始动工",
+   "account": "斯托曼回忆，他在 1 月离开麻省理工学院，开始编写 GNU 软件。9 月，他动手开发文本编辑器 GNU Emacs。",
+   "question": "一套系统还没完成，哪些部分已经值得分享？",
+   "sources": [
+    {
+     "label": "斯托曼的 GNU 回忆",
+     "url": "https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=25",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 13,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": "Richard Stallman"
+  },
+  {
+   "id": "T026",
+   "year": 1984,
+   "era": 3,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "克努特提出文学化编程",
+   "account": "克努特在《计算机杂志》介绍 WEB 系统与文学化编程，把向读者说明程序的思路当作编程本身的一部分。",
+   "question": "怎样把设计者的理解也传给下一位修改者？",
+   "sources": [
+    {
+     "label": "《Literate Programming》",
+     "url": "https://academic.oup.com/comjnl/article-abstract/27/2/97/343244",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "科学、硬件与知识"
+   ],
+   "page": 13,
+   "fields": [
+    "计算机科学",
+    "教育与传播"
+   ],
+   "terms": "Donald Knuth Literate Programming"
+  },
+  {
+   "id": "T027",
+   "year": 1984,
+   "era": 3,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "一群程序员的共同信念进入公众视野",
+   "account": "史蒂文·利维出版《黑客》。他用人物故事描述热衷探究机器、动手试验和交流知识的文化，并以黑客伦理概括其中的价值观。",
+   "question": "一种圈内惯例，怎样成为能够公开辩论的主张？",
+   "sources": [
+    {
+     "label": "利维的著作介绍",
+     "url": "https://www.stevenlevy.com/hackers-heroes-of-the-computer-revolution",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 13,
+   "fields": [
+    "社会学与人类学",
+    "科学技术与社会"
+   ],
+   "terms": "Steven Levy Hackers Heroes of the Computer Revolution"
+  },
+  {
+   "id": "T028",
+   "year": 1985,
+   "era": 3,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《GNU 宣言》为分享软件辩护",
+   "account": "斯托曼撰写《GNU 宣言》，解释发起计划的理由，争取程序员加入，并回应人们对报酬与合作方式的疑问。",
+   "question": "为什么要把分享软件看作一种自由？",
+   "sources": [
+    {
+     "label": "自由软件基金会史",
+     "url": "https://www.fsf.org/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 10,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 13,
+   "fields": [
+    "法学",
+    "社会学与人类学",
+    "科学技术与社会"
+   ],
+   "terms": "Richard Stallman The GNU Manifesto"
+  },
+  {
+   "id": "T029",
+   "year": 1985,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "斯托曼给磁带开出价钱",
+   "account": "GNU Emacs 已经可以使用。斯托曼回忆，他向没有网络下载条件的人邮寄装有编辑器的磁带，每份收取 150 美元。",
+   "question": "允许别人复制以后，哪些服务仍然有人付费？",
+   "sources": [
+    {
+     "label": "斯托曼演讲实录",
+     "url": "https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=170",
+     "access": "页面记录"
+    },
+    {
+     "label": "GNU 开发史",
+     "url": "https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=25",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新",
+    "维护与资金"
+   ],
+   "page": 14,
+   "fields": [
+    "经济学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T030",
+   "year": 1985,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "自由软件基金会成立",
+   "account": "自由软件基金会成立，斯托曼担任主席。GNU 由此有了长期承担组织和支持工作的机构，后来也由它维护 GNU 许可证。",
+   "question": "志愿者在写代码，谁来照管共同事务？",
+   "sources": [
+    {
+     "label": "自由软件基金会史",
+     "url": "https://www.fsf.org/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力"
+   ],
+   "page": 14,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T031",
+   "year": 1986,
+   "era": 3,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "自由软件有了公开的定义",
+   "account": "自由软件基金会在第一期公报中刊出早期定义，把使用者能做什么写成可讨论的文字。今天常见的表述经历过多次修订。",
+   "question": "如何把价值主张写成可以核对的条件？",
+   "sources": [
+    {
+     "label": "基金会公报沿革",
+     "url": "https://www.fsf.org/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 14,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": "FSF Free Software Definition"
+  },
+  {
+   "id": "T032",
+   "year": 1987,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "GNU 编译器发布测试版",
+   "account": "3 月 22 日，GCC 0.9 对外发布。编译器把源程序变成机器可运行的程序。能拿到这样的工具，才便于亲手验证修改。",
+   "question": "只交付源码，接手人就能重新构建软件吗？",
+   "sources": [
+    {
+     "label": "GCC 版本档案",
+     "url": "https://gcc.gnu.org/releases.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 14,
+   "fields": [
+    "计算机科学",
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T033",
+   "year": 1987,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "荷兰",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "一套为上课设计的操作系统",
+   "account": "阿姆斯特丹自由大学的塔嫩鲍姆发布 MINIX，用一套小型类 UNIX 系统教授操作系统原理，读者可以把教材和真实代码对起来读。",
+   "question": "学习用的系统和供日常使用的系统相差多远？",
+   "sources": [
+    {
+     "label": "塔嫩鲍姆教材",
+     "url": "https://www.cs.vu.nl/~ast/books/mos2/sample-1.pdf#page=8",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "本地社群与教育"
+   ],
+   "page": 14,
+   "fields": [
+    "计算机科学",
+    "软件工程",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T034",
+   "year": 1988,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "会员共同出资支持 X 窗口系统",
+   "account": "麻省理工学院成立由会员资助的 X 联盟，负责技术方向和日常管理。不同成员需要共同维护一套能长期使用的图形窗口系统。",
+   "question": "多人出资和共同决策是一回事吗？",
+   "sources": [
+    {
+     "label": "X 联盟沿革",
+     "url": "https://www.x.org/XConsortium/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "维护与资金"
+   ],
+   "page": 15,
+   "fields": [
+    "计算机科学",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T035",
+   "year": 1988,
+   "era": 3,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《创新的来源》把目光转向使用者",
+   "account": "埃里克·冯·希佩尔梳理不同产业的创新来源，说明使用者也可能首先发明和改进产品。这个问题后来被带入开源研究。",
+   "question": "使用者在什么条件下也会成为开发者？",
+   "sources": [
+    {
+     "label": "作者公开的著作章节",
+     "url": "https://web.mit.edu/evhippel/www/books/sources/Chapter2.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 15,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": "Eric von Hippel The Sources of Innovation"
+  },
+  {
+   "id": "T036",
+   "year": 1989,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "GNU 通用公共许可证第一版",
+   "account": "自由软件基金会公布 GPL 第一版。它把复制、修改和再分发的许可同后续分发条件连在一起，让下一位接收者也能获得相应的自由。",
+   "question": "权利怎样随着一份修改过的软件继续传递？",
+   "sources": [
+    {
+     "label": "GPL 1.0 原文",
+     "url": "https://opensource.org/license/gpl-1.0",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 11,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 15,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T037",
+   "year": 1989,
+   "era": 3,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "伯克利单独发行网络代码",
+   "account": "6 月，伯克利把自己编写的网络代码和工具作为 Networking Release 1 发布。使用者可以自由再分发这一部分，整套系统的情况则不同。",
+   "question": "一套复杂系统，哪些部分可以先独立出来？",
+   "sources": [
+    {
+     "label": "麦库西克的 BSD 史",
+     "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html_original",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 12,
+   "topics": [
+    "复用与模块",
+    "自由与许可"
+   ],
+   "page": 15,
+   "fields": [
+    "计算机科学",
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T038",
+   "year": 1990,
+   "era": 3,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "奥斯特罗姆研究使用者的自治",
+   "account": "埃莉诺·奥斯特罗姆出版《公共事物的治理》，讨论人们如何共同管理灌溉系统等资源。这些经验给研究软件社区留下一个比较问题。",
+   "question": "程序可以无限复制，维护者的精力也可以吗？",
+   "sources": [
+    {
+     "label": "剑桥大学出版社书目",
+     "url": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "维护与资金"
+   ],
+   "page": 15,
+   "fields": [
+    "经济学",
+    "组织与管理",
+    "政治学与公共政策"
+   ],
+   "terms": "Elinor Ostrom Governing the Commons"
+  },
+  {
+   "id": "T039",
+   "year": 1991,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "荷兰",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "Python 从研究所走上新闻组",
+   "account": "2 月，吉多·范罗苏姆把自己在荷兰数学与计算机科学研究中心开发的 Python 发到 Usenet。一种为日常工作编写的语言有了远方的试用者。",
+   "question": "实验室怎样找到第一批外部使用者？",
+   "sources": [
+    {
+     "label": "Python 官方常见问题",
+     "url": "https://docs.python.org/3/faq/general.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 17,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T040",
+   "year": 1991,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "GPL 第二版公布",
+   "account": "6 月，自由软件基金会发布 GPL 第二版，说明分发目标代码时提供相应源代码的不同做法。次年，Linux 内核选用了这个版本。",
+   "question": "拿到可执行文件的人，如何再拿到源码？",
+   "sources": [
+    {
+     "label": "GPL 第二版文本",
+     "url": "https://www.gnu.org/software/fsfe/projects/ftf/ftf-course.pdf#page=42",
+     "access": "页面记录"
+    },
+    {
+     "label": "Linux 基金会内核史",
+     "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026.pdf#page=9",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 17,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T041",
+   "year": 1991,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "芬兰",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "赫尔辛基的学生发布 Linux 内核",
+   "account": "托瓦兹在学生时代启动自己的内核项目。公开发布后，远方的使用者也能试用它。首发和采用后来熟悉的许可证发生在不同年份。",
+   "question": "一个人做的实验怎样变成共同开发的系统？",
+   "sources": [
+    {
+     "label": "Linux 基金会回顾",
+     "url": "https://www.linuxfoundation.org/blog/blog/the-linux-foundation-its-not-just-the-linux-operating-system",
+     "access": "页面记录"
+    },
+    {
+     "label": "内核发展史",
+     "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026.pdf#page=9",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 13,
+   "topics": [
+    "复用与模块",
+    "协作与分工"
+   ],
+   "page": 17,
+   "fields": [
+    "计算机科学",
+    "软件工程"
+   ],
+   "terms": "Linus Torvalds"
+  },
+  {
+   "id": "T042",
+   "year": 1992,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "芬兰",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "Linux 采用 GPL 第二版",
+   "account": "托瓦兹改变了内核的分发条件。Linux 内核和 GNU 已有的编译器等部件可以组合，形成一套能实际使用的自由操作系统。",
+   "question": "各自开发的部件靠什么拼成一套系统？",
+   "sources": [
+    {
+     "label": "Linux 基金会内核史",
+     "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFResearch_35YearsofLinux_Report_2026.pdf#page=9",
+     "access": "页面记录"
+    },
+    {
+     "label": "GNU 项目回忆",
+     "url": "https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=33",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "自由与许可"
+   ],
+   "page": 17,
+   "fields": [
+    "计算机科学",
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T043",
+   "year": 1993,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "瑞士",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "欧洲核子研究中心放出万维网软件",
+   "account": "4 月 30 日，CERN 宣布将基础行模式客户端、服务器和公共代码库置于公有领域。声明具体列出了三项软件。",
+   "question": "公开通信规则以后，为什么还要提供能运行的程序？",
+   "sources": [
+    {
+     "label": "CERN 授权档案",
+     "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 14,
+   "topics": [
+    "自由与许可",
+    "科学、硬件与知识"
+   ],
+   "page": 18,
+   "fields": [
+    "计算机科学",
+    "法学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T044",
+   "year": 1993,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "巴西",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "里约的工程项目催生 Lua",
+   "account": "里约热内卢天主教大学的技术团队为了让工程软件更容易扩展，设计了 Lua。早期版本先满足合作项目的需要，次年才对外发布。",
+   "question": "一门语言怎样从工程现场走向外部用户？",
+   "sources": [
+    {
+     "label": "Lua 作者的语言史",
+     "url": "https://www.lua.org/doc/hopl.pdf#page=3",
+     "access": "页面记录"
+    },
+    {
+     "label": "版本记录",
+     "url": "https://www.lua.org/versions.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 18,
+   "fields": [
+    "计算机科学",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T045",
+   "year": 1993,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "默多克发起 Debian",
+   "account": "8 月 16 日，伊恩·默多克宣布发起 Debian，邀请更多人参与组织一套 Linux 发行版。把程序选进来、装到一起，也需要有人合作。",
+   "question": "一个发行版怎样让用户参与制作？",
+   "sources": [
+    {
+     "label": "Debian 项目史",
+     "url": "https://wiki.debian.org/DebianHistory",
+     "access": "页面记录"
+    },
+    {
+     "label": "《Debian 宣言》",
+     "url": "https://www.debian.org/doc/manuals/project-history/manifesto",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "组织与权力"
+   ],
+   "page": 18,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T046",
+   "year": 1994,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "巴西",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "Lua 有了外部使用者能取得的版本",
+   "account": "7 月 8 日，Lua 1.1 发布。这是项目版本史所记载的首次公开发布。项目的诞生、首次发布和后来采用的许可可以分别追溯。",
+   "question": "一个项目的生日应当记在哪一年？",
+   "sources": [
+    {
+     "label": "Lua 版本史",
+     "url": "https://www.lua.org/versions.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 18,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T047",
+   "year": 1994,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "FreeBSD 以新的代码基础重建系统",
+   "account": "11 月，FreeBSD 团队发布面向个人计算机的 2.0 版，明确说明它基于伯克利的 4.4BSD-Lite。旧有研究成果有了新的维护者。",
+   "question": "一个研究团队留下的代码，怎样由另一个团队续写？",
+   "sources": [
+    {
+     "label": "FreeBSD 2.0 公告",
+     "url": "https://www.freebsd.org/releases/2.0/announce/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 19,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T048",
+   "year": 1995,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "各自修补的网站程序怎样合在一起",
+   "account": "2 月，一小群网站管理员通过邮件交换对 NCSA 服务器的修改。大家把分散的补丁汇集、测试，逐渐形成 Apache HTTP 服务器。",
+   "question": "谁来判断不同地方的补丁能否一起使用？",
+   "sources": [
+    {
+     "label": "Apache 软件基金会史",
+     "url": "https://apache.org/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 15,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 19,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T049",
+   "year": 1995,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "卖软件的人和做发行版的人联手",
+   "account": "鲍勃·扬经营软件销售，马克·尤因制作 Linux 发行版。两人联手组成红帽软件公司，把发行和销售组织到了一起。",
+   "question": "允许客户继续分发，企业怎样经营？",
+   "sources": [
+    {
+     "label": "红帽公司沿革",
+     "url": "https://www.redhat.com/en/about/brand/standards/history",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新",
+    "中国与世界"
+   ],
+   "page": 19,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T050",
+   "year": 1995,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "日本",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "松本行弘把 Ruby 交给日语社群",
+   "account": "12 月，松本行弘把 Ruby 0.95 发到日本国内的新闻组。项目先在熟悉的语言环境里取得使用者，再逐步接触其他地区的程序员。",
+   "question": "最初的讨论使用什么语言，谁就更容易加入？",
+   "sources": [
+    {
+     "label": "Ruby 作者自述",
+     "url": "https://www.ruby-lang.org/en/documentation/faq/1/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "本地社群与教育"
+   ],
+   "page": 19,
+   "fields": [
+    "计算机科学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T051",
+   "year": 1996,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "德国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "一封邮件招募共同开发桌面的伙伴",
+   "account": "10 月 14 日，马蒂亚斯·埃特里希在 Usenet 发起 KDE 计划，希望为使用 UNIX 系统的人提供协调一致的桌面环境。",
+   "question": "不同团队编写的程序，如何让普通人用得顺手？",
+   "sources": [
+    {
+     "label": "KDE 的十五周年记录",
+     "url": "https://dot.kde.org/2011/10/05/freedom-15-years-party/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 20,
+   "fields": [
+    "计算机科学",
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T052",
+   "year": 1996,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "互联网标准怎样形成",
+   "account": "RFC 2026 系统说明互联网标准的制定过程，把公开、公平和经过技术检验列入目标。一项规范可以交给多个团队各自实现。",
+   "question": "开放标准和开源实现，各允许别人接手什么？",
+   "sources": [
+    {
+     "label": "RFC 2026 原文",
+     "url": "https://www.rfc-editor.org/pdfrfc/rfc2026.txt.pdf#page=4",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "科学、硬件与知识"
+   ],
+   "page": 20,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T053",
+   "year": 1997,
+   "era": 4,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《大教堂与集市》引发讨论",
+   "account": "埃里克·雷蒙把对 Linux 等开发经验的观察写成文章，以两种组织方式作比。他主张尽早发布、频繁发布，让用户参加调试。",
+   "question": "参与者增加，发现和解决问题就一定更快吗？",
+   "sources": [
+    {
+     "label": "斯坦福所存论文",
+     "url": "https://web.stanford.edu/class/me228/pdf/cathedral-bazaar.pdf#page=1",
+     "access": "页面记录"
+    },
+    {
+     "label": "作者的集市条目",
+     "url": "https://catb.org/jargon/html/B/bazaar.html",
+     "access": "检索摘录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 20,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": "Eric S. Raymond The Cathedral and the Bazaar"
+  },
+  {
+   "id": "T054",
+   "year": 1997,
+   "era": 4,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "Debian 说明哪些程序可以收进来",
+   "account": "7 月 5 日，社区批准《社群契约》第一版及自由软件指导方针。佩伦斯起草的文件经过一个月的邮件讨论，第八条特别说明权利不应依附于 Debian。",
+   "question": "一套发行版如何对千百份不同来源的软件作出共同承诺？",
+   "sources": [
+    {
+     "label": "Debian 第一版契约",
+     "url": "https://www.debian.org/social_contract.1.0",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 16,
+   "topics": [
+    "自由与许可",
+    "组织与权力"
+   ],
+   "page": 20,
+   "fields": [
+    "法学"
+   ],
+   "terms": "Bruce Perens Debian Free Software Guidelines DFSG"
+  },
+  {
+   "id": "T055",
+   "year": 1998,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "网景宣布要公布浏览器源码",
+   "account": "1 月，网景宣布将公布浏览器源码。企业作出决定、倡导者讨论名称、开发者取得代码，是这一年可以分别定位的三件事。",
+   "question": "一家公司为什么愿意让外部开发者接触核心产品？",
+   "sources": [
+    {
+     "label": "Mozilla 二十周年回顾",
+     "url": "https://blog.mozilla.org/blogarchive/blog/2018/03/31/mozilla-turns-twenty/",
+     "access": "页面记录"
+    },
+    {
+     "label": "OSI 组织史",
+     "url": "https://opensource.org/about/history-of-the-open-source-initiative",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 22,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T056",
+   "year": 1998,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "一种已有的实践得到新名称",
+   "account": "2 月 3 日，倡导者在帕洛阿尔托讨论怎样向更广泛的听众解释软件协作，选用了克里斯廷·彼得森提出的 open source 一词。",
+   "question": "换一种说法，哪些人会更愿意加入讨论？",
+   "sources": [
+    {
+     "label": "开源促进会沿革",
+     "url": "https://opensource.org/about/history-of-the-open-source-initiative",
+     "access": "页面记录"
+    },
+    {
+     "label": "命名二十周年回顾",
+     "url": "https://opensource.org/blog/happy-anniversary-the-next-20-years-of-open-source-begins",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 17,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 22,
+   "fields": [
+    "社会学与人类学",
+    "科学技术与社会"
+   ],
+   "terms": "Christine Peterson Open Source Initiative OSI"
+  },
+  {
+   "id": "T057",
+   "year": 1998,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "一份社区准则成为通用的开源定义",
+   "account": "开源促进会成立。布鲁斯·佩伦斯等人以 Debian 自由软件指导方针为基础，去除特定发行版的指称，定出判断软件许可证的共同标准。",
+   "question": "看见源代码和获得开源许可之间还差哪些条件？",
+   "sources": [
+    {
+     "label": "OSI 历史",
+     "url": "https://opensource.org/about/history-of-the-open-source-initiative",
+     "access": "页面记录"
+    },
+    {
+     "label": "现行《开源定义》",
+     "url": "https://opensource.org/osd",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "中国与世界"
+   ],
+   "page": 22,
+   "fields": [
+    "法学"
+   ],
+   "terms": "OSI Open Source Initiative The Open Source Definition"
+  },
+  {
+   "id": "T058",
+   "year": 1998,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "浏览器源码交到公众手中",
+   "account": "3 月 31 日，网景公布浏览器源码，Mozilla 项目由此起步。围绕源码还要组织缺陷报告、修订、测试和后续发布。",
+   "question": "公开存量代码以后，怎样开始共同工作？",
+   "sources": [
+    {
+     "label": "Mozilla 二十周年回顾",
+     "url": "https://blog.mozilla.org/blogarchive/blog/2018/03/31/mozilla-turns-twenty/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 22,
+   "fields": [
+    "软件工程",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T059",
+   "year": 1998,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "Debian 表决通过项目章程",
+   "account": "12 月，开发者表决通过章程，写明开发者、项目负责人和技术委员会等各自的权限与决策程序。参加开发和代表整个项目作决定有了区别。",
+   "question": "技术上最有威望的人，应当拥有怎样的决定权？",
+   "sources": [
+    {
+     "label": "通过章程的公告",
+     "url": "https://chronicles.debian.org/www/News/1998/19981214c",
+     "access": "页面记录"
+    },
+    {
+     "label": "章程及版本沿革",
+     "url": "https://www.debian.org/devel/constitution.en.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力"
+   ],
+   "page": 22,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T060",
+   "year": 1999,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "当事人解释开源定义为何这样写",
+   "account": "佩伦斯为《开源之声》撰文，逐条解说开源定义，举例讨论人们取得软件之后，能怎样修改、组合和分发它。",
+   "question": "作者希望用一份定义防止什么问题？",
+   "sources": [
+    {
+     "label": "佩伦斯论开源定义",
+     "url": "https://www.oreilly.com/openbook/opensources/book/perens.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 23,
+   "fields": [
+    "法学"
+   ],
+   "terms": "Bruce Perens The Open Source Definition Open Sources Voices from the Open Source Revolution"
+  },
+  {
+   "id": "T061",
+   "year": 1999,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "Apache 开发者成立基金会",
+   "account": "6 月，Apache 软件基金会正式成立。原先通过邮件合作的开发者有了能够长期承接法律和组织事务的机构。",
+   "question": "一群程序员为什么需要一个法律实体？",
+   "sources": [
+    {
+     "label": "Apache 软件基金会史",
+     "url": "https://apache.org/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 18,
+   "topics": [
+    "组织与权力",
+    "维护与资金",
+    "中国与世界"
+   ],
+   "page": 23,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T062",
+   "year": 1999,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "红帽在美国上市",
+   "account": "红帽公司首次公开发行股票。投资者可以持有公司的股份，社群中的开发者仍能按各软件的许可条件继续使用代码。",
+   "question": "持有公司的股权，和拥有软件的使用权有什么不同？",
+   "sources": [
+    {
+     "label": "红帽公司沿革",
+     "url": "https://www.redhat.com/en/about/brand/standards/history",
+     "access": "页面记录"
+    },
+    {
+     "label": "面向社区的公告",
+     "url": "https://www.redhat.com/en/about/press-releases/press-ipo",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 19,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 23,
+   "fields": [
+    "经济学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T063",
+   "year": 1999,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中文社区",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "让现成的 Linux 支持中文",
+   "account": "8 月，Linux 周报记录中文延伸安装套件 CLE 发布 0.9pre1。贡献者把中文软件整理成一组兼容红帽 Linux 的 RPM 软件包。",
+   "question": "把一套系统带给另一种语言的读者，需要谁的工作？",
+   "sources": [
+    {
+     "label": "LWN 当期报道",
+     "url": "https://lwn.net/1999/0826/dists.php3",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "中国与世界"
+   ],
+   "page": 23,
+   "fields": [
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T064",
+   "year": 1999,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "红旗 Linux 1.0 发布",
+   "account": "8 月，红旗 Linux 1.0 问世。与当时把中文软件做成附加套件的实践放在一起看，可以分辨发行整套系统和提供补充软件的差别。",
+   "question": "什么时候值得另做一套发行版？",
+   "sources": [
+    {
+     "label": "中国计算机学会藏品回顾",
+     "url": "https://www.ccf.org.cn/Computing_history/Updates/2021-04-28/727170.shtml",
+     "access": "检索摘录"
+    },
+    {
+     "label": "中国教育和科研计算机网",
+     "url": "https://cernet.edu.cn/xxh/fei/xin_xi_zi_xun/importantnews/200603/t20060323_137225.shtml",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "中国与世界"
+   ],
+   "page": 23,
+   "fields": [
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T065",
+   "year": 1999,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "SourceForge 把项目托管变成公共服务",
+   "account": "SourceForge 创办，许多开发团队可以到同一处管理并发布软件。代码由谁托管，逐渐成为独立于编程的一项选择。",
+   "question": "工具集中到一个站点，给参与者带来哪些便利与依赖？",
+   "sources": [
+    {
+     "label": "SourceForge 沿革",
+     "url": "https://sourceforge.net/about",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "平台与研究方法"
+   ],
+   "page": 24,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T066",
+   "year": 1999,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "莱斯格把代码看作一种规制力量",
+   "account": "劳伦斯·莱斯格出版《代码与网络空间的其他法律》，考察技术架构怎样同法律、市场和社会规范一起约束人的行为。",
+   "question": "谁能改动平台的程序，谁就能改动哪些规则？",
+   "sources": [
+    {
+     "label": "哈佛大学伯克曼中心书目",
+     "url": "https://cyber.harvard.edu/publications/1999/Code_And_Other_Laws_Of_Cyberspace",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策",
+    "科学、硬件与知识"
+   ],
+   "page": 24,
+   "fields": [
+    "法学",
+    "政治学与公共政策",
+    "科学技术与社会"
+   ],
+   "terms": "Lawrence Lessig Code and Other Laws of Cyberspace"
+  },
+  {
+   "id": "T067",
+   "year": 2000,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "巴西",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "阿雷格里港举办国际自由软件论坛",
+   "account": "首届国际自由软件论坛在南里奥格兰德联邦大学举行。一个南美城市由此有了供不同社群反复见面的会场。",
+   "question": "开发者、教师和政府人员在什么场合相遇？",
+   "sources": [
+    {
+     "label": "阿雷格里港市政府论坛史",
+     "url": "https://websmed.portoalegre.rs.gov.br/smed/inclusaodigital/smednofisl/historiadofisl.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 24,
+   "fields": [
+    "社会学与人类学",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T068",
+   "year": 2000,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "办公软件从公司走向公共项目",
+   "account": "10 月 13 日，StarOffice 源码开放。OpenOffice.org 的首年大事记还记下了同年 12 月公布 XML 文件格式规范的工作。",
+   "question": "要长期读出一份旧文件，需要保存程序还是文件格式？",
+   "sources": [
+    {
+     "label": "OpenOffice.org 首年大事记",
+     "url": "https://www.openoffice.org/about_us/accomplishments.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 24,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T069",
+   "year": 2000,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "IBM 把 Linux 列入下一年的投资计划",
+   "account": "IBM 的 2000 年报披露，计划在 2001 年调配约 10 亿美元用于 Linux 相关的软硬件开发、技术中心和市场活动。这是计划金额。",
+   "question": "投入共同技术，企业期待从哪些业务获得回报？",
+   "sources": [
+    {
+     "label": "IBM 2000 年报",
+     "url": "https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2000.pdf#page=62",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 24,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T070",
+   "year": 2000,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "新西兰与波兰",
+   "regions": [
+    "欧洲",
+    "大洋洲"
+   ],
+   "title": "新西兰的图书馆收到波兰的请求",
+   "account": "图书馆系统 Koha 在新西兰投入使用。7 月 21 日，1.00 版开放下载。不到一个月，团队就收到一封来自波兰的请求，希望软件支持更多语言。",
+   "question": "第一位外地使用者会给项目带来什么问题？",
+   "sources": [
+    {
+     "label": "Koha 社区编年记录",
+     "url": "https://koha-community.org/about/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "公共服务与政策"
+   ],
+   "page": 25,
+   "fields": [
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T071",
+   "year": 2001,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "维基百科开放协同写作",
+   "account": "1 月 15 日，维基百科创立。人们可以围绕同一个条目反复编辑、补充资料和讨论修改。开放协作由此有了一个知识写作的对照案例。",
+   "question": "能合写程序的人，也能用相同办法编百科吗？",
+   "sources": [
+    {
+     "label": "维基媒体基金会周年资料",
+     "url": "https://wikimediafoundation.org/wikipedia25/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 25,
+   "fields": [
+    "社会学与人类学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T072",
+   "year": 2002,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "红帽面向企业推出高级服务器版",
+   "account": "3 月，红帽推出 Linux Advanced Server，强调软件厂商支持和企业部署。关心长期可用性的客户还需要更新、认证和技术服务。",
+   "question": "在可以复制的软件之外，客户为什么签服务合同？",
+   "sources": [
+    {
+     "label": "红帽当年发布公告",
+     "url": "https://www.redhat.com/en/about/press-releases/215",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新",
+    "维护与资金"
+   ],
+   "page": 25,
+   "fields": [
+    "经济学",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T073",
+   "year": 2002,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "秘鲁",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "议员和微软公开讨论政府该用什么软件",
+   "account": "秘鲁议员比利亚努埃瓦就第 1609 号法案回应微软，讨论公众读取信息、档案延续和政府选择供应商的能力。书信记录了争论过程。",
+   "question": "公共档案应该由谁保证多年以后还能读出？",
+   "sources": [
+    {
+     "label": "议员回信英译",
+     "url": "https://recherche.enac.fr/~alliot/villanueva_to_ms.html",
+     "access": "检索摘录"
+    },
+    {
+     "label": "微软来函存档",
+     "url": "https://opensource.org/msfud_to_peru-php",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 25,
+   "fields": [
+    "法学",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T074",
+   "year": 2002,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国与法国",
+   "regions": [
+    "欧洲",
+    "北美洲"
+   ],
+   "title": "为什么有人愿意公开自己的工作",
+   "account": "勒纳和梯若尔的经济学论文把职业声誉作为一种解释。公开的贡献能让未来的合作伙伴和雇主识别能力。研究的工作论文早在 2000 年已流通。",
+   "question": "同样一小时的劳动，公开完成会带来哪些不同的收益？",
+   "sources": [
+    {
+     "label": "期刊原文书目",
+     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-6451.00174",
+     "access": "页面记录"
+    },
+    {
+     "label": "NBER 工作论文",
+     "url": "https://www.nber.org/papers/w7600",
+     "access": "检索摘录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 26,
+   "fields": [
+    "经济学"
+   ],
+   "terms": "Josh Lerner Jean Tirole Some Simple Economics of Open Source"
+  },
+  {
+   "id": "T075",
+   "year": 2002,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "几百人一起写一个程序吗？",
+   "account": "莫库斯、菲尔丁和赫布斯莱布研究 Apache 与 Mozilla。早期 Apache 按修改次数居前的 15 人写了约 88% 的新增行，却只完成约 66% 的问题修复。",
+   "question": "换一种贡献口径，谁会重新进入视野？",
+   "sources": [
+    {
+     "label": "论文第 3.2 节",
+     "url": "https://mockus.org/papers/mozilla.pdf#page=14",
+     "access": "页面记录"
+    },
+    {
+     "label": "两项案例研究全文",
+     "url": "https://mockus.org/papers/mozilla.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 26,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": "Audris Mockus Roy Fielding James Herbsleb Two Case Studies of Open Source Software Development Apache Mozilla"
+  },
+  {
+   "id": "T076",
+   "year": 2002,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "南非",
+   "regions": [
+    "非洲"
+   ],
+   "title": "浏览器开始说科萨语",
+   "account": "10 月，Translate.org.za 报告 Mozilla 浏览器和邮件程序已译为科萨语、祖鲁语等六种语言。更多人可以用母语浏览网页、反馈问题。",
+   "question": "一项翻译贡献，能让谁第一次用上这套工具？",
+   "sources": [
+    {
+     "label": "南非团队十月通讯",
+     "url": "https://lwn.net/Articles/12919/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 26,
+   "fields": [
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T077",
+   "year": 2002,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "没有共同雇主，也能共同生产",
+   "account": "约柴·本克勒在《科斯的企鹅》中以 Linux 等为例，讨论价格信号和管理命令以外的协调方式，提出基于公地的同行生产。",
+   "question": "谁来决定下一项工作由谁做？",
+   "sources": [
+    {
+     "label": "《耶鲁法律杂志》论文",
+     "url": "https://yalelawjournal.org/article/coases-penguin-or-linux-and-the-nature-of-the-firm",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 20,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 26,
+   "fields": [
+    "法学",
+    "经济学",
+    "组织与管理"
+   ],
+   "terms": "Yochai Benkler Coase's Penguin or Linux and the Nature of the Firm Commons-Based Peer Production"
+  },
+  {
+   "id": "T078",
+   "year": 2002,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "知识共享推出一组版权许可工具",
+   "account": "12 月，知识共享组织公布可由机器识别的版权许可工具，让创作者可以预先说明对作品再使用的条件。不同选项给出的权利范围并不相同。",
+   "question": "允许转载和允许改编之间差了什么？",
+   "sources": [
+    {
+     "label": "知识共享发布公告",
+     "url": "https://creativecommons.org/2002/12/16/creativecommonsunveilsmachinereadablecopyrightlicenses/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 27,
+   "fields": [
+    "法学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T079",
+   "year": 2003,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国与欧洲",
+   "regions": [
+    "欧洲",
+    "北美洲"
+   ],
+   "title": "自己受益与大家受益可以同时发生",
+   "account": "冯·希佩尔和冯·克罗格研究开源，提出兼顾私人收益和集体收益的创新模式。开发者解决自己的问题，也可以让别人使用同一份改进。",
+   "question": "公开以后，哪些收益仍然属于最初投入的人？",
+   "sources": [
+    {
+     "label": "麻省理工学院论文档案",
+     "url": "https://dspace.mit.edu/entities/publication/7fdcd860-1e72-4186-98fb-206b49a964e0",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 27,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": "Eric von Hippel Georg von Krogh Open Source Software and the Private-Collective Innovation Model"
+  },
+  {
+   "id": "T080",
+   "year": 2003,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "企业创新的边界在哪里",
+   "account": "亨利·切斯布鲁夫论述开放式创新，讨论企业怎样利用外部知识，也让内部成果经其他途径进入市场。合作方之间可以有多种授权和交易安排。",
+   "question": "采用外部创意的企业，是否必然公开自己的代码？",
+   "sources": [
+    {
+     "label": "《开放式创新的时代》",
+     "url": "https://shop.sloanreview.mit.edu/store/the-era-of-open-innovation",
+     "access": "检索摘录"
+    },
+    {
+     "label": "哈佛商学院访谈",
+     "url": "https://www.library.hbs.edu/working-knowledge/the-benefits-of-not-invented-here",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 27,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": "Henry Chesbrough The Era of Open Innovation"
+  },
+  {
+   "id": "T081",
+   "year": 2004,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "Apache 许可证经过公开讨论修订",
+   "account": "Apache 基金会公开征求意见，反复修订 2.0 版许可证。许可文本本身有起草者、讨论记录和版本历史。",
+   "question": "一份供成千上万人使用的规则，怎样接受共同修订？",
+   "sources": [
+    {
+     "label": "Apache 许可证起草记录",
+     "url": "https://apache.org/licenses/license-history.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 27,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T082",
+   "year": 2004,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "Ubuntu 从 Debian 出发",
+   "account": "10 月 20 日，马克·沙特尔沃思发布 Ubuntu 4.10，明确写出它同 Debian 的关系，并提出便于安装、定期发行等目标。",
+   "question": "继承已有成果，为什么还要组织一支新团队？",
+   "sources": [
+    {
+     "label": "Ubuntu 第一版发布邮件",
+     "url": "https://lists.ubuntu.com/archives/ubuntu-announce/2004-October/000003.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "中国与世界"
+   ],
+   "page": 28,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T083",
+   "year": 2004,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "Firefox 1.0 交给普通用户",
+   "account": "11 月 9 日，Mozilla 基金会发布 Firefox 1.0。从早年公布浏览器源码到面向普通人交付产品，中间经历了多年组织和设计工作。",
+   "question": "一套公开的代码，要走多远才会成为日常用品？",
+   "sources": [
+    {
+     "label": "Mozilla 基金会发布公告",
+     "url": "https://www-archive.mozilla.org/press/mozilla-2004-11-09.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 28,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T084",
+   "year": 2004,
+   "era": 5,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "英国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "伦敦的地图也可以由大家补画",
+   "account": "史蒂夫·科斯特发起开放街图 OpenStreetMap。志愿者把各自熟悉的地点和道路汇入共享地图，持续修正身边发生的变化。",
+   "question": "每个人只认识几条街，怎样合成一张可用的地图？",
+   "sources": [
+    {
+     "label": "开放街图生日档案",
+     "url": "https://birthday20.openstreetmap.org/timeline/openstreetmap-is-born/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 28,
+   "fields": [
+    "政治学与公共政策",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T085",
+   "year": 2004,
+   "era": 5,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "政治学家追问开源何以成功",
+   "account": "史蒂文·韦伯在《开源的成功》中讨论权利安排与协作秩序。允许广泛分发的软件，仍然需要组织人力、处理分歧。",
+   "question": "当排他控制减弱，协作秩序从哪里来？",
+   "sources": [
+    {
+     "label": "哈佛大学出版社书目",
+     "url": "https://www.jstor.org/stable/j.ctv26071g2",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "组织与权力"
+   ],
+   "page": 28,
+   "fields": [
+    "组织与管理",
+    "创新研究",
+    "政治学与公共政策"
+   ],
+   "terms": "Steven Weber The Success of Open Source"
+  },
+  {
+   "id": "T086",
+   "year": 2005,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《创新民主化》考察使用者的创造力",
+   "account": "冯·希佩尔汇集不同行业的研究，讨论使用者怎样提出需求、自制解决方案，再把成果透露给同行。开源软件是书中的重要例子。",
+   "question": "工具普及以后，谁有能力把自己的需要变成创新？",
+   "sources": [
+    {
+     "label": "麻省理工学院出版社",
+     "url": "https://mitpress.mit.edu/9780262002745/democratizing-innovation/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 30,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": "Eric von Hippel Democratizing Innovation"
+  },
+  {
+   "id": "T087",
+   "year": 2005,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "Linux 开发者为自己制作 Git",
+   "account": "4 月 7 日，托瓦兹公布 Git 初始版本。开发团队失去原有工具的使用安排后，需要一套能保存各自历史、快速合并修改的替代工具。",
+   "question": "大家分头工作，如何再把结果合到一起？",
+   "sources": [
+    {
+     "label": "Git 早期技术论文",
+     "url": "https://www.kernel.org/doc/ols/2006/ols2006v1-pages-385-394.pdf#page=4",
+     "access": "页面记录"
+    },
+    {
+     "label": "《Pro Git》简史",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 21,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 30,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T088",
+   "year": 2005,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "拉丁美洲",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "拉丁美洲各城合办自由软件安装节",
+   "account": "拉丁美洲自由软件安装节 FLISoL 从这一年开始举办。志愿者在各地帮参加者把自由软件装到自己的计算机上，并交流使用经验。",
+   "question": "下载链接已经公开，为什么还要有人当面帮忙？",
+   "sources": [
+    {
+     "label": "安装节组织方介绍",
+     "url": "https://flisol.info/QueEs",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 30,
+   "fields": [
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T089",
+   "year": 2005,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "意大利",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "开源系统研究者在热那亚会合",
+   "account": "7 月，首届开源系统国际会议举行。论文集介绍，53 篇录用论文涉及来自 22 个国家的 146 名研究者。会议还收录实践报告与博士生研究计划。",
+   "question": "开源研究怎样形成自己的学术共同体？",
+   "sources": [
+    {
+     "label": "博洛尼亚大学会议录",
+     "url": "https://cris.unibo.it/handle/11585/905366",
+     "access": "检索摘录"
+    },
+    {
+     "label": "大会同期预告",
+     "url": "https://www.timeshighereducation.com/news/first-international-conference-on-open-source-systems/197078.article",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "平台与研究方法"
+   ],
+   "page": 30,
+   "fields": [
+    "软件工程",
+    "教育与传播"
+   ],
+   "terms": "OSS 2005 First International Conference on Open Source Systems Genova"
+  },
+  {
+   "id": "T090",
+   "year": 2005,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中文社区",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "分到每个字、每种字号的志愿工作",
+   "account": "文泉驿的发布计划把 8 月列作“苍龙”版的计划节点。参与者要逐字优化常用汉字，还要检查不同字号的字形。记录反映的是当时的任务安排。",
+   "question": "数千个字形怎样分给不同的志愿者？",
+   "sources": [
+    {
+     "label": "文泉驿当年计划表",
+     "url": "https://wenq.org/legacy/index.cgi?action=browse&id=ReleaseSchedule&revision=2",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "本地社群与教育",
+    "中国与世界"
+   ],
+   "page": 30,
+   "fields": [
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T091",
+   "year": 2005,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "印度",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "喀拉拉邦为学校制作 Linux",
+   "account": "IT@School 计划开发自己的 Linux 发行版。邦政府后来的发展报告把制作软件和次年编制教学材料分别记下。",
+   "question": "学校能安装一套系统，怎样才能真正用它上课？",
+   "sources": [
+    {
+     "label": "喀拉拉邦发展报告",
+     "url": "https://spb.kerala.gov.in/sites/default/files/2021-02/KDR_02_21.pdf#page=44",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 31,
+   "fields": [
+    "政治学与公共政策",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T092",
+   "year": 2006,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "印度",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "学校开始配套编写教学手册",
+   "account": "喀拉拉邦 IT@School 计划转向自由软件，并组织编制手册与补充材料。教师准备课程的工作，让上一年完成的系统能进入更多课堂。",
+   "question": "哪些本地知识也要有人持续更新？",
+   "sources": [
+    {
+     "label": "喀拉拉邦发展报告",
+     "url": "https://spb.kerala.gov.in/sites/default/files/2021-02/KDR_02_21.pdf#page=44",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育"
+   ],
+   "page": 31,
+   "fields": [
+    "政治学与公共政策",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T093",
+   "year": 2006,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《网络财富》扩展同行生产的视野",
+   "account": "本克勒把对软件协作的研究扩展到信息、知识与文化生产，讨论联网的个人如何在传统企业之外组织共同生产。",
+   "question": "哪些内容也能靠分散参与、共同积累而生长？",
+   "sources": [
+    {
+     "label": "哈佛大学著作介绍",
+     "url": "https://cyber.harvard.edu/publications/2006/The_Wealth_Of_Networks",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 31,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": "Yochai Benkler The Wealth of Networks"
+  },
+  {
+   "id": "T094",
+   "year": 2006,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "爱尔兰",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "集市比喻还能解释企业参与吗",
+   "account": "布赖恩·菲茨杰拉德在《管理信息系统季刊》讨论开源的商业化转变。他区分开发过程和交付支持过程，重新审视集市比喻适用的范围。",
+   "question": "开放开发和开放服务能否分开考察？",
+   "sources": [
+    {
+     "label": "《开源软件的转变》",
+     "url": "https://aisel.aisnet.org/misq/vol30/iss3/3/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "企业与创新"
+   ],
+   "page": 31,
+   "fields": [
+    "组织与管理",
+    "创新研究"
+   ],
+   "terms": "Brian Fitzgerald The Transformation of Open Source Software"
+  },
+  {
+   "id": "T095",
+   "year": 2007,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "欧盟",
+   "regions": [
+    "欧洲",
+    "跨国组织与社群"
+   ],
+   "title": "欧盟批准公共许可证第一版",
+   "account": "1 月 9 日，欧洲公共许可证 EUPL 1.0 获批。欧洲公共部门为软件再使用设计共同条款，已有行政应用采用这一许可。",
+   "question": "多个公共机构能否沿用同一份软件授权？",
+   "sources": [
+    {
+     "label": "欧盟许可沿革",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/document/2011-12/CORA_deliverable4-1.pdf#page=9",
+     "access": "页面记录"
+    },
+    {
+     "label": "欧委会许可证说明",
+     "url": "https://commission.europa.eu/about/departments-and-executive-agencies/digital-services/open-source-strategy-history/european-union-public-licence_en",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "公共服务与政策"
+   ],
+   "page": 31,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T096",
+   "year": 2007,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "两家组织合并为 Linux 基金会",
+   "account": "开放源代码开发实验室与自由标准组织合并。推动内核开发、促进兼容与协调参与企业等工作，被放入同一机构。",
+   "question": "哪些跨公司的事务适合交给长期组织？",
+   "sources": [
+    {
+     "label": "Linux 基金会机构史",
+     "url": "https://www.linuxfoundation.org/blog/how-does-the-linux-foundation-work-and-what-does-it-do",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力"
+   ],
+   "page": 32,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T097",
+   "year": 2007,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "南非",
+   "regions": [
+    "非洲"
+   ],
+   "title": "南非内阁通过政府自由开源软件政策",
+   "account": "2 月，内阁同意在政府部门推动自由开源软件的政策和实施战略，同时规划设立执行机构。政策文件可以用来查目标，实施效果还需另查。",
+   "question": "采购政策要怎样转化为本地的维护能力？",
+   "sources": [
+    {
+     "label": "南非内阁会议公报",
+     "url": "https://www.gov.za/news/statement-cabinet-meeting-21-february-22-feb-2007",
+     "access": "页面记录"
+    },
+    {
+     "label": "政策全文",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201409/fosspolicy0.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 32,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T098",
+   "year": 2007,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "GPL 经过公开修订推出第三版",
+   "account": "6 月 29 日，经过多轮草案和讨论，GPL 第三版发布。变化涉及用户能否把改过的程序装回设备等问题。",
+   "question": "能够改程序，是否也能在自己的设备上运行它？",
+   "sources": [
+    {
+     "label": "自由软件基金会许可史",
+     "url": "https://static.fsf.org/nosvn/cle/cle-2014-kuhn.pdf#page=20",
+     "access": "页面记录"
+    },
+    {
+     "label": "第三版文本",
+     "url": "https://opensource.org/license/GPL-3.0",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 32,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T099",
+   "year": 2007,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "知识也能当作公地来研究吗",
+   "account": "夏洛特·赫斯与奥斯特罗姆主编《理解作为公地的知识》。全书把科学资料、图书馆和自由开源软件放在一起，比较它们的共享与治理。",
+   "question": "哪些公共资源的治理经验可以移到知识领域？",
+   "sources": [
+    {
+     "label": "印第安纳大学馆藏目录",
+     "url": "https://iucat.iu.edu/iuk/6784524",
+     "access": "页面记录"
+    },
+    {
+     "label": "奥斯特罗姆研究团队课程",
+     "url": "https://ostrom.indiana.edu/courses-teaching/teaching-tools/knowledge-commons/index.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 32,
+   "fields": [
+    "教育与传播",
+    "科学技术与社会"
+   ],
+   "terms": "Charlotte Hess Elinor Ostrom Understanding Knowledge as a Commons"
+  },
+  {
+   "id": "T100",
+   "year": 2007,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "个人威望怎样变成可以更替的职务",
+   "account": "奥马霍尼与费拉罗研究 Debian，追踪项目如何建立正式职位、承认技术贡献，并通过选举等制度约束权力。",
+   "question": "一个人卸任后，哪些权力仍然属于这个职位？",
+   "sources": [
+    {
+     "label": "《开源社区治理的形成》",
+     "url": "https://blog.iese.edu/ferraro/files/2011/05/The-emergence-of-governance-in-an-open-source-community.pdf#page=5",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 22,
+   "topics": [
+    "组织与权力"
+   ],
+   "page": 32,
+   "fields": [
+    "组织与管理",
+    "社会学与人类学"
+   ],
+   "terms": "Siobhán O'Mahony Fabrizio Ferraro The Emergence of Governance in an Open Source Community"
+  },
+  {
+   "id": "T101",
+   "year": 2007,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "软件在远方运行，用户怎样取得修改",
+   "account": "11 月 19 日，GNU AGPL 第三版公布。第 13 条针对与修改版远程交互的用户，列出在规定情形下提供相应源码的要求。",
+   "question": "只使用网络服务的人，怎样看到服务背后的修改？",
+   "sources": [
+    {
+     "label": "AGPL 第三版全文",
+     "url": "https://opensource.org/license/agpl-3.0",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 33,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T102",
+   "year": 2007,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "巴西",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "政府把可共享的软件放进公共门户",
+   "account": "4 月 12 日，巴西公共软件门户建立。不同部门可以在同一处寻找其他单位已经做过的解决方案，公共软件逐渐有了集中展示的地方。",
+   "question": "一座城市出资做的软件，另一座城市怎样接手？",
+   "sources": [
+    {
+     "label": "巴西政府门户沿革",
+     "url": "https://www.gov.br/governodigital/pt-br/plataformas-e-servicos-digitais/software-publico/sobre",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 33,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T103",
+   "year": 2007,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "为什么仍有人坚持说自由软件",
+   "account": "斯托曼撰文重申，自由软件运动关心使用者的自由，开源倡导者常强调开发方法的实际效果。这是当事人对两种主张的区分。",
+   "question": "同一套程序可以同时符合两种标准，争论为何仍在继续？",
+   "sources": [
+    {
+     "label": "斯托曼原文及首发说明",
+     "url": "https://www.gnu.org/doc/Press-use/fsfs3.pdf#page=87",
+     "access": "页面记录"
+    },
+    {
+     "label": "开源促进会的叙述",
+     "url": "https://opensource.org/about/history-of-the-open-source-initiative",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 33,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": "Richard Stallman Why Open Source Misses the Point of Free Software"
+  },
+  {
+   "id": "T104",
+   "year": 2008,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "肯尼亚",
+   "regions": [
+    "非洲"
+   ],
+   "title": "肯尼亚的团队把民众的报告标上地图",
+   "account": "肯尼亚选举后发生暴力事件。Ushahidi 团队借助网络收集目击者报告，将不同地点的消息汇到一张地图上。后来其他地区也能使用这套工具。",
+   "question": "当地紧急需要催生的工具，能否被别处接手？",
+   "sources": [
+    {
+     "label": "Ushahidi 项目自述",
+     "url": "https://www.ushahidi.com/about/our-story",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 33,
+   "fields": [
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T105",
+   "year": 2008,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "GitHub 向公众开放",
+   "account": "4 月 10 日，GitHub 宣布上线。使用 Git 的人可以在同一个网站托管仓库，查看他人的工作。平台服务、版本管理工具和托管的代码各有边界。",
+   "question": "为什么分布式工具也会吸引人们聚到同一网站？",
+   "sources": [
+    {
+     "label": "GitHub 上线公告",
+     "url": "https://github.blog/news-insights/the-library/we-launched/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 23,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 33,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T106",
+   "year": 2008,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "移动系统公开一批源代码",
+   "account": "10 月，Android 团队公布平台源码，其他开发者可以取得并构建系统。实际手机还可能配有另外提供的驱动和应用。",
+   "question": "判断一部手机的开放程度，要从哪一层看起？",
+   "sources": [
+    {
+     "label": "Android 开发团队公告",
+     "url": "https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 34,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T107",
+   "year": 2010,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "海地",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "同一套工具被用来标记震后求助",
+   "account": "海地地震后，志愿者用 Ushahidi 汇集求助信息，翻译、辨认位置并绘制地图。肯尼亚产生的软件在另一处现场接入了新的人力网络。",
+   "question": "复制软件以后，哪些现场工作还得从头组织？",
+   "sources": [
+    {
+     "label": "地震次日行动记录",
+     "url": "https://www.ushahidi.com/about/blog/our-efforts-in-response-to-haitis-earthquake",
+     "access": "页面记录"
+    },
+    {
+     "label": "项目影响报告",
+     "url": "https://www-assets.ushahidi.com/downloads/impact_report_2018.pdf#page=45",
+     "access": "检索摘录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 34,
+   "fields": [
+    "社会学与人类学",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T108",
+   "year": 2010,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "从一套人人可以实现的指令开始",
+   "account": "伯克利的研究者开始设计新的指令集，后来称为 RISC-V。指令集规定处理器应当理解哪些指令，采用这套规则的各款处理器可以有不同设计。",
+   "question": "开放指令集和公开芯片设计文件有何区别？",
+   "sources": [
+    {
+     "label": "RISC-V 国际组织回顾",
+     "url": "https://riscv.org/blog/14-years-of-risc-v-a-journey-of-innovation-and-firsts/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 34,
+   "fields": [
+    "计算机科学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T109",
+   "year": 2010,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "美航天局和托管公司合建云平台",
+   "account": "7 月，NASA 与 Rackspace 对外宣布 OpenStack。两支团队带来了计算和存储等不同部分的技术，共同组织云基础设施软件开发。",
+   "question": "目标不同的机构怎样合做相邻的部件？",
+   "sources": [
+    {
+     "label": "OpenStack 项目史",
+     "url": "https://docs.openstack.org/project-team-guide/introduction.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "企业与创新"
+   ],
+   "page": 34,
+   "fields": [
+    "计算机科学",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T110",
+   "year": 2010,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "办公套件分出一条新路",
+   "account": "9 月 28 日，OpenOffice.org 社区的部分成员宣布成立文档基金会的计划，并发布 LibreOffice 测试版。新团队用新名称继续开发。",
+   "question": "代码可以另起分支，名称、用户和组织能否一起带走？",
+   "sources": [
+    {
+     "label": "发起人当年声明",
+     "url": "https://listarchives.documentfoundation.org/www/announce/msg00000.html",
+     "access": "页面记录"
+    },
+    {
+     "label": "文档基金会沿革",
+     "url": "https://www.documentfoundation.org/history/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力"
+   ],
+   "page": 34,
+   "fields": [
+    "法学",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T111",
+   "year": 2011,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "软件的开源规则走进硬件设计",
+   "account": "2 月，《开源硬件定义》1.0 发布。它说明自己借鉴了软件的开源定义，又要求提供适宜修改的设计文件，并处理制造与销售实物的权利。",
+   "question": "拿到一张电路图，距离做出可修改的产品还有多远？",
+   "sources": [
+    {
+     "label": "开源硬件定义",
+     "url": "https://oshwa.org/definition/",
+     "access": "页面记录"
+    },
+    {
+     "label": "当年发布记录",
+     "url": "https://blog.arduino.cc/2011/02/10/open-source-hardware-definition-v-1-0-released/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 24,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 35,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T112",
+   "year": 2011,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "瑞士",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "实验室给仪器设计配上许可证",
+   "account": "欧洲核子研究中心在年度技术转移报告中记载，7 月发布了开放硬件许可证。工程人员有了一份围绕设计文档及硬件制作的授权文本。",
+   "question": "怎样让另一家实验室也能制造和改进仪器？",
+   "sources": [
+    {
+     "label": "CERN 技术转移年报",
+     "url": "https://knowledgetransfer.web.cern.ch/sites/default/files/resource/annual-report/knowledge-transfer-report-2011/knowledge-transfer-report-2011_2.pdf#page=20",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 35,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T113",
+   "year": 2011,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "软件包的许可信息有了交换格式",
+   "account": "8 月 17 日，SPDX 工作组在温哥华发布 1.0 规范，方便不同组织以相同格式交接软件包及许可信息。",
+   "question": "软件经过几家供应商，怎样保留它的来历？",
+   "sources": [
+    {
+     "label": "SPDX 1.0 公告",
+     "url": "https://www.linuxfoundation.org/press/press-release/spdx-workgroup-releases-software-package-data-exchange-standard-to-widespread-industry-support",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "科学、硬件与知识"
+   ],
+   "page": 35,
+   "fields": [
+    "软件工程",
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T114",
+   "year": 2012,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "开发者如何读懂陌生人的工作",
+   "account": "达比什等人研究 GitHub，发现开发者会根据公开的活动记录推断其他人的技术意图与能力，并据此安排协作。",
+   "question": "看到一个人的提交记录，就能了解他的全部贡献吗？",
+   "sources": [
+    {
+     "label": "CSCW 研究论文",
+     "url": "https://www.cs.cmu.edu/~xia/resources/Documents/cscw2012_Github-paper-FinalVersion-1.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 35,
+   "fields": [
+    "软件工程",
+    "社会学与人类学"
+   ],
+   "terms": "Laura Dabbish Social Coding in GitHub Transparency and Collaboration in an Open Software Repository"
+  },
+  {
+   "id": "T115",
+   "year": 2012,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "英国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "英国政府把公开工作列入设计原则",
+   "account": "英国政府发布数字服务设计原则，把开放工作、共享经验列为一项原则。公开代码之外，团队还可以把选择方案的理由交给后来者。",
+   "question": "政府团队写下的经验，其他部门怎样接着用？",
+   "sources": [
+    {
+     "label": "英国政府设计原则",
+     "url": "https://www.gov.uk/guidance/government-design-principles",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 36,
+   "fields": [
+    "政治学与公共政策",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T116",
+   "year": 2012,
+   "era": 6,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "人类学家走进自由软件社群",
+   "account": "加布里埃拉·科尔曼的《编写自由》电子版于 11 月出版，版权页标 2013 年。她通过田野调查研究开发者如何理解自由、技术和伦理。",
+   "question": "想理解共同信念，除了读代码还要观察哪些日常活动？",
+   "sources": [
+    {
+     "label": "普林斯顿大学出版社书目",
+     "url": "https://press.princeton.edu/books/ebook/9781400845293/coding-freedom-pdf",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 36,
+   "fields": [
+    "社会学与人类学"
+   ],
+   "terms": "Gabriella Coleman Coding Freedom The Ethics and Aesthetics of Hacking"
+  },
+  {
+   "id": "T117",
+   "year": 2013,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "把程序和运行环境一起交出去",
+   "account": "3 月，所罗门·海克斯在 PyCon 展示 Docker。开发者可以把程序和所需环境打包，减少软件搬到另一台计算机后产生的差异。",
+   "question": "代码相同，为什么换一台机器就跑不起来？",
+   "sources": [
+    {
+     "label": "Docker 团队回顾",
+     "url": "https://www.docker.com/blog/docker-nine-years-young/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 36,
+   "fields": [
+    "计算机科学",
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T118",
+   "year": 2013,
+   "era": 6,
+   "line": "实践与制度",
+   "kind": "教育与本地化",
+   "place": "中国与英国",
+   "regions": [
+    "欧洲",
+    "亚洲"
+   ],
+   "title": "中英团队宣布共建 Ubuntu Kylin",
+   "account": "3 月，Canonical 与中国合作方宣布组建联合实验室，计划以 Ubuntu 为基础制作面向中文用户的发行版，处理输入、日历等具体需求。",
+   "question": "本地用户的改进怎样同上游版本保持联系？",
+   "sources": [
+    {
+     "label": "Canonical 合作公告",
+     "url": "https://ubuntu.com/blog/canonical-and-chinese-standards-body-announce-ubuntu-collaboration",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "中国与世界"
+   ],
+   "page": 36,
+   "fields": [
+    "创新研究",
+    "教育与传播"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T119",
+   "year": 2014,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "出了故障，谁来资助日常维护",
+   "account": "“心脏出血”事件促使企业联合支持核心基础设施计划。5 月，Linux 基金会公布首批支持对象，包括 OpenSSL、OpenSSH 和网络时间协议项目。",
+   "question": "长期依赖一项公共技术的人，怎样共同承担维护费用？",
+   "sources": [
+    {
+     "label": "首轮资助公告",
+     "url": "https://www.linuxfoundation.org/press/press-release/the-linux-foundations-core-infrastructure-initiative-announces-new-backers-first-projects-to-receive-support-and-advisory-board-members",
+     "access": "页面记录"
+    },
+    {
+     "label": "组织沿革",
+     "url": "https://openssf.org/press-release/2020/08/03/technology-and-enterprise-leaders-combine-efforts-to-improve-open-source-security/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 25,
+   "topics": [
+    "维护与资金"
+   ],
+   "page": 38,
+   "fields": [
+    "软件工程",
+    "经济学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T120",
+   "year": 2014,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "研究者开始检查平台记录遗漏了什么",
+   "account": "卡利亚姆瓦库等人研究 GitHub 仓库与活动记录，指出从平台数据推断真实开发行为存在局限。例如，一个仓库未必代表一个活跃的软件项目。",
+   "question": "研究协作以前，怎样选出合适的样本？",
+   "sources": [
+    {
+     "label": "MSR 会议论文摘要",
+     "url": "https://www.microsoft.com/en-us/research/publication/the-promises-and-perils-of-mining-github-2/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 38,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": "Eirini Kalliamvakou The Promises and Perils of Mining GitHub"
+  },
+  {
+   "id": "T121",
+   "year": 2014,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "谷歌公开 Kubernetes 的早期工作",
+   "account": "6 月 6 日，Kubernetes 的首个提交推送到公开仓库。它着手处理由许多容器组成的应用怎样跨机器运行、调整和恢复的问题。",
+   "question": "应用规模不断扩大，哪些调度经验可以共享？",
+   "sources": [
+    {
+     "label": "Kubernetes 十周年回顾",
+     "url": "https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块"
+   ],
+   "page": 38,
+   "fields": [
+    "计算机科学",
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T122",
+   "year": 2014,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "大致共识怎样形成",
+   "account": "彼得·雷斯尼克在 RFC 7282 中解释互联网工程任务组的决策惯例。主持者要查明技术反对意见有没有得到处理，单看支持人数并不充分。",
+   "question": "少数人指出的技术问题由谁负责回答？",
+   "sources": [
+    {
+     "label": "RFC 7282 原文",
+     "url": "https://www.rfc-editor.org/rfc/rfc7282.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工"
+   ],
+   "page": 38,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": "Pete Resnick RFC 7282 On Consensus and Humming in the IETF"
+  },
+  {
+   "id": "T123",
+   "year": 2014,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "开发者以个人身份组建开源社",
+   "account": "中国的志愿贡献者成立开源社，组织社区交流并倡导贡献、共识和共治。参与者可以来自不同单位，以个人身份协作。",
+   "question": "一个开发者如何在雇主之外获得社群身份？",
+   "sources": [
+    {
+     "label": "开源社机构介绍",
+     "url": "https://kaiyuanshe.cn/about",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "本地社群与教育",
+    "中国与世界"
+   ],
+   "page": 38,
+   "fields": [
+    "组织与管理",
+    "社会学与人类学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T124",
+   "year": 2015,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "Kubernetes 有了跨企业托管安排",
+   "account": "7 月，Kubernetes 发布 1.0，云原生计算基金会成立，谷歌把项目捐给新基金会。技术发布和托管方式的变化发生在同一时期。",
+   "question": "发起企业与后来加入的企业如何共同决策？",
+   "sources": [
+    {
+     "label": "CNCF 所存当年报道",
+     "url": "https://www.cncf.io/news/2015/07/21/techcrunch-as-kubernetes-hits-1-0-google-donates-technology-to-newly-formed-cloud-native-computing-foundation/",
+     "access": "页面记录"
+    },
+    {
+     "label": "项目沿革",
+     "url": "https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 26,
+   "topics": [
+    "复用与模块",
+    "组织与权力"
+   ],
+   "page": 39,
+   "fields": [
+    "组织与管理",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T125",
+   "year": 2015,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "谷歌发布机器学习框架 TensorFlow",
+   "account": "11 月，谷歌公布 TensorFlow 源码。研究者可以使用和修改建模工具。接手工具之后，训练资料和训练出来的模型仍需另行取得。",
+   "question": "开放训练工具，和开放训练结果，分别能做什么？",
+   "sources": [
+    {
+     "label": "谷歌发布公告",
+     "url": "https://blog.google/innovation-and-ai/products/tensorflow-smarter-machine-learning-for/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "人工智能与开放"
+   ],
+   "page": 39,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T126",
+   "year": 2015,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中国与美国",
+   "regions": [
+    "北美洲",
+    "亚洲"
+   ],
+   "title": "Apache Kylin 完成孵化",
+   "account": "12 月 8 日，Apache 基金会宣布数据分析引擎 Kylin 成为顶级项目。eBay 创建的项目这一年还在上海举办了线下聚会。",
+   "question": "企业内部项目怎样成长为多方共同维护的项目？",
+   "sources": [
+    {
+     "label": "Apache 基金会公告",
+     "url": "https://blogsarchive.apache.org/foundation/entry/the_apache_software_foundation_announces85",
+     "access": "页面记录"
+    },
+    {
+     "label": "Kylin 项目介绍",
+     "url": "https://kylin.apache.org/zh-Hans/docs/overview/",
+     "access": "页面记录"
+    },
+    {
+     "label": "上海聚会记录",
+     "url": "https://svn.apache.org/repos/asf/kylin/site/blog/2015/10/14/Apache-Kylin-Meetup/index.html?p=1816776",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "中国与世界"
+   ],
+   "page": 39,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T127",
+   "year": 2016,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "一个小软件包撤下之后",
+   "account": "3 月，left-pad 的作者从 npm 撤下软件包。许多项目在直接或间接调用它，构建过程随之中断。平台随后说明恢复经过及规则调整。",
+   "question": "使用者怎样知道自己的软件间接依赖谁？",
+   "sources": [
+    {
+     "label": "npm 当年事件说明",
+     "url": "https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "维护与资金"
+   ],
+   "page": 39,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T128",
+   "year": 2016,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "法国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "软件也进入文化遗产档案",
+   "account": "法国国家信息与自动化研究所公开 Software Heritage 计划，系统收集和保存可获得的源码及其开发历史，供未来查阅。",
+   "question": "项目网站消失以后，研究者还能找到哪个版本？",
+   "sources": [
+    {
+     "label": "Software Heritage 项目说明",
+     "url": "https://www.softwareheritage.org/software-heritage-faq/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识"
+   ],
+   "page": 39,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T129",
+   "year": 2016,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "《道路与桥梁》把维护劳动带入公共讨论",
+   "account": "纳迪娅·埃格巴尔为福特基金会撰写报告，考察数字基础设施背后的维护劳动和资金缺口。使用量增长并不保证维护人手同步增加。",
+   "question": "到处都在用的程序，为何可能只靠少数人照管？",
+   "sources": [
+    {
+     "label": "福特基金会研究报告",
+     "url": "https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "维护与资金"
+   ],
+   "page": 40,
+   "fields": [
+    "经济学",
+    "社会学与人类学",
+    "科学技术与社会"
+   ],
+   "terms": "Nadia Eghbal Roads and Bridges The Unseen Labor Behind Our Digital Infrastructure"
+  },
+  {
+   "id": "T130",
+   "year": 2016,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "百度开放深度学习框架飞桨",
+   "account": "百度将深度学习框架 PaddlePaddle 开源。企业内部使用的训练工具有了外部使用者，其他团队可以围绕工具开发应用。",
+   "question": "企业研发工具走出公司以后，还缺哪些教学和支持？",
+   "sources": [
+    {
+     "label": "百度年度披露",
+     "url": "https://ir.baidu.com/static-files/175cb0a9-9c28-424a-9af0-fdb1cccbfc97#page=81",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "人工智能与开放",
+    "中国与世界"
+   ],
+   "page": 40,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T131",
+   "year": 2017,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "研究人员取得 PyTorch",
+   "account": "Facebook 的研究团队对外发布 PyTorch。框架方便研究者在编写程序的同时试验计算过程，后续也被用于部署模型。",
+   "question": "研究工具走向生产后，谁来决定它的技术方向？",
+   "sources": [
+    {
+     "label": "研究团队年终回顾",
+     "url": "https://engineering.fb.com/2019/01/08/ai-research/ai-2018/",
+     "access": "页面记录"
+    },
+    {
+     "label": "项目治理回顾",
+     "url": "https://pytorch.org/blog/pytorchfoundation/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "人工智能与开放"
+   ],
+   "page": 40,
+   "fields": [
+    "计算机科学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T132",
+   "year": 2017,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "开发记录之外，参与者自己怎么说",
+   "account": "GitHub 发布开源调查数据。抽样部分有来自该平台逾 3,800 个项目的 5,500 名参与者回答，另有其他平台社群的受访者。",
+   "question": "只看提交记录，会漏掉哪些经历和障碍？",
+   "sources": [
+    {
+     "label": "GitHub 调查说明",
+     "url": "https://github.blog/news-insights/the-library/announcing-an-open-data-set-on-the-open-source-community/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "协作与分工",
+    "平台与研究方法"
+   ],
+   "page": 40,
+   "fields": [
+    "软件工程",
+    "社会学与人类学"
+   ],
+   "terms": "GitHub Open Source Survey"
+  },
+  {
+   "id": "T133",
+   "year": 2017,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "社区健康成为共同的度量课题",
+   "account": "Linux 基金会发起的 CHAOSS 把社区管理者、研究者和工具开发者聚在一起，共同界定衡量社区健康的指标，并提供分析工具。",
+   "question": "代码更新很多，社区就一定健康吗？",
+   "sources": [
+    {
+     "label": "CHAOSS 早期介绍",
+     "url": "https://www.chaoss.community/learn-community-health-analytics-open-source-software-chaoss-open-source-community-advancing-project-transparency-oss/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "平台与研究方法"
+   ],
+   "page": 40,
+   "fields": [
+    "软件工程",
+    "社会学与人类学"
+   ],
+   "terms": "Community Health Analytics in Open Source Software CHAOSS"
+  },
+  {
+   "id": "T134",
+   "year": 2017,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "比利时",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "七套软件包生态放在一起比较",
+   "account": "德康、门斯与格罗让公开研究预印本，比较 npm、CRAN 等七套生态中软件包依赖网络的变化，研究增长、复用和脆弱性。",
+   "question": "一个部件失效，影响可能沿多少层关系传递？",
+   "sources": [
+    {
+     "label": "论文预印本初版",
+     "url": "https://arxiv.org/abs/1710.04936",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "平台与研究方法"
+   ],
+   "page": 41,
+   "fields": [
+    "软件工程"
+   ],
+   "terms": "Alexandre Decan Tom Mens Philippe Grosjean An Empirical Comparison of Dependency Network Evolution in Seven Software Packaging Ecosystems"
+  },
+  {
+   "id": "T135",
+   "year": 2018,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "企业能从贡献中学到什么",
+   "account": "哈佛商学院介绍弗兰克·内格尔的研究。他比较企业向开源项目回馈与使用软件所得生产率收益之间的关系，考察在贡献中学习的可能。",
+   "question": "用同一套软件，参与开发的企业还学会了什么？",
+   "sources": [
+    {
+     "label": "《组织科学》论文",
+     "url": "https://ideas.repec.org/a/inm/ororsc/v29y2018i4p569-587.html",
+     "access": "页面记录"
+    },
+    {
+     "label": "哈佛商学院研究报道",
+     "url": "https://www.library.hbs.edu/working-knowledge/the-hidden-benefit-of-giving-back-to-open-source-software",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新"
+   ],
+   "page": 41,
+   "fields": [
+    "经济学",
+    "创新研究"
+   ],
+   "terms": "Frank Nagle Learning by Contributing"
+  },
+  {
+   "id": "T136",
+   "year": 2018,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "微软完成对 GitHub 的收购",
+   "account": "10 月 26 日，GitHub 宣布微软完成收购。平台归属发生变化时，平台运营、仓库权限与代码许可需要分开考察。",
+   "question": "一个项目迁移时，可以带走代码以外的哪些历史？",
+   "sources": [
+    {
+     "label": "GitHub 收购完成公告",
+     "url": "https://github.blog/jp/2018-10-26-github-and-microsoft/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "企业与创新"
+   ],
+   "page": 41,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T137",
+   "year": 2019,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "维护者可以直接接受平台赞助",
+   "account": "5 月，GitHub 推出 Sponsors 测试版，给使用者提供向开发者支付赞助款的渠道。资金可以直接流向从事具体维护的人。",
+   "question": "捐款能否覆盖一项长期工作的持续成本？",
+   "sources": [
+    {
+     "label": "GitHub Sponsors 发布说明",
+     "url": "https://github.blog/news-insights/product-news/announcing-github-sponsors-a-new-way-to-contribute-to-open-source/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "维护与资金"
+   ],
+   "page": 41,
+   "fields": [
+    "经济学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T138",
+   "year": 2019,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "木兰宽松许可证第一版上线",
+   "account": "8 月，木兰宽松许可证第一版上线。面向中国开发者起草的许可文本，随后又经历版本修订和国际社区的审查。",
+   "question": "开发者熟悉的语言会怎样影响规则的理解？",
+   "sources": [
+    {
+     "label": "中国开源蓝皮书",
+     "url": "https://openinventionnetwork.cn/wp-content/uploads/2021/05/China-Open-Source-Blue-Book%E5%BC%80%E6%BA%90%E8%93%9D%E7%9A%AE%E4%B9%A6.pdf#page=87",
+     "access": "页面记录"
+    },
+    {
+     "label": "开源社同期讨论",
+     "url": "https://kaiyuanshe.github.io/article/mulanpsl/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "中国与世界"
+   ],
+   "page": 41,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T139",
+   "year": 2019,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "openEuler 社区成立",
+   "account": "12 月 31 日，openEuler 社区正式成立，围绕多种处理器架构下的操作系统展开协作。项目成立与交给基金会是两个时间节点。",
+   "question": "让不同硬件都能运行同一套系统，要协调哪些参与者？",
+   "sources": [
+    {
+     "label": "openEuler 社区文档",
+     "url": "https://docs.openeuler.org/zh/docs/common/faq/general/general_faq.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "中国与世界"
+   ],
+   "page": 42,
+   "fields": [
+    "组织与管理",
+    "创新研究"
+   ],
+   "terms": "openEuler 欧拉"
+  },
+  {
+   "id": "T140",
+   "year": 2020,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "中国与美国",
+   "regions": [
+    "北美洲",
+    "亚洲"
+   ],
+   "title": "木兰宽松许可证第二版通过审查",
+   "account": "开源促进会的记录显示，周明辉在 1 月 6 日提交第二版，2 月 14 日获批。页面列出中英文条文及识别码 MulanPSL-2.0。",
+   "question": "一份许可证怎样接受跨语言、跨社群的评议？",
+   "sources": [
+    {
+     "label": "OSI 受理与批准记录",
+     "url": "https://opensource.org/license/MulanPSL-2.0",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "中国与世界"
+   ],
+   "page": 42,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T141",
+   "year": 2020,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "开放原子开源基金会在北京成立",
+   "account": "6 月，开放原子开源基金会在北京成立。不同企业和社区可以把项目交给基金会孵化和运营，具体项目有各自的治理安排。",
+   "question": "几家企业怎样为共同技术找到长期托管者？",
+   "sources": [
+    {
+     "label": "基金会机构沿革",
+     "url": "https://www.openatom.org/about",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 27,
+   "topics": [
+    "组织与权力",
+    "中国与世界"
+   ],
+   "page": 42,
+   "fields": [
+    "组织与管理"
+   ],
+   "terms": "OpenAtom 开放原子国际开源基金会"
+  },
+  {
+   "id": "T142",
+   "year": 2020,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "多个组织合建开源安全基金会",
+   "account": "8 月 3 日，OpenSSF 宣布成立，把核心基础设施计划等既有工作汇到一起。不同企业可以共同支持跨项目的长期维护与安全工作。",
+   "question": "从资助少数关键项目到建立常设组织，差别在哪里？",
+   "sources": [
+    {
+     "label": "OpenSSF 成立公告",
+     "url": "https://openssf.org/press-release/2020/08/03/technology-and-enterprise-leaders-combine-efforts-to-improve-open-source-security/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "维护与资金"
+   ],
+   "page": 42,
+   "fields": [
+    "软件工程",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T143",
+   "year": 2020,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "开源鸿蒙向开发者开放",
+   "account": "9 月 10 日，OpenHarmony 开源。开发者可以围绕开放的操作系统项目共同开发，采用相关技术的商业终端还包含各自的产品工作。",
+   "question": "公共项目的版本和商业产品的版本怎样区分？",
+   "sources": [
+    {
+     "label": "项目群技术大会回顾",
+     "url": "https://openatom.org/journalism/detail/oxdUaboEyhiM",
+     "access": "页面记录"
+    },
+    {
+     "label": "基金会项目介绍",
+     "url": "https://www.openatom.org/about",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "中国与世界"
+   ],
+   "page": 43,
+   "fields": [
+    "创新研究"
+   ],
+   "terms": "OpenHarmony 开源鸿蒙"
+  },
+  {
+   "id": "T144",
+   "year": 2020,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "欧盟",
+   "regions": [
+    "欧洲",
+    "跨国组织与社群"
+   ],
+   "title": "欧委会提出机构内部的开源战略",
+   "account": "10 月，欧盟委员会通过 2020 至 2023 年开源软件战略，鼓励内部团队分享、复用并参与软件开发。观察对象是欧委会自身的工作。",
+   "question": "公共机构既是用户又是贡献者时，要改变哪些流程？",
+   "sources": [
+    {
+     "label": "欧委会开源战略页面",
+     "url": "https://commission.europa.eu/about/departments-and-executive-agencies/digital-services/open-source-software-strategy_en?prefLang=sk",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 43,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T145",
+   "year": 2020,
+   "era": 7,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "非洲多国",
+   "regions": [
+    "非洲"
+   ],
+   "title": "非洲语言使用者加入机器翻译研究",
+   "account": "Masakhane 社群的研究者发表参与式机器翻译研究，邀请当地语言使用者共同整理资料、建立基线并评价结果。项目把研究能力也带入了社群。",
+   "question": "谁最有能力判断译文是否真正可用？",
+   "sources": [
+    {
+     "label": "EMNLP 论文",
+     "url": "https://aclanthology.org/2020.findings-emnlp.195.pdf#page=1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "平台与研究方法",
+    "人工智能与开放"
+   ],
+   "page": 43,
+   "fields": [
+    "计算机科学",
+    "社会学与人类学",
+    "教育与传播"
+   ],
+   "terms": "Masakhane Participatory Research for Low-resourced Machine Translation"
+  },
+  {
+   "id": "T146",
+   "year": 2020,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "埃塞俄比亚与印度",
+   "regions": [
+    "亚洲",
+    "非洲"
+   ],
+   "title": "两个国家的团队共同试验一套身份平台",
+   "account": "6 月，埃塞俄比亚政府和印度班加罗尔国际信息技术学院合作试点开源身份平台 MOSIP，先在实验环境和现场测试。这项合作后来得到延续。",
+   "question": "一套通用软件，怎样面对各地不同的公共服务条件？",
+   "sources": [
+    {
+     "label": "MOSIP 合作备忘录说明",
+     "url": "https://www.mosip.io/news_events/ethiopia-s-national-id-program-nidp-extends-their-partnership-with-mosip",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 43,
+   "fields": [
+    "创新研究",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T147",
+   "year": 2021,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "开源社区写入国家发展规划",
+   "account": "“十四五”规划纲要在数字经济相关章节提出支持数字技术开源社区等创新联合体发展，并涉及知识产权、软件源码、硬件设计和应用服务。",
+   "question": "国家创新体系怎样为跨组织合作提供条件？",
+   "sources": [
+    {
+     "label": "国家发改委所载纲要第十五章",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/202103/P020210313315693279320.pdf#page=45",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策",
+    "中国与世界"
+   ],
+   "page": 44,
+   "fields": [
+    "法学",
+    "创新研究",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T148",
+   "year": 2021,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "软件物料信息交换规范成为国际标准",
+   "account": "SPDX 获批成为 ISO/IEC 5962:2021。早期工作组设计的交换格式由此有了国际标准编号，方便不同机构描述软件组成。",
+   "question": "同一份软件清单怎样在供应链各方之间传递？",
+   "sources": [
+    {
+     "label": "Linux 基金会标准公告",
+     "url": "https://www.linuxfoundation.org/press/featured/spdx-becomes-internationally-recognized-standard-for-software-bill-of-materials",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "复用与模块",
+    "自由与许可"
+   ],
+   "page": 44,
+   "fields": [
+    "软件工程",
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T149",
+   "year": 2021,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "openEuler 项目交给基金会",
+   "account": "11 月 9 日，openEuler 正式捐赠给开放原子开源基金会。项目回顾分别介绍了理事会、技术委员会和品牌委员会等组织。",
+   "question": "从企业发起到多方共建，哪些决定需要重新分工？",
+   "sources": [
+    {
+     "label": "社区负责人回顾",
+     "url": "https://www.openeuler.org/zh/news/20221228-summit",
+     "access": "页面记录"
+    },
+    {
+     "label": "项目捐赠记录",
+     "url": "https://www.openeuler.org/whitepaper/openEuler%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%94%B5%E5%8A%9B%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BA%94%E7%94%A8%E4%B8%8E%E7%94%9F%E6%80%81%E5%8F%91%E5%B1%95%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf#page=12",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "中国与世界"
+   ],
+   "page": 44,
+   "fields": [
+    "组织与管理",
+    "创新研究"
+   ],
+   "terms": "openEuler 欧拉"
+  },
+  {
+   "id": "T150",
+   "year": 2021,
+   "era": 7,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "《开放科学建议书》把软件和硬件纳入视野",
+   "account": "11 月，联合国教科文组织大会通过《开放科学建议书》。科研产出中，除论文和数据之外，开放源码和硬件也关系到别人能否接着做研究。",
+   "question": "要复查一项实验，除论文以外还要拿到什么？",
+   "sources": [
+    {
+     "label": "联合国教科文组织原文",
+     "url": "https://www.unesco.org/en/legal-affairs/recommendation-open-science",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 28,
+   "topics": [
+    "科学、硬件与知识",
+    "人工智能与开放"
+   ],
+   "page": 44,
+   "fields": [
+    "政治学与公共政策",
+    "教育与传播",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T151",
+   "year": 2022,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "埃塞俄比亚与印度",
+   "regions": [
+    "亚洲",
+    "非洲"
+   ],
+   "title": "试点之后，合作进入具体公共服务",
+   "account": "2 月 23 日，MOSIP 宣布延长与埃塞俄比亚国家身份项目的伙伴关系。备忘录提出评估具体公共服务场景，考察平台能否改善服务交付。",
+   "question": "从技术试验到公共应用，还要评估什么？",
+   "sources": [
+    {
+     "label": "MOSIP 续约公告",
+     "url": "https://www.mosip.io/news_events/ethiopia-s-national-id-program-nidp-extends-their-partnership-with-mosip",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 46,
+   "fields": [
+    "创新研究",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T152",
+   "year": 2022,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "怎样观察开发者的协作影响",
+   "account": "中国计算机学会会议手册记载，年初发布的《中国开源码力榜》由思否、X-lab 的 OpenDigger 项目组和开源社合作，结合平台数据与人工标注。",
+   "question": "平台能看到谁，人物和机构身份又是怎样确定的？",
+   "sources": [
+    {
+     "label": "CCF 大会手册",
+     "url": "https://chinaosc.ccf.org.cn/2022/src/%E4%BC%9A%E8%AE%AE%E6%89%8B%E5%86%8C.pdf#page=60",
+     "access": "页面记录"
+    },
+    {
+     "label": "OpenDigger 数据说明",
+     "url": "https://open-digger.cn/docs/user_docs/data_sources/github",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "平台与研究方法",
+    "中国与世界"
+   ],
+   "page": 46,
+   "fields": [
+    "软件工程",
+    "社会学与人类学"
+   ],
+   "terms": "OpenDigger X-lab"
+  },
+  {
+   "id": "T153",
+   "year": 2022,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "跨国合作者发布多语言模型 BLOOM",
+   "account": "7 月，BigScience 发布 BLOOM。模型卡列出语言和训练资料，也列出含用途限制的 RAIL 许可。研究合作、权重可得和许可范围可以分别查证。",
+   "question": "开放的研究过程是否意味着模型可以作任何用途？",
+   "sources": [
+    {
+     "label": "BigScience 发布文",
+     "url": "https://huggingface.co/blog/bloom",
+     "access": "页面记录"
+    },
+    {
+     "label": "BLOOM 模型卡",
+     "url": "https://huggingface.co/bigscience/bloom",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 29,
+   "topics": [
+    "科学、硬件与知识",
+    "人工智能与开放"
+   ],
+   "page": 46,
+   "fields": [
+    "计算机科学",
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T154",
+   "year": 2022,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "德国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "公共资金开始试验支持日常维护",
+   "account": "9 月，由德国联邦经济部门资助的主权技术基金开始工作。试点把维护、改进开放数字基础技术纳入公共资金可以支持的范围。",
+   "question": "怎样为很难被普通用户看见的维护劳动安排预算？",
+   "sources": [
+    {
+     "label": "试点阶段评估报告",
+     "url": "https://www.sovereign.tech/public/files/SovereignTechFund_Evaluation_Report_Pilot_Phase.pdf#page=2",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策",
+    "维护与资金"
+   ],
+   "page": 46,
+   "fields": [
+    "经济学",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T155",
+   "year": 2022,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "PyTorch 转向基金会治理",
+   "account": "9 月 12 日，PyTorch 团队宣布项目转到 Linux 基金会旗下新设的 PyTorch 基金会。框架发布五年后，参与机构有了新的治理安排。",
+   "question": "研究工具成为共同基础以后，发起者愿意交出什么？",
+   "sources": [
+    {
+     "label": "PyTorch 治理公告",
+     "url": "https://pytorch.org/blog/pytorchfoundation/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "人工智能与开放"
+   ],
+   "page": 46,
+   "fields": [
+    "计算机科学",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T156",
+   "year": 2023,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "联合国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "开源项目办公室走进联合国会场",
+   "account": "6 月 21 日，首届 OSPOs for Good 研讨会在纽约联合国总部举行。开源项目办公室负责协调机构内部参与开源的事务，会场把这份经验带到公共部门。",
+   "question": "一个公共机构要长期参与开源，内部由谁协调？",
+   "sources": [
+    {
+     "label": "联合国大会议程",
+     "url": "https://www.un.org/digital-emerging-technologies/sites/www.un.org.techenvoy/files/ospos_for_good_Concept_Note_Agenda_-_OSPOs_for_Good.pdf#page=1",
+     "access": "页面记录"
+    },
+    {
+     "label": "会后报告",
+     "url": "https://openforumeurope.org/wp-content/uploads/2023/11/OSPOs-for-Good-report-FINAL.pdf#page=5",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 47,
+   "fields": [
+    "组织与管理",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T157",
+   "year": 2023,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "荷兰",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "研究者逐项追问对话模型开放了什么",
+   "account": "利森费尔德等人跟踪指令微调文本生成系统，分别检查代码、数据、权重与研究记录的可得性，讨论开放、透明和问责的差别。",
+   "question": "为什么一张逐项核对的表比一个标签更有用？",
+   "sources": [
+    {
+     "label": "研究预印本",
+     "url": "https://arxiv.org/abs/2307.05532",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "人工智能与开放"
+   ],
+   "page": 47,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": "Andreas Liesenfeld Alianda Lopez Mark Dingemanse Opening up ChatGPT"
+  },
+  {
+   "id": "T158",
+   "year": 2023,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "Llama 2 许可引发名称之争",
+   "account": "7 月，开源促进会评论 Meta 发布的 Llama 2 许可。它肯定降低获取门槛的作用，同时指出适用对象和用途上的限制与开源定义存在冲突。",
+   "question": "可以下载和可以自由改变用途，差别在哪里？",
+   "sources": [
+    {
+     "label": "OSI 当年评论",
+     "url": "https://opensource.org/blog/metas-llama-2-license-is-not-open-source",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "人工智能与开放"
+   ],
+   "page": 47,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": "OSI Meta Llama 2"
+  },
+  {
+   "id": "T159",
+   "year": 2023,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "研究者为基础模型编制透明度指数",
+   "account": "10 月，博马萨尼等人公布基础模型透明度指数，检查开发者在训练投入、模型及其下游使用等方面披露了哪些信息。",
+   "question": "披露得多，是否就意味着允许别人修改和再分发？",
+   "sources": [
+    {
+     "label": "透明度指数论文初版",
+     "url": "https://arxiv.org/abs/2310.12941",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "平台与研究方法",
+    "人工智能与开放"
+   ],
+   "page": 47,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": "Rishi Bommasani The Foundation Model Transparency Index"
+  },
+  {
+   "id": "T160",
+   "year": 2024,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "同一批软件，为什么有两种相差悬殊的估值",
+   "account": "霍夫曼、内格尔和周的工作论文估算，样本中常用软件重建一次约需 41.5 亿美元，若各使用企业分别重建约需 8.8 万亿美元。两者都是模型估计。",
+   "question": "重复利用已有成果，怎样改变估算社会成本的方法？",
+   "sources": [
+    {
+     "label": "哈佛商学院工作论文",
+     "url": "https://www.hbs.edu/ris/download.aspx?name=24-038.pdf#page=3",
+     "access": "页面记录"
+    },
+    {
+     "label": "研究团队方法说明",
+     "url": "https://aiinstitute.hbs.edu/revealing-value-the-economic-power-of-open-source-software/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新",
+    "维护与资金"
+   ],
+   "page": 47,
+   "fields": [
+    "经济学"
+   ],
+   "terms": "Manuel Hoffmann Frank Nagle Yanuo Zhou The Value of Open Source Software"
+  },
+  {
+   "id": "T161",
+   "year": 2024,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "研究团队把训练材料也交出来",
+   "account": "2 月 1 日，艾伦人工智能研究所发布 OLMo，提供模型、训练数据和训练代码等材料，方便其他团队研究模型在训练中发生的变化。",
+   "question": "重复一次训练，需要权重之外的哪些记录？",
+   "sources": [
+    {
+     "label": "艾伦研究所发布说明",
+     "url": "https://allenai.org/blog/olmo-open-language-model-87ccfc95f580",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识",
+    "人工智能与开放"
+   ],
+   "page": 48,
+   "fields": [
+    "计算机科学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T162",
+   "year": 2024,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "Redis 调整后续版本的许可",
+   "account": "3 月，Redis 宣布从 7.4 起改用两种源码可用许可供选择。既有 7.2 版本和以后发布的版本，从此需要分别查阅授权条件。",
+   "question": "新版本换了规则，旧版本还能由别人继续维护吗？",
+   "sources": [
+    {
+     "label": "Redis 许可变更声明",
+     "url": "https://redis.io/blog/redis-adopts-dual-source-available-licensing/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 48,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T163",
+   "year": 2024,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "维护者从 Redis 7.2.4 另起分支",
+   "account": "3 月 28 日，Linux 基金会宣布成立 Valkey 社区。维护者以 Redis 7.2.4 为起点，沿用该版本的 BSD 许可继续开发。",
+   "question": "可以复制一个版本，还需什么才能维持一个项目？",
+   "sources": [
+    {
+     "label": "Linux 基金会启动公告",
+     "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "组织与权力"
+   ],
+   "page": 48,
+   "fields": [
+    "法学",
+    "组织与管理"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T164",
+   "year": 2024,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "模型开放框架把完整性与开放程度分开",
+   "account": "研究团队公布模型开放框架 MOF 预印本，按机器学习流程检查发布了哪些组成部分，以及它们各自采用的许可，提出三级分类。",
+   "question": "一份材料公开了，却不许重用，应该怎样记录？",
+   "sources": [
+    {
+     "label": "MOF 论文",
+     "url": "https://arxiv.org/abs/2403.13784",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "人工智能与开放"
+   ],
+   "page": 48,
+   "fields": [
+    "科学技术与社会"
+   ],
+   "terms": "Model Openness Framework MOF"
+  },
+  {
+   "id": "T165",
+   "year": 2024,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "旧有的开源协作记录成为智能体试题",
+   "account": "ICLR 收录的 SWE-bench 论文从 12 个 Python 仓库的真实问题和对应修改中整理出 2,294 道题，检验模型能否修改已有软件。",
+   "question": "通过历史试题，和将一份修改交给真实社区，差别在哪里？",
+   "sources": [
+    {
+     "label": "ICLR 会议论文",
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "平台与研究方法",
+    "人工智能与开放"
+   ],
+   "page": 48,
+   "fields": [
+    "计算机科学",
+    "软件工程"
+   ],
+   "terms": "Carlos Jimenez SWE-bench Can Language Models Resolve Real-World GitHub Issues"
+  },
+  {
+   "id": "T166",
+   "year": 2024,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "开源人工智能定义 1.0 发布",
+   "account": "10 月 28 日，开源促进会公布定义，要求提供适于修改系统的材料，包括数据信息、代码与参数。它区分有关训练数据的信息和训练数据本身。",
+   "question": "能构建实质等效的系统，需要知道哪些数据细节？",
+   "sources": [
+    {
+     "label": "OSI 当年发布公告",
+     "url": "https://opensource.org/blog/the-open-source-initiative-announces-the-release-of-the-industrys-first-open-source-ai-definition",
+     "access": "页面记录"
+    },
+    {
+     "label": "定义 1.0 全文",
+     "url": "https://opensource.org/ai/open-source-ai-definition",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 30,
+   "topics": [
+    "科学、硬件与知识",
+    "人工智能与开放"
+   ],
+   "page": 49,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T167",
+   "year": 2024,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "观念争鸣",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "同一份定义，三天后出现不同意见",
+   "account": "10 月 31 日，布拉德利·库恩在软件自由保护组织发表批评。他认为，关于训练数据的披露与授权要求过弱，难以充分保障使用者的自由。",
+   "question": "能做出近似的系统，能否复查某一次具体训练？",
+   "sources": [
+    {
+     "label": "库恩评论",
+     "url": "https://sfconservancy.org/blog/2024/oct/31/open-source-ai-definition-osaid-erodes-foss/",
+     "access": "页面记录"
+    },
+    {
+     "label": "所评定义",
+     "url": "https://opensource.org/ai/open-source-ai-definition",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "科学、硬件与知识",
+    "人工智能与开放"
+   ],
+   "page": 49,
+   "fields": [
+    "法学",
+    "科学技术与社会"
+   ],
+   "terms": "Bradley M. Kuhn Software Freedom Conservancy Open Source AI Definition"
+  },
+  {
+   "id": "T168",
+   "year": 2024,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "欧盟",
+   "regions": [
+    "欧洲",
+    "跨国组织与社群"
+   ],
+   "title": "欧洲法规区分开源软件的支持者与制造商",
+   "account": "欧盟《网络韧性法案》文本为持续支持特定自由开源软件发展的法人另设一类角色，并列出条件。这里记录法规成文年份，各项实施日期另计。",
+   "question": "产品制造商、项目支持机构与志愿者，职责应怎样区分？",
+   "sources": [
+    {
+     "label": "条例第 3 条",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02024R2847-20241120#page=4",
+     "access": "页面记录"
+    },
+    {
+     "label": "欧委会开源专题",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-open-source",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可",
+    "公共服务与政策"
+   ],
+   "page": 49,
+   "fields": [
+    "法学",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T169",
+   "year": 2024,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "给开源的投入，除了拨款还要算什么",
+   "account": "Linux 基金会等发布开源软件资助研究，尝试把企业允许员工投入的时间也算进来。调查所见的劳动投入和公开捐款属于不同口径。",
+   "question": "只按现金赞助估算，会漏掉多少工作？",
+   "sources": [
+    {
+     "label": "开源软件资助报告",
+     "url": "https://www.linuxfoundation.org/research/open-source-funding-2024",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "企业与创新",
+    "维护与资金"
+   ],
+   "page": 49,
+   "fields": [
+    "经济学",
+    "组织与管理"
+   ],
+   "terms": "2024 Open Source Software Funding Report Linux Foundation"
+  },
+  {
+   "id": "T170",
+   "year": 2025,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "技术演进",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "深度求索发布 R1 与六个蒸馏模型",
+   "account": "1 月 20 日，DeepSeek 发布 R1 和六个蒸馏模型。这些小模型分别以通义千问或 Llama 系列为基础，用 R1 生成的样本训练。各自的来源和许可需要逐项追溯。",
+   "question": "模型从另一模型学到能力，哪些技术和权利关系会留下？",
+   "sources": [
+    {
+     "label": "深度求索发布公告",
+     "url": "https://deepseek.com/en/news/deepseek-r1/",
+     "access": "页面记录"
+    },
+    {
+     "label": "项目模型说明",
+     "url": "https://github.com/deepseek-ai/deepseek-r1",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 31,
+   "topics": [
+    "人工智能与开放",
+    "中国与世界"
+   ],
+   "page": 49,
+   "fields": [
+    "计算机科学",
+    "创新研究"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T171",
+   "year": 2025,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "联合国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "联合国开源原则得到外部组织支持",
+   "account": "2 月 26 日，联合国的开源社群与开源促进会宣布，后者正式支持联合国开源原则。这些原则讨论机构怎样参与、贡献和使用开源。",
+   "question": "一组组织行为原则和一份软件许可各约束什么？",
+   "sources": [
+    {
+     "label": "联合国联合公告",
+     "url": "https://unite.un.org/en/news/osi-first-endorse-united-nations-open-source-principles",
+     "access": "检索摘录"
+    },
+    {
+     "label": "OSI 后续刊载",
+     "url": "https://opensource.org/blog/osi-endorses-united-nations-open-source-principles",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 50,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T172",
+   "year": 2025,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "许可制度",
+   "place": "美国",
+   "regions": [
+    "北美洲"
+   ],
+   "title": "Redis 8 增加 AGPL 选项",
+   "account": "5 月，Redis 8.0 的正式版本说明把 AGPL 第三版列入三种可选许可。这个变化发生在 Valkey 已独立发展一年之后。",
+   "question": "原项目再调许可，已经分开的社区会怎样选择？",
+   "sources": [
+    {
+     "label": "Redis 8.0 版本说明",
+     "url": "https://redis.io/docs/latest/operate/oss_and_stack/stack-with-enterprise/release-notes/redisce/redisos-8.0-release-notes/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "自由与许可"
+   ],
+   "page": 50,
+   "fields": [
+    "法学"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T173",
+   "year": 2025,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "智能助手能节约熟练开发者的时间吗",
+   "account": "METR 研究者让 16 名有经验的开发者完成 246 项真实任务，随机决定是否允许使用当时的 AI 工具。在这组任务上，允许使用工具时平均耗时增加 19%。",
+   "question": "熟悉项目的人和初次接触项目的人，结果会相同吗？",
+   "sources": [
+    {
+     "label": "随机试验预印本",
+     "url": "https://arxiv.org/abs/2507.09089",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "平台与研究方法",
+    "人工智能与开放"
+   ],
+   "page": 50,
+   "fields": [
+    "软件工程",
+    "创新研究"
+   ],
+   "terms": "METR Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+  },
+  {
+   "id": "T174",
+   "year": 2025,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "欧洲多国",
+   "regions": [
+    "欧洲"
+   ],
+   "title": "欧洲多国共建数字公地组织",
+   "account": "12 月，欧洲数字公地基础设施联盟在海牙启动。参与国家尝试为共享软件等数字资源建立跨国合作和长期支持安排。",
+   "question": "几个国家如何共同照管都在使用的数字资源？",
+   "sources": [
+    {
+     "label": "欧委会成立报道",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/digital-commons-edic-launches-advance-europes-technological-sovereignty",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "组织与权力",
+    "公共服务与政策"
+   ],
+   "page": 50,
+   "fields": [
+    "组织与管理",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T175",
+   "year": 2026,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "跨域实践",
+   "place": "拉丁美洲与加勒比",
+   "regions": [
+    "拉丁美洲与加勒比"
+   ],
+   "title": "拉美与加勒比地区团队发布 Latam-GPT",
+   "account": "2 月 10 日，智利国家人工智能中心与地区伙伴在圣地亚哥发布 Latam-GPT，强调本地区资料与文化语境。项目的开放主张可对照实际发布材料逐项检查。",
+   "question": "哪些人有能力决定训练语料里出现谁的经验？",
+   "sources": [
+    {
+     "label": "智利 CENIA 公告",
+     "url": "https://cenia.cl/2026/02/10/latam-gpt-la-primera-ia-regional-abierta-creada-con-datos-latinoamericanos/",
+     "access": "页面记录"
+    },
+    {
+     "label": "智利科技部记录",
+     "url": "https://www.minciencia.gob.cl/noticias/presidente-de-la-republica-gabriel-boric-font-en-lanzamiento-de-latam-gpt-estamos-posicionando-a-la-region-como-un-actor-activo-y-soberano-en-la-economia-del-futuro/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "人工智能与开放"
+   ],
+   "page": 50,
+   "fields": [
+    "计算机科学",
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T176",
+   "year": 2026,
+   "era": 8,
+   "line": "思想与研究",
+   "kind": "学术研究",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "原来的试验遇到新的样本选择难题",
+   "account": "2 月 24 日，METR 说明准备调整研究设计。越来越多开发者不愿参加必须暂时停用 AI 的试验，留下来的样本可能偏离想要研究的人群。",
+   "question": "工具普及以后，怎样继续衡量它带来的变化？",
+   "sources": [
+    {
+     "label": "METR 方法更新",
+     "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "平台与研究方法",
+    "人工智能与开放"
+   ],
+   "page": 51,
+   "fields": [
+    "软件工程",
+    "科学技术与社会"
+   ],
+   "terms": "METR We are Changing our Developer Productivity Experiment Design"
+  },
+  {
+   "id": "T177",
+   "year": 2026,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "欧盟",
+   "regions": [
+    "欧洲",
+    "跨国组织与社群"
+   ],
+   "title": "欧委会把开源纳入欧洲技术战略",
+   "account": "6 月 3 日，欧委会公布一揽子技术主权措施，其中包括欧盟开源战略。支持开发、规模应用和长期维护的讨论，从机构内部走向欧洲数字生态。",
+   "question": "公共机构采购和支持维护，怎样影响整个产业？",
+   "sources": [
+    {
+     "label": "欧委会政策公告",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-tech-sovereignty-package-strengthen-europes-digital-autonomy-and-resilience",
+     "access": "页面记录"
+    },
+    {
+     "label": "欧盟开源战略",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/open-source-strategy",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 51,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T178",
+   "year": 2026,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "公共行动",
+   "place": "联合国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "从一次研讨会到联合国开源周",
+   "account": "6 月 22 至 26 日，纽约联合国总部举行开源周。主办方事后报告，来自 123 个国家的近 1,400 人参加，参与者包括政府、产业界、学界和社区。",
+   "question": "会场扩大之后，哪些合作会落实为可持续的公共项目？",
+   "sources": [
+    {
+     "label": "联合国会后报告",
+     "url": "https://unite.un.org/en/news/open-source-week-2026-forging-future-digital-cooperation",
+     "access": "检索摘录"
+    },
+    {
+     "label": "OSI 活动日程",
+     "url": "https://opensource.org/events/un-open-source-week-2026",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": 32,
+   "topics": [
+    "公共服务与政策"
+   ],
+   "page": 51,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T179",
+   "year": 2026,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "社群组织",
+   "place": "中国",
+   "regions": [
+    "亚洲"
+   ],
+   "title": "开放原子的展区出现更多跨领域项目",
+   "account": "北京经开区 7 月 2 日的报道记载，当年开放原子开源生态大会展示了 50 多个项目，涉及人工智能、操作系统和工业软件等。展品数量反映展会范围。",
+   "question": "从软件走向设备，哪些设计和测试资料也要交给别人？",
+   "sources": [
+    {
+     "label": "北京经开区会后报道",
+     "url": "https://kfqgw.beijing.gov.cn/zwgkkfq/ztzl/lqztkfq/lqzx/zsdt/202607/t20260702_4743611.html",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "本地社群与教育",
+    "人工智能与开放",
+    "中国与世界"
+   ],
+   "page": 51,
+   "fields": [
+    "政治学与公共政策"
+   ],
+   "terms": ""
+  },
+  {
+   "id": "T180",
+   "year": 2026,
+   "era": 8,
+   "line": "实践与制度",
+   "kind": "产业经营",
+   "place": "跨国",
+   "regions": [
+    "跨国组织与社群"
+   ],
+   "title": "平台报告累计赞助超过一亿美元",
+   "account": "7 月 20 日，GitHub 报告，通过 Sponsors 流向维护者和项目的累计赞助超过 1 亿美元。这个数字涵盖平台自 2019 年开办以来的多年支付。",
+   "question": "累计金额增长，能说明每个关键项目都得到支持吗？",
+   "sources": [
+    {
+     "label": "GitHub 赞助里程碑报告",
+     "url": "https://github.blog/open-source/maintainers/100-million-for-open-source-a-milestone-built-by-the-community/",
+     "access": "页面记录"
+    }
+   ],
+   "anchor": null,
+   "topics": [
+    "维护与资金"
+   ],
+   "page": 51,
+   "fields": [
+    "经济学"
+   ],
+   "terms": ""
+  }
+ ],
+ "disciplines": [
+  "计算机科学",
+  "软件工程",
+  "法学",
+  "经济学",
+  "组织与管理",
+  "社会学与人类学",
+  "创新研究",
+  "政治学与公共政策",
+  "教育与传播",
+  "科学技术与社会"
+ ]
+}

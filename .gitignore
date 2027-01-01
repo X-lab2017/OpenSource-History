@@ -1,0 +1,7 @@
+*.pdf
+*.ttf
+*.pyc
+__pycache__/
+build/
+.venv/
+.DS_Store
