@@ -25,6 +25,8 @@
 | 查思想如何传承 | [18 组文献关系考证](research/ideas/lineage.md) · [59 条年表关系](timeline/relations.md) |
 | 看不同观点 | [十二组争论](research/ideas/debates.md) · [两个命题及检验方案](research/ideas/hypotheses.md) |
 
+[八篇 120 题研究评审版](research/plan-2027/README.md) · [逐题命题、核查问题与三史对读表](research/plan-2027/topics.csv)
+
 ## 试读四条线索
 
 - **从社群承诺到通用定义**　[Debian 1997 年准则](timeline/chapters/04.md#t054) → [开源定义](timeline/chapters/05.md#t057) → [条文与起草者回忆](research/ideas/lineage.md#l02)。
