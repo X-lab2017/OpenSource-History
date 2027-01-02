@@ -27,6 +27,9 @@ root=Path(os.environ.get('BOOK_FONTS','/usr/share/fonts'))
 fontpaths={'jost':'truetype/artifacts/jost/Jost_700Bold.ttf','italic':'truetype/noto/NotoSerif-Italic.ttf','ns':'truetype/noto/NotoSans-Regular.ttf','latin':'truetype/liberation/LiberationSans-Bold.ttf'}
 for name,face in [('sans','Sans'),('bold','Sans'),('song','Serif'),('title','Serif')]:
  fontpaths[name]='opentype/noto/Noto'+face+'CJK-'+('Bold' if name in ('bold','title') else 'Regular')+'.ttc'
+from revision.layout import apply,paint
+apply(text,styles,links,toc)
+(out/'proof.md').write_text('\n\n'.join(f'## {n:03}\n\n'+'  \n'.join(t for x,y,k,dx,t in text[n]) for n in sorted(text)))
 chars=collections.defaultdict(set)
 for rows in text.values():
  for x,y,k,dx,t in rows:chars[styles[k][0]].update(t)
@@ -87,6 +90,7 @@ for n in range(1,401):
    p.draw_rect((0,746,558,802.5),color=None,fill=(1,1,1))
   if any('图解' in t and y<39 for x,y,k,dx,t in text[n]) and n<314:
    p.draw_rect((0,676,558,748),color=None,fill=(1,1,1))
+ paint(p,n)
  pdftext(p,text[n])
  if n in [1,2,23,28,29,53,115,187,301,326,372,373,398,400]:
   p.get_pixmap(matrix=fitz.Matrix(.66,.66)).save(str(out/f'{n}.png'))

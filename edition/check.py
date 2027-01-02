@@ -7,11 +7,15 @@ b=fitz.open(next(folder.glob('*跨页评审稿.pdf')))
 assert (len(a),len(b))==(400,201)
 normalize=lambda t:re.sub(r'\s+','',t)
 pages={};blocks=collections.defaultdict(list)
+from revision.layout import apply
+raw={}
 for f in sorted(Path('pages').glob('*.tsv')):
  for line in f.read_text().splitlines():
-  if line.startswith('# '):n=int(line[2:]);continue
+  if line.startswith('# '):n=int(line[2:]);raw[n]=[];continue
   x,y,sty,d,t=line.split('\t')
-  blocks[n].append((float(x),float(y),t.strip()))
+  raw[n].append((float(x),float(y),int(sty),d,t))
+apply(raw,json.loads(Path('styles.json').read_text()),json.loads(Path('links.json').read_text()),[])
+for n,rs in raw.items():blocks[n]=[(x,y,t.strip())for x,y,k,d,t in rs]
 assert len(blocks)==400
 for n,p in enumerate(a,1):
  assert not p.get_links() and abs(p.rect.width-595.276)<.01
@@ -63,3 +67,13 @@ for tid,word,heading,start,ref in topics:
  assert any(t[0]==int(start) and t[-1]==int(ref) for t in control)
  assert any(392<=t[0]<400 and t[1]==313 and t[-1]==int(ref) for t in control)
 print('PASS · 120 reference headings and all term links')
+
+for row,l in zip(topics,Path('revision/entries.txt').read_text().splitlines()):
+ n=int(row[3])
+ for i,t in enumerate(l.split('|')):
+  assert normalize(t) in pages[n+int(i>=2)],(n,t)
+for v in list(csv.reader(open('revision/listen.csv')))[1:]:
+ for n in map(int,topics[int(v[0])-1][3:]):
+  assert v[5] in [k.get('uri') for k in b[n//2].get_links()],(v,n)
+assert sum('t=0' in k.get('uri','') for k in b[155].get_links())==51
+print('PASS · 120 entries, 20 listening pairs and 51 catalogue links')

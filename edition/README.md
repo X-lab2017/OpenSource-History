@@ -4,6 +4,10 @@
 
 以《知识与创新增订版》为底本，八篇 120 题。第一篇至第八篇连读，结语收束全书。篇末回望保留在各篇内。史料按同一组词条编号在书后集中编排。这里的题号以本版为准，与早期通读本、研究规划分别维护。
 
+**2027 年 1 月 2 日出版精修稿**　[精修源文件与取材说明](revision/README.md) · [节目定位表](revision/listen.csv) · [增补来源](revision/sources.csv)
+
+pages 与 art 保存基础排版。构建时优先应用 revision 下的精修内容。edit.py 只改底稿，合成后的逐页文字请看构建生成的 build/proof.md。改动精修段落请直接修改 revision。
+
 [八篇词条目录](catalog.md) · [正文与史料对照](topics.csv) · [资料出处](sources.csv) · [书签层级](bookmarks.json)
 
 | 单页页码 | 内容 |
