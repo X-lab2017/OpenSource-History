@@ -1,0 +1,4 @@
+320 inner pages, 163 spreads incl. covers, matching text; 167 bookmarks; 2118 review links.
+120 spreads checked including chapter listings, titles, captions, reverse links, 20 audio pairs and 140 plate placements.
+build/factory.pdf 19 embedded fonts, all pages rendered. 21c99d0ac1d6eaa23eaf8d875a13103047152693a2a8fdb4449a45576571637c
+build/reader.pdf 24 embedded fonts, all pages rendered. e65d71c19f43824eec64af2afd1c6c63c30042632a4bb6601ca2d98ae9ec3543
