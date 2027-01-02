@@ -2,7 +2,8 @@ import engine as e
 from drawings import *
 from collections import Counter
 T,F,L,C=json.load(open('build/text.json'))
-layer=fitz.open('build/layer.pdf')
+short=bool(os.getenv('SHORT_BOOK'))
+layer=fitz.open('build/short.pdf' if short else 'build/layer.pdf')
 import paper
 paper.apply(layer)
 groups={n:[k for k,v in imgs.items() if int(v['page'])==n] for n in range(1,401)}
@@ -44,7 +45,7 @@ def fol(c=K):
  n=e.pg
  if 24<=n<312 and n not in starts:
   idx=sum(n>=m for m in starts)-1;rect(494 if n%2 else 0,51+idx*66,6,52,colors[idx])
- (rt if n%2 else txt)(464 if n%2 else 36,675,'%03d'%n,13,'n',c)
+ (rt if n%2 else txt)(464 if n%2 else 36,675,'%03d'%(n-8 if short and 20<=n<=327 else n),13,'n',c)
 def opener(i,n):
  c,h=colors[i],light[i];v=seq(n);year,sect=[r[-1]for r in v[:2]]
  title,q=[r[-1]for r in v if 490<r[1]<570]
@@ -239,7 +240,7 @@ def appendix(n):
    ix=max([ii for ii,r in enumerate(A) if int(r[-1])<=n]);i=sum(int(A[ix][3])>=j for j in starts)-1
    rect(494 if n%2 else 0,51+i*66,6,52,colors[i])
  ends=[44,74,104,142,180,226,272,310]
- if n in ends or 314<=n<=321:
+ if not short and (n in ends or 314<=n<=321):
   end=n in ends
   ix=ends.index(n) if end else n-314
   dest=([28,68,102,112,188,178,270,308] if end else [30,64,86,130,170,186,244,308])[ix]
@@ -256,7 +257,7 @@ def titlepage():
  txt(36,489,'五孔和八孔穿孔纸带，2010 年摄',12,'b',colors[0])
  credit('nd203',362,489,103)
  line(36,505,464,505,gray)
- para(36,531,'封面上，孔眼是一幅图案。在纸带上，孔眼是一串指令或数据。翻到第 28 页，可以看到当年读纸带的机器。',422,12.3,20,'r',K)
+ para(36,531,'封面上，孔眼是一幅图案。在纸带上，孔眼是一串指令或数据。翻到第 %s 页，可以看到当年读纸带的机器。'%('20' if short else '28'),422,12.3,20,'r',K)
  link(36,510,428,48,28)
  para(36,587,'图注中的年份指拍摄或作品年代。PD 表示来源标注为公有领域。图像取自维基共享资源，点图可查原件。未署名的图解为本书绘制。',426,10.5,16,'s',G)
  para(36,629,'播客旁的短线记录从标注时刻起一小段原声的相对强弱。每段单独定标，不能用来比较两期节目的音量。',426,10.5,16,'s',G)
@@ -277,19 +278,21 @@ def back():
  txt(36,576,'一段程序还能帮后来的人解新题。',26,'t',W,425)
  line(36,620,464,620,M);txt(36,654,'王 伟　／　知识与创新',11,'b',B);rt(464,654,'八篇　／　120 个核心词条　　2027 年 1 月',10,'b',M)
 begin();stats=[];linksby={n:[r for r in L if r[0]==n]for n in range(1,401)}
-cover();link(20,70,460,550,2);overview();titlepage()
+if __name__=='__main__':
+ cover();link(20,70,460,550,2);overview();titlepage()
 D={int(v[3]):j for j,v in enumerate(A)}
-for n in range(4,400):
- i=sum(n>=j for j in starts)-1
- if n in starts:opener(i,n)
- elif n-1 in starts:continue
- elif n in range(372,388,2):document(n)
- elif n==313:returnvisit()
- elif n in D:left(D[n],i)
- elif n-1 in D:right(D[n-1],i)
- else:appendix(n)
- assert e.pg==n+int(n in starts),n
-back();e.toc=C
-print('typeset',sorted(stats,key=lambda a0:a0[1])[:8])
-P('build/metrics.json').write_text(json.dumps([e.links,e.photolog,stats,e.rows],ensure_ascii=False))
-output('atlas')
+if __name__=='__main__':
+ for n in range(4,400):
+  i=sum(n>=j for j in starts)-1
+  if n in starts:opener(i,n)
+  elif n-1 in starts:continue
+  elif n in range(372,388,2):document(n)
+  elif n==313:returnvisit()
+  elif n in D:left(D[n],i)
+  elif n-1 in D:right(D[n-1],i)
+  else:appendix(n)
+  assert e.pg==n+int(n in starts),n
+ back();e.toc=C
+ print('typeset',sorted(stats,key=lambda a0:a0[1])[:8])
+ P('build/metrics.json').write_text(json.dumps([e.links,e.photolog,stats,e.rows],ensure_ascii=False))
+ output('atlas')

@@ -41,6 +41,8 @@ for n in range(1,401):
   if 314<=n<=321 and col==dual[n-314]:new=pal[n-314]
   if col!=new:
    k=len(styles);styles.append([f,z,new])
+  if os.getenv('SHORT_BOOK') and (n in (20,21) or n-2 in starts or n-3 in starts) and x>450 and len(v)==3 and v.isdigit():
+   v=str(int(v)-8).zfill(3)
   use.append((x,y,k,dx,v))
  pdftext(p,use)
-doc.save(A/'layer.pdf',garbage=3,deflate=True)
+doc.save(A/('short.pdf' if os.getenv('SHORT_BOOK') else 'layer.pdf'),garbage=3,deflate=True)

@@ -1,0 +1,4 @@
+320 A4 single pages, 161 spreads incl. covers, matching text; 166 bookmarks; 1922 review links.
+120 spreads checked including chapter listings, titles, captions, reverse links, 20 audio pairs and 50 full-size plates.
+build/print320.pdf 19 embedded fonts, all pages rendered. 6dc146b599aed1422f71f8be71ceafdc870a335a02b298c2dc138b6b64f54658
+build/review320.pdf 19 embedded fonts, all pages rendered. 3d2bab8d742d62874004fd697cf8b9812064fb44a89e7aef742915998b64a27c

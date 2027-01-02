@@ -109,7 +109,7 @@ def output(file):
   d.xref_set_key(q.xref,'Contents','['+' '.join(f'{i} 0 R' for i in q.get_contents()+[ref])+']')
  print(file,len(d),photolog,flush=True)
  d.set_toc(toc)
- d.save('build/trim.pdf',garbage=3,deflate=True);d.close()
+ d.save('build/raw.pdf' if file=='compact' else 'build/trim.pdf',garbage=3,deflate=True);d.close()
 def ribbon(cx,cy,s=1):
  # Crossing paths form a continuously varying paper tape.
  for i,col in enumerate(['184B70','237F9C','58C3B8','C6EACD','F5BD4F','EC6342']):
