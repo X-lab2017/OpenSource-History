@@ -1,0 +1,10 @@
+release,patch,testing,both,patch_only,testing_only,union,again,patch_next,source
+18.05.00,69,80,40,29,40,109,13,0,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_18_05_00.md
+19.05.00,71,99,47,24,52,123,22,7,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_19_05_00.md
+20.05.00,79,101,48,31,53,132,15,3,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_20_05_00.md
+21.05.00,67,82,41,26,41,108,13,3,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_21_05_00.md
+22.05.00,64,70,32,32,38,102,13,2,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_22_05_00.md
+23.05.00,65,81,39,26,42,107,18,2,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_23_05_00.md
+24.05.00,68,96,38,30,58,126,21,8,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_24_05_00.md
+25.05.00,75,89,42,33,47,122,16,2,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_25_05_00.md
+26.05.00,84,109,41,43,68,152,,,https://github.com/Koha-Community/Koha/blob/1ace75d7f19a8e45d2cecf51edfc50bb33c331df/misc/release_notes/release_notes_26_05_00.md

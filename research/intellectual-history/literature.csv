@@ -1,0 +1,162 @@
+id,year,author,title,edition,evidence,url
+D001,1951,M. Wilkes、D. Wheeler、S. Gill,The Preparation of Programs for an Electronic Digital Computer,Addison-Wesley · 卡内基梅隆大学馆藏介绍,研究 · 题录或摘要,https://www.library.cmu.edu/about/news/2022-12/first-computer-programming-book
+D002,1980,Grace Hopper,Oral History of Captain Grace Hopper,Computer History Museum · 访谈第 7 页,史料 · 文本或选段,https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf#page=7
+D003,1960,Peter Naur 主编，ALGOL 委员会,Report on the Algorithmic Language ALGOL 60,Communications of the ACM 3(5) · 1960 年 5 月,史料 · 文本或选段,https://softwarepreservation.computerhistory.org/ALGOL/report/Algol60_report_CACM_1960_June.pdf#page=1
+D004,1968,M. Douglas McIlroy,Mass Produced Software Components,NATO 软件工程会议报告 §8.2 · 1969 刊,研究 · 文本或选段,https://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF#page=79
+D005,1969,Steve Crocker,Documentation Conventions,RFC 3 · Network Working Group,史料 · 文本或选段,https://www.rfc-editor.org/info/rfc3/
+D006,1972,David L. Parnas,On the Criteria To Be Used in Decomposing Systems into Modules,Communications of the ACM 15(12) · 1053–1058,研究 · 文本或选段,https://john.cs.olemiss.edu/~hcc/csci658/notes/localcopy/Parnas_Criteria_Decomposing.pdf#page=4
+D007,1974,D. M. Ritchie、K. Thompson,The UNIX Time-Sharing System,Communications of the ACM 17(7) · 365–375,研究 · 文本或选段,https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1
+D008,1999,Marshall Kirk McKusick,Twenty Years of Berkeley Unix,Open Sources · O’Reilly，历史回顾,史料 · 文本或选段,https://www.oreilly.com/openbook/opensources/book/kirkmck.html_original
+D009,2007,R. Ierusalimschy、L. H. de Figueiredo、W. Celes,The Evolution of Lua,HOPL III · 语言设计者回顾,研究 · 文本或选段,https://www.lua.org/doc/hopl.pdf#page=3
+D010,2000,Carliss Y. Baldwin、Kim B. Clark,"Design Rules, Volume 1: The Power of Modularity",MIT Press · 书介与目录,研究 · 题录或摘要,https://mitpress.mit.edu/9780262024662/design-rules-volume-1/
+D011,2011,SPDX 工作组,SPDX Workgroup Releases Software Package Data Exchange Standard,Linux Foundation · 1.0 发布稿,史料 · 文本或选段,https://www.linuxfoundation.org/press/press-release/spdx-workgroup-releases-software-package-data-exchange-standard-to-widespread-industry-support
+D012,2016,npm,"kik, left-pad, and npm",npm Blog · 事件说明,史料 · 文本或选段,https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm.html
+D013,2017,Alexandre Decan、Tom Mens、Philippe Grosjean,An Empirical Comparison of Dependency Network Evolution in Seven Software Packaging Ecosystems,arXiv 1710.04936 · 以首发年计,研究 · 文本或选段,https://arxiv.org/abs/1710.04936
+D014,2021,Linux Foundation,SPDX Becomes Internationally Recognized Standard,ISO/IEC 5962:2021 · 发布说明,史料 · 文本或选段,https://www.linuxfoundation.org/press/featured/spdx-becomes-internationally-recognized-standard-for-software-bill-of-materials
+D015,持续更新,Software Heritage,Frequently Asked Questions,Software Heritage · 项目说明,史料 · 文本或选段,https://www.softwareheritage.org/software-heritage-faq/
+D016,1975,"Frederick P. Brooks, Jr.",The Mythical Man-Month: Essays on Software Engineering,Addison-Wesley · CHM 书目,研究 · 题录或摘要,https://www.computerhistory.org/revolution/mainframe-computers/7/164/661
+D017,1997,Eric S. Raymond,The Cathedral and the Bazaar,演讲后修订本 · 版本记录至 2000 年,史料 · 文本或选段,https://web.stanford.edu/class/me228/pdf/cathedral-bazaar.pdf#page=1
+D018,2002,Audris Mockus、Roy Fielding、James Herbsleb,Two Case Studies of Open Source Software Development: Apache and Mozilla,ACM TOSEM 11(3) · 作者稿图 1 及其后讨论,研究 · 文本或选段,https://mockus.org/papers/mozilla.pdf#page=14
+D019,2006,Junio C. Hamano,GIT—A Stupid Content Tracker,Ottawa Linux Symposium · 385–394,史料 · 文本或选段,https://www.kernel.org/doc/ols/2006/ols2006v1-pages-385-394.pdf#page=4
+D020,2006,Brian Fitzgerald,The Transformation of Open Source Software,MIS Quarterly 30(3) · 587–598,研究 · 题录或摘要,https://aisel.aisnet.org/misq/vol30/iss3/3/
+D021,2012,Laura Dabbish、Colleen Stuart、Jason Tsay、Jim Herbsleb,Social Coding in GitHub: Transparency and Collaboration in an Open Software Repository,CSCW · 访谈研究,研究 · 文本或选段,https://www.cs.cmu.edu/~xia/resources/Documents/cscw2012_Github-paper-FinalVersion-1.pdf#page=1
+D022,2014,Eirini Kalliamvakou 等,The Promises and Perils of Mining GitHub,MSR · Microsoft Research 论文页,研究 · 题录或摘要,https://www.microsoft.com/en-us/research/publication/the-promises-and-perils-of-mining-github-2/
+D023,2014,Jason Tsay、Laura Dabbish、James Herbsleb,Influence of Social and Technical Factors for Evaluating Contribution in GitHub,ICSE · 作者稿,研究 · 文本或选段,https://herbsleb.org/web-pubs/pdfs/tsay-influence-2013.pdf#page=1
+D024,2017,Josh Terrell 等,Gender Differences and Bias in Open Source: Pull Request Acceptance of Women versus Men,PeerJ Computer Science 3 · e111,研究 · 文本或选段,https://peerj.com/articles/cs-111.pdf#page=1
+D025,2017 起,CHAOSS 社区,Community Health Analytics in Open Source Software,CHAOSS · 项目与指标工作,史料 · 文本或选段,https://www.chaoss.community/learn-community-health-analytics-open-source-software-chaoss-open-source-community-advancing-project-transparency-oss/
+D026,2023,Sida Peng、Eirini Kalliamvakou、Peter Cihon、Mert Demirer,The Impact of AI on Developer Productivity: Evidence from GitHub Copilot,arXiv 2302.06590 · 受控实验,前沿 · 题录或摘要,https://arxiv.org/abs/2302.06590
+D027,2024,Carlos E. Jimenez 等,SWE-bench: Can Language Models Resolve Real-World GitHub Issues?,ICLR · 正式收录版,前沿 · 题录或摘要,https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+D028,2025,Joel Becker 等,Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity,arXiv 2507.09089 · 任务随机试验,前沿 · 题录或摘要,https://arxiv.org/abs/2507.09089
+D029,2026,METR,We Are Changing Our Developer Productivity Experiment Design,METR · 2 月 24 日方法说明,前沿 · 文本或选段,https://metr.org/blog/2026-02-24-uplift-update/
+D030,2026,Mert Demirer、Leon Musolff、Liyuan Yang,Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools,NBER Working Paper 35275 · 摘要,前沿 · 题录或摘要,https://ideas.repec.org/p/nbr/nberwo/35275.html
+D031,1976,Bill Gates,An Open Letter to Hobbyists,2 月 3 日 · Homebrew Computer Club 通讯存件,史料 · 文本或选段,https://archive.computerhistory.org/resources/access/text/2015/02/102740021-05-12-acc.pdf#page=2
+D032,1980 修订,美国国会,17 U.S.C. §117 · Limitations on Exclusive Rights: Computer Programs,Cornell LII · 历次修法注释,史料 · 文本或选段,https://www.law.cornell.edu/uscode/text/17/117
+D033,1983,Richard M. Stallman,The Initial Announcement of the GNU Operating System,"9 月 27 日 · 后收入 Free Software, Free Society",史料 · 文本或选段,https://www.gnu.org/doc/Press-use/fsfs3-hardcover.pdf#page=38
+D034,1985,Richard M. Stallman,The GNU Manifesto,Dr. Dobb’s Journal · GNU 手册所收修订本,史料 · 文本或选段,https://www.gnu.org/software/ccd2cue/manual/ccd2cue.pdf#page=69
+D035,1999,Lawrence Lessig,Code and Other Laws of Cyberspace,Basic Books · 哈佛大学书介,研究 · 题录或摘要,https://cyber.harvard.edu/publications/1999/Code_And_Other_Laws_Of_Cyberspace
+D036,1989,Free Software Foundation,"GNU General Public License, Version 1",GPL-1.0 · OSI 所藏文本,史料 · 文本或选段,https://opensource.org/license/gpl-1.0
+D037,1991,Free Software Foundation,"GNU General Public License, Version 2",GPL-2.0 · Debian 所藏文本 §§2–3,史料 · 文本或选段,https://www.debian.org/legal/licenses/gpl2.en.html
+D038,2004,Apache Software Foundation,"Apache License, Version 2.0",Apache-2.0 · §§2–4,史料 · 文本或选段,https://opensource.org/license/apache-2.0
+D039,2007,Free Software Foundation,"GNU General Public License, Version 3",GPL-3.0 · §§1、6、11,史料 · 文本或选段,https://opensource.org/license/GPL-3.0
+D040,2007,Free Software Foundation,"GNU Affero General Public License, Version 3",AGPL-3.0 · §13,史料 · 文本或选段,https://opensource.org/license/agpl-3.0
+D041,1997,Debian Project,"Debian Social Contract, Version 1.0 / Debian Free Software Guidelines",7 月 5 日通过 · 原版 DFSG,史料 · 文本或选段,https://www.debian.org/social_contract.1.0
+D042,1999,Bruce Perens,The Open Source Definition,Open Sources · O’Reilly，参与者解说,史料 · 文本或选段,https://www.oreilly.com/openbook/opensources/book/perens.html
+D043,现行版,Open Source Initiative,The Open Source Definition,OSD · 在线十项标准,史料 · 文本或选段,https://opensource.org/osd?trk=public_profile__posts-text
+D044,2002,Josh Lerner、Jean Tirole,The Scope of Open Source Licensing,11 月 19 日工作稿 · 期刊版 2005,研究 · 文本或选段,https://publications.ut-capitole.fr/id/eprint/1194/1/scope_open_source.pdf#page=1
+D045,2020,木兰许可证团队,木兰宽松许可证，第 2 版,MulanPSL-2.0 · OSI 文本与审批记录,史料 · 文本或选段,https://opensource.org/license/MulanPSL-2.0
+D046,1954,Paul A. Samuelson,The Pure Theory of Public Expenditure,Review of Economics and Statistics 36(4) · 387–389,研究 · 文本或选段,https://courses.cit.cornell.edu/econ335/out/samuelson_pure.pdf#page=1
+D047,1959,Richard R. Nelson,The Simple Economics of Basic Scientific Research,Journal of Political Economy 67(3) · 期刊题录,研究 · 题录或摘要,https://www.journals.uchicago.edu/doi/10.1086/258177
+D048,1962,Kenneth J. Arrow,Economic Welfare and the Allocation of Resources for Invention,The Rate and Direction of Inventive Activity · NBER,研究 · 文本或选段,https://www.nber.org/system/files/chapters/c2144/c2144.pdf#page=2
+D049,2014,Shane Greenstein、Frank Nagle,Digital Dark Matter and the Economic Contribution of Apache,Research Policy 43(4) · 623–631,研究 · 题录或摘要,https://ideas.repec.org/a/eee/respol/v43y2014i4p623-631.html
+D050,2024,Manuel Hoffmann、Frank Nagle、Yanuo Zhou,The Value of Open Source Software,Harvard Business School 工作论文 24-038 · 1 月 1 日稿,前沿 · 文本或选段,https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf#page=3
+D051,1937,Ronald H. Coase,The Nature of the Firm,Economica 4(16) · 386–405,研究 · 文本或选段,https://wiki.santafe.edu/images/1/1c/Coase1937nature.of.the.firm.pdf#page=5
+D052,1945,F. A. Hayek,The Use of Knowledge in Society,American Economic Review 35(4) · 519–530,研究 · 文本或选段,https://www.econlib.org/library/Essays/hykKnw.html
+D053,1990,Walter W. Powell,Neither Market nor Hierarchy: Network Forms of Organization,Research in Organizational Behavior 12 · 295–336,研究 · 文本或选段,https://web.stanford.edu/~woodyp/powell_neither.pdf#page=1
+D054,2002,Yochai Benkler,"Coase’s Penguin, or, Linux and The Nature of the Firm",Yale Law Journal 112 · 369–446，作者存档,研究 · 文本或选段,https://www.benkler.org/CoasesPenguin.PDF#page=1
+D055,2006,Yochai Benkler,The Wealth of Networks: How Social Production Transforms Markets and Freedom,Yale University Press · 哈佛大学书介,研究 · 题录或摘要,https://cyber.harvard.edu/publications/2006/The_Wealth_Of_Networks
+D056,2001,Alexander Hars、Shaosong Ou,Working for Free? Motivations of Participating in Open Source Projects,HICSS 34 · 会议论文,研究 · 文本或选段,https://cin.ufpe.br/~if722/2006.2/readings/02/hars%20%26%20ou%202001.pdf#page=1
+D057,2002,Josh Lerner、Jean Tirole,Some Simple Economics of Open Source,Journal of Industrial Economics 50 · 197–234,研究 · 题录或摘要,https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-6451.00174
+D058,2005,Karim R. Lakhani、Robert G. Wolf,Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects,Perspectives on Free and Open Source Software · MIT Press,研究 · 文本或选段,https://ocw.mit.edu/courses/15-352-managing-innovation-emerging-trends-spring-2005/8733c45a525ebcede867a9fb282398ca_lakhaniwolf.pdf#page=1
+D059,2018,Frank Nagle,Learning by Contributing: Gaining Competitive Advantage Through Contribution to Crowdsourced Public Goods,Organization Science 29(4) · 569–587,研究 · 题录或摘要,https://ideas.repec.org/a/inm/ororsc/v29y2018i4p569-587.html
+D060,2024,Linux Foundation、GitHub 等,2024 Open Source Software Funding Report,机构资助调查 · 报告页,前沿 · 题录或摘要,https://www.linuxfoundation.org/research/open-source-funding-2024
+D061,1994 修订,Ian Murdock,The Debian Manifesto,Debian 项目史附录 A,史料 · 文本或选段,https://www.debian.org/doc/manuals/project-history/manifesto
+D062,2022 版,Debian Project,Constitution for the Debian Project,版本 1.9 · 1998 年首版，2022 年修订,史料 · 文本或选段,https://www.debian.org/devel/constitution.en.html
+D063,2007,Siobhán O’Mahony、Fabrizio Ferraro,The Emergence of Governance in an Open Source Community,Academy of Management Journal 50(5) · 1079–1106,研究 · 文本或选段,https://blog.iese.edu/ferraro/files/2011/05/The-emergence-of-governance-in-an-open-source-community.pdf#page=5
+D064,2007,M. Lynne Markus,"The Governance of Free/Open Source Software Projects: Monolithic, Multidimensional, or Configurational?",Journal of Management and Governance 11 · 151–163,研究 · 题录或摘要,https://ideas.repec.org/a/kap/jmgtgv/v11y2007i2p151-163.html
+D065,2014,Pete Resnick,On Consensus and Humming in the IETF,RFC 7282 · Informational,史料 · 文本或选段,https://www.rfc-editor.org/rfc/rfc7282.html
+D066,2003,Siobhán O’Mahony,Guarding the Commons: How Community Managed Software Projects Protect Their Work,Research Policy 32 · 1179–1198,研究 · 文本或选段,https://ccs.mit.edu/fow/OMahony.pdf#page=1
+D067,2008,Joel West、Siobhán O’Mahony,The Role of Participation Architecture in Growing Sponsored Open Source Communities,Industry and Innovation 15(2) · 145–168,研究 · 题录或摘要,https://ideas.repec.org/a/taf/indinn/v15y2008i2p145-168.html
+D068,持续更新,Apache Software Foundation,Briefing: The Apache Way,ASF · 治理说明,史料 · 文本或选段,https://www.apache.org/theapacheway/
+D069,2022,Soumith Chintala,PyTorch Strengthens Its Governance by Joining the Linux Foundation,PyTorch · 9 月 12 日公告,前沿 · 文本或选段,https://pytorch.org/blog/pytorchfoundation/
+D070,2025,Elçin Yenişen Yavuz、Dirk Riehle、Ankita Mehrotra,Why Do Companies Create and How Do They Succeed with a Vendor-Led Open Source Foundation,Empirical Software Engineering 30 · 40，含更正链接,前沿 · 文本或选段,https://link.springer.com/article/10.1007/s10664-024-10588-9
+D071,2004,Steven Weber,The Success of Open Source,Harvard University Press · 书介与目录,研究 · 题录或摘要,https://www.jstor.org/stable/j.ctv26071g2
+D072,2010,The Document Foundation 社群,OpenOffice.org Community Announces The Document Foundation,邮件列表 · 9 月 28 日,史料 · 文本或选段,https://listarchives.documentfoundation.org/www/announce/msg00000.html
+D073,2024,Redis,Redis Adopts Dual Source-Available Licensing,3 月 20 日 · 公司公告,前沿 · 文本或选段,https://redis.io/blog/redis-adopts-dual-source-available-licensing/
+D074,2024,Linux Foundation,Linux Foundation Launches Open Source Valkey Community,3 月 28 日 · 发起公告,前沿 · 文本或选段,https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community
+D075,2025,Redis,Redis Open Source 8.0 Release Notes,8.0 · 许可条目,前沿 · 文本或选段,https://redis.io/docs/latest/operate/oss_and_stack/stack-with-enterprise/release-notes/redisce/redisos-8.0-release-notes/
+D076,1984,Steven Levy,Hackers: Heroes of the Computer Revolution,人物纪实 · 作者书介,研究 · 题录或摘要,https://www.stevenlevy.com/hackers-heroes-of-the-computer-revolution
+D077,历史回顾,Open Source Initiative,History of the Open Source Initiative,OSI · 创立与命名史,史料 · 文本或选段,https://opensource.org/about/history-of-the-open-source-initiative
+D078,2007,Richard M. Stallman,Why Open Source Misses the Point of Free Software,"Free Software, Free Society 第三版 · 第 14 章",史料 · 文本或选段,https://www.gnu.org/doc/fsfs3-hardcover.pdf#page=87
+D079,2008,Christopher M. Kelty,Two Bits: The Cultural Significance of Free Software,Duke University Press · 书介,研究 · 题录或摘要,https://www.dukeupress.edu/Two-Bits
+D080,2012/13,E. Gabriella Coleman,Coding Freedom: The Ethics and Aesthetics of Hacking,Princeton University Press · 电子版 2012，版权年 2013,研究 · 题录或摘要,https://press.princeton.edu/books/ebook/9781400845293/coding-freedom-pdf
+D081,1968,Garrett Hardin,The Tragedy of the Commons,Science 162 · 1243–1248,研究 · 题录或摘要,https://dlc.dlib.indiana.edu/dlc/items/873da5c8-6a7c-4071-a358-1b5b74e87332
+D082,1990,Elinor Ostrom,Governing the Commons: The Evolution of Institutions for Collective Action,Cambridge University Press · 书目,研究 · 题录或摘要,https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79
+D083,2003,Charlotte Hess、Elinor Ostrom,"Ideas, Artifacts, and Facilities: Information as a Common-Pool Resource",Law and Contemporary Problems 66 · 111–145,研究 · 题录或摘要,https://scholarship.law.duke.edu/lcp/vol66/iss1/5/?trk=article-ssr-frontend-pulse_little-text-block
+D084,2007,Charlotte Hess、Elinor Ostrom 主编,Understanding Knowledge as a Commons: From Theory to Practice,MIT Press · 出版社书介与目录,研究 · 题录或摘要,https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/
+D085,2009,Elinor Ostrom,Beyond Markets and States: Polycentric Governance of Complex Economic Systems,诺贝尔经济学奖演讲 · 12 月 8 日,研究 · 文本或选段,https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=1
+D086,2003,Georg von Krogh、Sebastian Spaeth、Karim R. Lakhani,"Community, Joining, and Specialization in Open Source Software Innovation: A Case Study",Research Policy 32 · Freenet 个案,研究 · 文本或选段,https://turingmachine.org/opensource/papers/vonkrogh2003.pdf#page=1
+D087,2006,Sonali K. Shah,"Motivation, Governance, and the Viability of Hybrid Forms in Open Source Software Development",Management Science 52(7) · 1000–1014,研究 · 文本或选段,https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2015/08/Shah-Motivation-Governance-and-the-Viability-of-Hybrid-Forms.pdf#page=1
+D088,2017,GitHub 等,Open Source Survey,2017 调查 · 方法与结果,研究 · 文本或选段,https://opensourcesurvey.org/2017/
+D089,2016,Nadia Eghbal,Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure,Ford Foundation · 研究报告,研究 · 题录或摘要,https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/
+D090,2019,GitHub,Announcing GitHub Sponsors: A New Way to Contribute to Open Source,GitHub Blog · 赞助产品发布,史料 · 文本或选段,https://github.blog/news-insights/product-news/announcing-github-sponsors-a-new-way-to-contribute-to-open-source/
+D091,1986,Eric von Hippel,Lead Users: A Source of Novel Product Concepts,Management Science 32(7) · 791–805,研究 · 题录或摘要,https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.32.7.791#page=2
+D092,1988,Eric von Hippel,The Sources of Innovation,Oxford University Press · MIT 作者存档,研究 · 文本或选段,https://web.mit.edu/evhippel/www/books/sources/Chapter2.pdf#page=1
+D093,2003,Karim R. Lakhani、Eric von Hippel,How Open Source Software Works: “Free” User-to-User Assistance,Research Policy 32 · 923–943,研究 · 文本或选段,https://users.ece.utexas.edu/~perry/education/382v-s08/papers/lakhani00.pdf#page=1
+D094,2003,Eric von Hippel、Georg von Krogh,Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science,Organization Science 14(2) · 208–223,研究 · 文本或选段,https://www.mit.edu/people/evhippel/papers/Private-Collective%20Model%20OS.pdf#page=1
+D095,2005,Eric von Hippel,Democratizing Innovation,MIT Press · 出版社书介,研究 · 题录或摘要,https://mitpress.mit.edu/9780262002745/democratizing-innovation/
+D096,1962,Kenneth J. Arrow,The Economic Implications of Learning by Doing,Review of Economic Studies 29(3) · 155–173,研究 · 题录或摘要,https://www.jstor.org/discover/10.2307/2295952?sid=21102660741531&uid=2&uid=3738256&uid=4
+D097,1990,Wesley M. Cohen、Daniel A. Levinthal,Absorptive Capacity: A New Perspective on Learning and Innovation,Administrative Science Quarterly 35(1) · 128–152,研究 · 文本或选段,https://josephmahoney.web.illinois.edu/BADM%20545_Spring%202008/Paper/Cohen%20and%20Levinthal%20%281990%29.pdf#page=2
+D098,2003,Henry W. Chesbrough,The Era of Open Innovation,MIT Sloan Management Review 44(3) · 35–41,研究 · 题录或摘要,https://merit.url.edu/en/publications/the-era-of-open-innovation/
+D099,2006,Carliss Y. Baldwin、Kim B. Clark,Architectural Innovation and Dynamic Competition: The Smaller “Footprint” Strategy,Harvard Business School 工作论文 07-014,研究 · 文本或选段,https://www.hbs.edu/ris/download.aspx?name=07-014.pdf#page=2
+D100,2010,Kevin Boudreau,Open Platform Strategies and Innovation: Granting Access vs. Devolving Control,Management Science 56(10) · 1849–1872,研究 · 题录或摘要,https://ideas.repec.org/a/inm/ormnsc/v56y2010i10p1849-1872.html
+D101,2001 稿,Alessandro Nuvolari,Collective Invention during the British Industrial Revolution: The Case of the Cornish Pumping Engine,Eindhoven · 5 月工作稿,研究 · 文本或选段,https://pure.tue.nl/ws/files/2139663/548631.pdf#page=3
+D102,2011,Open Source Hardware 社群,Open Source Hardware Definition 1.0,OSHWA · 定义与原则,史料 · 文本或选段,https://oshwa.org/definition/
+D103,2014,Krste Asanović、David Patterson,Instruction Sets Should Be Free: The Case for RISC-V,UC Berkeley 技术报告 EECS-2014-146,研究 · 文本或选段,https://people.eecs.berkeley.edu/~krste/papers/EECS-2014-146.pdf#page=1
+D104,2020 版,CERN,CERN Open Hardware Licence v2,CERN · 许可家族与版本入口,史料 · 文本或选段,https://cern-ohl.web.cern.ch/
+D105,2024,RISC-V International,14 Years of RISC-V: A Journey of Innovation and Firsts,组织回顾 · 起点为 2010 年,史料 · 文本或选段,https://riscv.org/blog/14-years-of-risc-v-a-journey-of-innovation-and-firsts/
+D106,2007,南非政府,Statement on Cabinet Meeting 21 February,内阁声明 · FOSS 段,史料 · 文本或选段,https://www.gov.za/news/statement-cabinet-meeting-21-february-22-feb-2007
+D107,2011,巴西联邦政府,"Instrução Normativa nº 01, de 17 de janeiro de 2011",Software Público Brasileiro · 历史文件,史料 · 文本或选段,https://www.gov.br/governodigital/pt-br/legislacao/IN_SPB.pdf#page=1
+D108,2019,英国 Government Digital Service,12. Make New Source Code Open,Service Standard · 2022 年更新,史料 · 文本或选段,https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open
+D109,2019,Frank Nagle,"Government Technology Policy, Social Value, and National Competitiveness",Harvard Business School 工作论文 19-103 · 3 月 3 日稿,研究 · 文本或选段,https://www.hbs.edu/ris/Publication%20Files/19-103_70f212c8-c4fe-4989-ac99-e03cf8bbf02d.pdf#page=3
+D110,2020,European Commission,Open Source Software Strategy 2020–2023,欧委会内部战略 · Think Open,史料 · 文本或选段,https://commission.europa.eu/about/departments-and-executive-agencies/digital-services/open-source-software-strategy_en?prefLang=sk
+D111,2014,Linux Foundation,"The Linux Foundation’s Core Infrastructure Initiative Announces New Backers, First Projects to Receive Support and Advisory Board Members",5 月 29 日 · 项目公告,史料 · 文本或选段,https://www.linuxfoundation.org/press/press-release/the-linux-foundations-core-infrastructure-initiative-announces-new-backers-first-projects-to-receive-support-and-advisory-board-members
+D112,2023,Sovereign Tech Fund,Evaluation Report: Pilot Phase,德国试点 · 4 月评估报告,前沿 · 文本或选段,https://www.sovereign.tech/public/files/SovereignTechFund_Evaluation_Report_Pilot_Phase.pdf#page=2
+D113,2024,欧洲议会、欧盟理事会,Regulation (EU) 2024/2847 · Cyber Resilience Act,EUR-Lex · 第 3 条、第 24 条,前沿 · 文本或选段,https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02024R2847-20241120#page=29
+D114,2025,European Commission,Digital Commons EDIC Launches to Advance Europe’s Technological Sovereignty,欧委会 · 12 月 11 日公告,前沿 · 文本或选段,https://digital-strategy.ec.europa.eu/en/news/digital-commons-edic-launches-advance-europes-technological-sovereignty
+D115,2026,European Commission,Commission Proposes Tech Sovereignty Package to Strengthen Europe’s Digital Autonomy and Resilience,6 月 3 日 · 政策发布说明,前沿 · 文本或选段,https://digital-strategy.ec.europa.eu/en/news/commission-proposes-tech-sovereignty-package-strengthen-europes-digital-autonomy-and-resilience
+D116,2014 起,开源社,你好，开源社,组织沿革与宗旨,史料 · 文本或选段,https://kaiyuanshe.cn/about
+D117,2015,Apache Software Foundation,The Apache Software Foundation Announces Apache Kylin as a Top-Level Project,12 月 8 日 · 项目公告,史料 · 文本或选段,https://news.apache.org/foundation/entry/the_apache_software_foundation_announces85
+D118,2021,全国人民代表大会批准,中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要,国家发展改革委发布 · 数字经济相关条文,史料 · 文本或选段,https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/202103/P020210313315693279320.pdf#page=45
+D119,2021,国家发展改革委,“十四五”规划《纲要》名词解释之83 · 数字技术开源社区,12 月 24 日 · 政策释义,史料 · 文本或选段,https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/t20211224_1309338.html
+D120,2021,华为,华为捐赠欧拉 共建数字基础设施开源操作系统,11 月 9 日 · 捐赠方公告,史料 · 文本或选段,https://www.huawei.com/cn/news/2021/11/huawei-openeuler-openatom-foundation
+D121,1982 文件,Donald E. Knuth,TeX · tex.web 源文件,Stanford / SAILDART · 源文件,史料 · 文本或选段,https://cs.stanford.edu/content/contacting-donald-knuth/programs/tex.web
+D122,1984,Donald E. Knuth,Literate Programming,The Computer Journal 27(2) · 97–111,研究 · 文本或选段,https://academic.oup.com/comjnl/article-abstract/27/2/97/343244
+D123,2002,Translate.org.za,Translate.org.za October Update,LWN 刊载 · 10 月 16 日,史料 · 文本或选段,https://lwn.net/Articles/12919/
+D124,2021 稿,Kerala State Planning Board,Kerala Development Report · IT@School: The Project through the Years,喀拉拉邦发展报告，2 月 25 日稿，表格,史料 · 文本或选段,https://spb.kerala.gov.in/sites/default/files/2021-02/KDR_02_21.pdf#page=44
+D125,2019,UNESCO,Recommendation on Open Educational Resources,第 40 届大会 · 11 月 25 日通过，官方说明,史料 · 题录或摘要,https://www.unesco.org/en/open-educational-resources/mandate
+D126,1991,Jean Lave、Etienne Wenger,Situated Learning: Legitimate Peripheral Participation,Cambridge University Press · 书介,研究 · 题录或摘要,https://www.cambridge.org/highereducation/books/situated%E2%80%90learning/6915ABD21C8E4619F750A4D4ACA616CD
+D127,2012,周明辉、Audris Mockus,What Make Long Term Contributors: Willingness and Opportunity in OSS Community,ICSE · Mozilla 与 GNOME 研究,研究 · 文本或选段,https://mockus.org/papers/willingness.pdf#page=1
+D128,2015,Igor Steinmacher 等,A Systematic Literature Review on the Barriers Faced by Newcomers to Open Source Software Projects,Information and Software Technology 59 · 67–85,研究 · 题录或摘要,https://www.sciencedirect.com/science/article/pii/S0950584914002390
+D129,社群回顾,FLISoL,¿Qué es el FLISoL?,拉丁美洲自由软件安装节 · 西语介绍,史料 · 文本或选段,https://flisol.info/QueEs
+D130,2020,Wilhelmina Nekoto 等，Masakhane,Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages,Findings of EMNLP · 2144–2160,研究 · 文本或选段,https://aclanthology.org/2020.findings-emnlp.195.pdf#page=1
+D131,1945,Vannevar Bush,As We May Think,The Atlantic Monthly · 7 月,研究 · 文本或选段,https://web.mit.edu/STS.035/www/PDFs/think.pdf#page=14
+D132,2002,Creative Commons,Creative Commons Unveils Machine-Readable Copyright Licenses,12 月 · 首批许可公告,史料 · 文本或选段,https://creativecommons.org/2002/12/16/creativecommonsunveilsmachinereadablecopyrightlicenses/
+D133,2004,Lawrence Lessig,Free Culture,Penguin Press · 网络文本,研究 · 文本或选段,https://www.ibiblio.org/ebooks/Lessig/Free_Culture/Free%20Culture2.htm
+D134,2012 事件,OpenStreetMap Foundation,Licence: About the Licence Change,基金会记录 · ODbL 转换,史料 · 文本或选段,https://osmfoundation.org/wiki/Licence/About_The_Licence_Change
+D135,2016,Software Heritage,"Software Heritage Is Now Open, Please Come In!",6 月 30 日 · 启动公告,史料 · 文本或选段,https://www.softwareheritage.org/2016/06/30/unveiling/
+D136,1942/73,Robert K. Merton,The Normative Structure of Science,1942 年文章，1973 年文集改题本,研究 · 文本或选段,https://movicoma.blogs.uoc.edu/wp-content/uploads/sites/35/2016/07/merton_normativeStructureOfScience_1942.pdf#page=4
+D137,2011,Roger D. Peng,Reproducible Research in Computational Science,Science 334 · 1226–1227,研究 · 文本或选段,https://pmc.ncbi.nlm.nih.gov/articles/PMC3383002/
+D138,2016,Mark D. Wilkinson 等,The FAIR Guiding Principles for Scientific Data Management and Stewardship,Scientific Data 3 · 160018,研究 · 文本或选段,https://www.nature.com/articles/sdata201618.pdf#page=1
+D139,2017,Greg Wilson 等,Good Enough Practices in Scientific Computing,PLoS Computational Biology 13(6) · e1005510,研究 · 题录或摘要,https://pubmed.ncbi.nlm.nih.gov/28640806/
+D140,2021,UNESCO,Recommendation on Open Science,第 41 届大会 · 11 月 23 日,史料 · 文本或选段,https://www.unesco.org/en/legal-affairs/recommendation-open-science
+D141,2023,Andreas Liesenfeld、Alianda Lopez、Mark Dingemanse,"Opening up ChatGPT: Tracking Openness, Transparency, and Accountability in Instruction-Tuned Text Generators",arXiv 2307.05532,前沿 · 题录或摘要,https://arxiv.org/abs/2307.05532
+D142,2023,Rishi Bommasani 等,The Foundation Model Transparency Index,arXiv 2310.12941 · 首版,前沿 · 题录或摘要,https://arxiv.org/abs/2310.12941
+D143,2024,Matt White 等,"The Model Openness Framework: Promoting Completeness and Openness for Reproducibility, Transparency, and Usability in Artificial Intelligence",arXiv 2403.13784 · MOF,前沿 · 题录或摘要,https://arxiv.org/abs/2403.13784
+D144,2024,Open Source Initiative,The Open Source AI Definition 1.0,OSAID · 10 月发布版,前沿 · 文本或选段,https://opensource.org/ai/open-source-ai-definition
+D145,2024,Bradley M. Kuhn,Open Source AI Definition Erodes the Meaning of “Open Source”,Software Freedom Conservancy · 10 月 31 日,前沿 · 文本或选段,https://sfconservancy.org/blog/2024/oct/31/open-source-ai-definition-osaid-erodes-foss/
+D146,2022,BigScience,BLOOM · Model Card,Hugging Face · BigScience BLOOM RAIL 1.0,前沿 · 文本或选段,https://huggingface.co/bigscience/bloom
+D147,2023,Open Source Initiative,Meta’s LLaMa License Is Not Open Source,7 月 20 日 · 关于 Llama 2 的评论,前沿 · 文本或选段,https://opensource.org/blog/metas-llama-2-license-is-not-open-source
+D148,2024,Allen Institute for AI,OLMo: Open Language Model,Ai2 · 2 月 1 日公告,前沿 · 文本或选段,https://allenai.org/blog/olmo-open-language-model-87ccfc95f580
+D149,2025,DeepSeek-AI,DeepSeek-R1 · Model Summary and License,官方仓库 · README 许可部分,前沿 · 文本或选段,https://github.com/deepseek-ai/deepseek-r1
+D150,2026,CENIA 与拉美、加勒比地区伙伴,Latam-GPT: La Primera IA Regional Abierta Creada con Datos Latinoamericanos,智利圣地亚哥 · 2 月 10 日发布说明,前沿 · 文本或选段,https://cenia.cl/2026/02/10/latam-gpt-la-primera-ia-regional-abierta-creada-con-datos-latinoamericanos/
+N01,1976,David L. Parnas,On the Design and Development of Program Families,IEEE TSE 2(1),原文节选,https://s3.amazonaws.com/content.udacity-data.com/courses/gt-cs6310/readings/gt-sad-parnas-kurt-paper-2.pdf
+N02,2013,Alberto Bacchelli、Christian Bird,"Expectations, Outcomes, and Challenges of Modern Code Review",ICSE · Microsoft Research,作者摘要,https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/
+N03,2008,美国联邦巡回上诉法院,"Jacobsen v. Katzer, No. 2008-1001",2008 年 8 月 13 日,判决文本,https://www.cafc.uscourts.gov/opinions-orders/08-1001.pdf
+N04,2015,Sharon Belenzon、Mark Schankerman,Motivation and Sorting of Human Capital in Open Innovation,Strategic Management Journal 36(6),机构摘要,https://scholars.duke.edu/publication/1039900
+N05,2006,Joel West、Scott Gallagher,Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software,R&D Management 36(3),期刊摘要,https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9310.2006.00436.x
+N06,2018,Jonathan T. Morgan、Aaron Halfaker,Evaluating the Impact of the Wikipedia Teahouse on Newcomer Socialization and Retention,OpenSym 2018,研究论文,https://www.opensym.org/wp-content/uploads/2018/07/OpenSym2018_paper_15-1.pdf
+N07,2024,欧洲议会、欧盟理事会,Regulation (EU) 2024/903 — Interoperable Europe Act,欧盟互操作门户 · 第 4 条,法规原文,https://interoperable-europe.ec.europa.eu/Interoperable-Europe-Act-Regulation
+N08,2025,Hamsa Bastani 等,Generative AI without Guardrails Can Harm Learning: Evidence from High School Mathematics,PNAS 122(26) · e2422633122,论文及摘要,https://pmc.ncbi.nlm.nih.gov/articles/pmid/40560616/
+N09,2024,Anil R. Doshi、Oliver P. Hauser,Generative AI Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content,Science Advances 10 · eadn5290,论文及摘要,https://doi.org/10.1126/sciadv.adn5290
+N10,1996,Susan Leigh Star、Karen Ruhleder,Steps Toward an Ecology of Infrastructure: Design and Access for Large Information Spaces,Information Systems Research 7(1),期刊题录与摘要,https://ideas.repec.org/a/inm/orisre/v7y1996i1p111-134.html
+N11,1867,卡尔·马克思,《资本论》第一卷 · 协作,英文版第 13 章，按章名对读,英译文本,https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm
