@@ -1,0 +1,7 @@
+build/
+copy/
+__pycache__/
+*.pdf
+*.PDF
+*.otf
+*.ttf

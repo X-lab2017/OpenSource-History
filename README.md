@@ -11,6 +11,7 @@
 
 | 想读什么 | 入口 |
 |---|---|
+| 阅读纸书版、校订全书 | [400 页编辑源文件与构建说明](edition/README.md) · [八篇 120 题与史料页码](edition/catalog.md) · [资料出处](edition/sources.csv) |
 | 通读八篇 120 题 | [从程序共享到人工智能](narrative/README.md) · [序章　开源是在哪一天诞生的？](narrative/start.md) · [跨篇阅读](narrative/paths.md) · [百科与史料](narrative/sources.md) · [选题对照](narrative/review.csv) |
 | 读第一篇与开源诞生史 | [开源是怎样诞生的](origins/chapter.md) · [编读说明](origins/README.md) · [40 份史料](origins/sources.md) · [20 幅图解](origins/figures) |
 | 读六个代表词条 | [试读本与编读说明](sampler/README.md) · [卷首与八篇导读](sampler/front.md) · [六篇正文与图解](sampler/stories.md) · [史料索引](sampler/sources.md) |
