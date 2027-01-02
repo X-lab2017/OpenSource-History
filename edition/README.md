@@ -4,7 +4,7 @@
 
 以《知识与创新增订版》为底本，八篇 120 题。第一篇至第八篇连读，结语收束全书。篇末回望保留在各篇内。史料按同一组词条编号在书后集中编排。这里的题号以本版为准，与早期通读本、研究规划分别维护。
 
-**2027 年 1 月 2 日出版精修稿**　[精修源文件与取材说明](revision/README.md) · [节目定位表](revision/listen.csv) · [增补来源](revision/sources.csv)
+**2027 年 1 月 2 日单页打样稿**　[史实核查与打样说明](proof/README.md) · [核听记录](revision/listening-log.csv) · 　[精修源文件与取材说明](revision/README.md) · [节目定位表](revision/listen.csv) · [增补来源](revision/sources.csv)
 
 pages 与 art 保存基础排版。构建时优先应用 revision 下的精修内容。edit.py 只改底稿，合成后的逐页文字请看构建生成的 build/proof.md。改动精修段落请直接修改 revision。
 
@@ -31,6 +31,7 @@ pages 与 art 保存基础排版。构建时优先应用 revision 下的精修�
 python3 -m pip install -r requirements.txt
 python3 build.py
 python3 check.py
+python3 proof/check_print.py
 ```
 
 生成物在 build 目录。打印本为 A4 单页，双面长边翻转，版心略向外移，适合按实际大小打样。无链接注释，保留书签。打印店若另需出血、裁切标记、书脊、指定纸张或 CMYK 配置，应按其设备参数另制。跨页本封面、封底各占一个画面，另有 199 个内文跨页，共 201 个画面。点击词条左页的题号可直达史料所在跨页。

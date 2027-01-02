@@ -71,8 +71,13 @@ def pdftext(p,rows):
    if gid:cmds.append('1 0 0 1 %.2f %.2f Tm <%04X> Tj'%(x,802.5-y,gid))
    if j<len(t)-1:x+=float(seq[j])/100 if seq else float(dx)/100 if dx else w*z
  cmds.append('ET')
- p.insert_text((5,10),' ')
- d=p.parent;d.update_stream(p.get_contents()[-1],'\n'.join(cmds).encode())
+ # Append the typeset stream directly so no placeholder font is registered.
+ d=p.parent
+ ref=d.get_new_xref()
+ d.update_object(ref,'<<>>')
+ d.update_stream(ref,'\n'.join(cmds).encode())
+ refs=p.get_contents()+[ref]
+ d.xref_set_key(p.xref,'Contents','['+' '.join(f'{i} 0 R' for i in refs)+']')
 def save(d,name,ntoc):
  d.set_toc(ntoc)
  d.set_metadata({'title':'全球开源科技简史 · '+name,'author':'王伟','subject':'1949—2026　八篇一百二十个词条'})
