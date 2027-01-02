@@ -2,7 +2,7 @@ from pathlib import Path
 import fitz,json
 d=fitz.open('build/trim.pdf')
 links,pics,stats,rows=json.load(open('build/metrics.json'))
-assert len(d)==400 and len(pics)==15
+assert len(d)==400 and len(pics)==len(list(__import__('csv').DictReader(open('plates.csv'))))
 for sp in (False,True):
  out=fitz.open()
  def num(n):return n//2 if sp else n-1

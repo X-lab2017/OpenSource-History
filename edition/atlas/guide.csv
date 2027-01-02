@@ -1,40 +1,40 @@
 词号,主题,左页,右页,跨页版屏号,史料页,左页图版与参数,右页图题,核查事项,依据
-001,软件,28,29,15,326,pic v2 纸带阅读器 1948年，W.Renwick,五十份数表，为什么都停在997？,日志把算到5711与试印一千以内的数表分开记录。,https://www.cl.cam.ac.uk/relics/elog.html
-002,源代码,30,31,16,326,pic 33 霍珀 1984年肖像,怎样把一个错误说清楚？,12月14日的展品I记载余弦子程序错误及随信附上的修改。,https://www.si.edu/es/object/archives/components/sova-nmah-ac-0324-ref340
-003,知识共享,32,33,17,326,cells 3 103 49 搬家后，地址相差一百格,程序搬了家，去哪里找原来的数？,霍珀回忆剑桥的程序库工作，不能据此断言两机可直接交换程序。,https://archive.computerhistory.org/resources/text/Oral_History/Hopper_Grace/102702026.05.01.pdf
-004,用户组,34,35,18,326,pic 0 IBM·704 1957年航空计算,三份任务，怎样让主机接连算？,通用汽车与北美航空共同开展批处理系统工作。,https://softwarepreservation.computerhistory.org/os/gm.html
-005,黑客文化,36,37,19,327,pic 47 PDP-1 2014年展陈,怎样借星空判断飞船的移动方向？,萨姆森为《太空大战》制作星空背景。,https://www.masswerk.at/spacewar/SpacewarOrigin.html
-006,兼容性,38,39,20,327,batches 12 4 全年记录 每批四个月,程序能运行，数据要分几批读？,IBM于1964年4月7日宣布System/360系列，兼容性限于适用的程序和配置。,https://www.computerhistory.org/tdih/april/7/
-007,商业软件,40,41,21,327,fork 一套工具 按地区查 按产品查,两家公司的报表，为什么能用同一套工具？,MARK IV早期标价三万美元，不能换算成当时所有客户的实付额。,https://archive.computerhistory.org/resources/access/text/2016/12/102679129-05-10-acc.pdf
+001,软件,28,29,15,326,图版 2 W. Renwick 与五孔纸带阅读器，1948 年 / nd3 威尔克斯与水银延迟线,五十份数表，为什么都停在997？,日志把算到5711与试印一千以内的数表分开记录。,https://www.cl.cam.ac.uk/relics/elog.html
+002,源代码,30,31,16,326,图版 p33 格蕾丝·霍珀，美国海军肖像，1984 年,怎样把一个错误说清楚？,12月14日的展品I记载余弦子程序错误及随信附上的修改。,https://www.si.edu/es/object/archives/components/sova-nmah-ac-0324-ref340
+003,知识共享,32,33,17,326,图版 nr35 霍珀与 UNIVAC，1957 年 6 月,程序搬了家，去哪里找原来的数？,霍珀回忆剑桥的程序库工作，不能据此断言两机可直接交换程序。,https://archive.computerhistory.org/resources/text/Oral_History/Hopper_Grace/102702026.05.01.pdf
+004,用户组,34,35,18,326,图版 p0 兰利航空研究中心，IBM 704，1957 年 / nr187 八十列穿孔卡，实物参照,三份任务，怎样让主机接连算？,通用汽车与北美航空共同开展批处理系统工作。,https://softwarepreservation.computerhistory.org/os/gm.html
+005,黑客文化,36,37,19,327,图版 p47 计算机历史博物馆 PDP-1 展厅，2014 年 / nr41 拉塞尔演示 PDP-1，2007 年,怎样借星空判断飞船的移动方向？,萨姆森为《太空大战》制作星空背景。,https://www.masswerk.at/spacewar/SpacewarOrigin.html
+006,兼容性,38,39,20,327,图版 nr4 IBM 360/30，2016 年展陈 / nr13 同系列通道终结器，2012 年摄,程序能运行，数据要分几批读？,IBM于1964年4月7日宣布System/360系列，兼容性限于适用的程序和配置。,https://www.computerhistory.org/tdih/april/7/
+007,商业软件,40,41,21,327,图版 n100 IBM 1403 行式打印机，2007 年摄,两家公司的报表，为什么能用同一套工具？,MARK IV早期标价三万美元，不能换算成当时所有客户的实付额。,https://archive.computerhistory.org/resources/access/text/2016/12/102679129-05-10-acc.pdf
 008,专有软件,42,43,22,327,pair 客户 报表条件 厂商 工具本身,买了 MARK IV，客户能改到哪一步？,MARK IV协议对安装地点有所约定，用户自行制表不同于改写工具。,https://archive.computerhistory.org/resources/access/text/2016/12/102679129-05-10-acc.pdf
-009,征求意见书,50,51,26,328,sheets RFC1 RFC2 主机软件,两份文件同名，怎样说清是哪一份？,RFC 1与RFC 2题名相同，编号不同。,https://www.rfc-editor.org/rfc/rfc1.html
-010,捆绑定价,52,53,27,328,split 整笔租金 设备费 程序另计,拆开报价，哪些程序要另付钱？,IBM在1969年宣布调整软件和服务计价方式。,https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf
-011,Unix,54,55,28,328,pic 88 里奇 2011年颁奖活动,专利申请书怎样逐行编号？,早期Unix在PDP-7上开发，早期开发还借助较大的机器。,https://pdos.csail.mit.edu/6.828/2009/readings/ritchie79evolution.html
+009,征求意见书,50,51,26,328,图版 n47 乔恩·波斯特尔，RFC 编辑,两份文件同名，怎样说清是哪一份？,RFC 1与RFC 2题名相同，编号不同。,https://www.rfc-editor.org/rfc/rfc1.html
+010,捆绑定价,52,53,27,328,图版 n108 IBM 7090 机房的磁带机与打印机,拆开报价，哪些程序要另付钱？,IBM在1969年宣布调整软件和服务计价方式。,https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf
+011,Unix,54,55,28,328,图版 p88 丹尼斯·里奇，日本国际奖活动，2011 年,专利申请书怎样逐行编号？,早期Unix在PDP-7上开发，早期开发还借助较大的机器。,https://pdos.csail.mit.edu/6.828/2009/readings/ritchie79evolution.html
 012,软件可移植性,56,57,29,329,fork 排队规则 甲机驱动 乙机驱动,换了机器，哪些代码还能接着用？,移植论文讨论从PDP系列迁往Interdata机器。,https://cm-bell-labs.github.io/who/dmr/portpap.html
-013,SPICE 电路模拟器,58,59,30,329,circuit 电路 元件 模型,算出来的电压和实测值相符吗？,SPICE 1于1972年5月发布，论文发表另计。,https://www.nasonline.org/wp-content/uploads/2024/06/pederson-donald.pdf#page=11
-014,家酿计算机俱乐部,60,61,31,329,grid 32 8 6 已运行 32人中有6人,一次现场求助，怎样帮到没来的人？,会讯记载32人参加，6人已有能运行的自制系统。,https://digibarn.com/collections/newsletters/homebrew/V1_01/index.html
-015,Altair BASIC,62,63,32,330,pic v11 牛郎星8800 2009年馆藏照,纸带复制好了，开发者还要做什么？,盖茨公开信以软件报酬为争论焦点。,https://archive.computerhistory.org/resources/access/text/2015/02/102740021-05-12-acc.pdf
+013,SPICE 电路模拟器,58,59,30,329,图版 n111 示波器显示正弦波，2014 年摄,算出来的电压和实测值相符吗？,SPICE 1于1972年5月发布，论文发表另计。,https://www.nasonline.org/wp-content/uploads/2024/06/pederson-donald.pdf#page=11
+014,家酿计算机俱乐部,60,61,31,329,图版 nd7 装有软驱接口板的牛郎星 8800,一次现场求助，怎样帮到没来的人？,会讯记载32人参加，6人已有能运行的自制系统。,https://digibarn.com/collections/newsletters/homebrew/V1_01/index.html
+015,Altair BASIC,62,63,32,330,图版 11 计算机历史博物馆藏 Altair 8800，2009 年 / n127 艾伦与盖茨，湖畔学校，1970 年 / n145 博物馆展出的 Altair BASIC 程序清单，2007 年,纸带复制好了，开发者还要做什么？,盖茨公开信以软件报酬为争论焦点。,https://archive.computerhistory.org/resources/access/text/2015/02/102740021-05-12-acc.pdf
 016,软件许可证,64,65,33,330,sheets 源码 评注 2066,第八章怎样指向第 2066 行？,Lions评注本自身载有传阅条件。,https://warsus.github.io/lions-/lionc/index.html
 017,伯克利软件发行版（BSD）,66,67,34,330,sheets 安装 分发 磁带上的两张标签,两张标签，各管一件事,首批伯克利发行版以已有Unix环境为基础。,https://www.tuhs.org/cgi-bin/utree.pl?file=1BSD/TAPE
 018,Usenet 新闻组,68,69,35,331,relay 甲校 乙校 丙校,一则求助怎样走过三间机房？,早期新闻组借Unix机器间的通信工具传递文章。,https://www.cs.columbia.edu/~smb/papers/netnews-hist.pdf
 019,软件版权,70,71,36,331,fork 复制 装入内存 交给别人,都是复制，用途有什么不同？,美国1980年修法涉及运行所需复制与存档副本，适用条件见原条文。,https://en.wikisource.org/wiki/Page:United_States_Statutes_at_Large_Volume_94_Part_3.djvu/384
 020,保密协议,72,73,37,331,gate 卡纸 通知用户 缺代码,新打印机为什么少了一项提醒？,打印机事件据当事人回忆，未作合同原件引用。,https://stallmansupport.org/docs/faif-2.0.pdf
-021,自由软件运动,80,81,41,332,fork 招募信 捐设备 写程序,把招募信翻到中间，再读到信尾,1983年公告招募协作者开发与Unix兼容的自由系统。,https://www.gnu.org/doc/fsfs3-hardcover.pdf
+021,自由软件运动,80,81,41,332,图版 nd17 斯托曼在印度马德拉斯理工学院，2012 年,把招募信翻到中间，再读到信尾,1983年公告招募协作者开发与Unix兼容的自由系统。,https://www.gnu.org/doc/fsfs3-hardcover.pdf
 022,GNU 计划,82,83,42,332,pair 旧系统 试用工具 新系统 移入工具,一份三人名单，先借旧系统验算,GNU计划公告和实际动工分属1983和1984年。,https://www.oreilly.com/openbook/opensources/book/stallman.html
 023,GNU Emacs,84,85,43,332,fork 编辑器 网络取得 付费寄带,拿到同一款编辑器，有人上网，有人写信,Stallman回忆以150美元邮寄程序磁带。,https://www.oreilly.com/openbook/opensources/book/stallman.html
 024,著佐权,86,87,44,333,build 编辑 评语 页码,跟着一条评语，读懂两届学生之间的互惠,早期Emacs已有再分发条件，早于通用许可证。,https://scancode-licensedb.aboutcode.org/gnu-emacs-gpl-1985.html
 025,自由软件基金会,88,89,45,333,money 150 15 磁带 手册,一张订购单上的两件货物,基金会创刊号记录软件与手册分发。,https://ttabvue.uspto.gov/ttabvue/ttabvue-92066968-CAN-6.pdf
 026,自由软件,90,91,46,333,rights 四项自由,从一行提示看用户的四项自由,早期自由软件定义以当期文字为准，后来的分条定义另计。,https://ttabvue.uspto.gov/ttabvue/ttabvue-92066968-CAN-6.pdf
 027,编译器,92,93,47,334,math 3+8 11 3×8 24,同一笔书款，为什么算出两个数？,编译器早期测试通告限定运行环境。,https://www.krsaborio.net/unix/research/1987/0322.htm
-028,MINIX,94,95,48,334,bars 256 640 内存容量 千字节,同一套 MINIX，两种个人电脑配置,MINIX发行说明区分内存和重编译条件。,https://vtda.org/pubs/AUUGN/AUUGN-V08.6.pdf
+028,MINIX,94,95,48,334,图版 n3 塔嫩鲍姆介绍 MINIX，2012 年,同一套 MINIX，两种个人电脑配置,MINIX发行说明区分内存和重编译条件。,https://vtda.org/pubs/AUUGN/AUUGN-V08.6.pdf
 029,X 窗口系统,96,97,49,334,both 请求与反馈,隔着一层楼，画线和点击各走一个方向,X11第一版发布于1987年9月15日。,https://groups.google.com/g/comp.windows.x/c/NFT3Ax2Io7g
 030,GNU 通用公共许可证,98,99,50,335,response 对应源码,补上旧版里找不到的换行规则,GPL第一版第3条列出提供源码的不同办法，书面要约有期限。,https://spdx.org/licenses/GPL-1.0-only.html
 031,BSD 许可证,100,101,51,335,pair 早期BSD 另查许可 Net/1 网络代码,早年的两张标签，有一张可以拿掉了,网络部分独立分发不代表当时整个系统都可自由复制。,https://www.oreilly.com/openbook/opensources/book/kirkmck.html
 032,操作系统内核,102,103,52,335,timing 写入 等待时编译,等着保存文件时，处理器可以做别的事,GNU公报记载内核路线讨论，不能将计划视作已交付系统。,https://ftp6.gwdg.de/pub/gnu/www/bulletins/bull9.html
-033,Python,110,111,56,336,fork 试用者 寄回改法 报告失败,收到同一份程序，三种人都能回信,1991年首次公开发布Python，作者征集使用反馈。,https://www.tuhs.org/Usenet/alt.sources/1991-February/001749.html
+033,Python,110,111,56,336,图版 n1 范罗苏姆，旧金山，2008 年,收到同一份程序，三种人都能回信,1991年首次公开发布Python，作者征集使用反馈。,https://www.tuhs.org/Usenet/alt.sources/1991-February/001749.html
 034,Linux 内核,112,113,57,336,keys Shift 2,同样按住换挡键，再按数字 2,1991年Torvalds的早期说明涉及386个人计算机。,https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01
-035,Linux 发行版,114,115,58,336,relay 软盘 内存 硬盘,两张软盘，怎样给硬盘装上系统？,MCC Interim把启动和安装所需内容组合分发。,https://lwn.net/Articles/1017846/
-036,公有领域,116,117,59,337,pic 77 首台Web服务器 2005年展陈,圈内是三件软件，圈外是它们传送的内容,CERN于1993年开放Web软件，授权对象不及网上全部作品。,https://home.cern/science/computing/the-birth-of-the-web/licensing-web
+035,Linux 发行版,114,115,58,336,图版 nr120 澳大利亚发行的 Linux 0.12 软盘，2009 年摄,两张软盘，怎样给硬盘装上系统？,MCC Interim把启动和安装所需内容组合分发。,https://lwn.net/Articles/1017846/
+036,公有领域,116,117,59,337,图版 p77 首台 Web 服务器，CERN 展陈，2005 年 / n7 蒂姆·伯纳斯－李，2005 年,圈内是三件软件，圈外是它们传送的内容,CERN于1993年开放Web软件，授权对象不及网上全部作品。,https://home.cern/science/computing/the-birth-of-the-web/licensing-web
 037,Debian,118,119,60,337,merge 词典程序 词库 查到词,一部能查词的词典，经过了谁的手？,1993年倡议邀请更多人参与Linux发行版工作。,https://lwn.net/Articles/44728/
 038,Lua,120,121,61,337,fork Lua 排列表格 重复操作,同一口井，两种画法,Lua早期工作与巴西石油行业中的实际需求有关。,https://www.lua.org/doc/hopl.pdf
 039,FreeBSD,122,123,62,338,pair 旧底本 原有改动 新底本 逐项迁移,开发者换了基础，老用户怎样搬家？,FreeBSD转向4.4BSD-Lite底本，需要移入已有改动。,https://www.freebsd.org/releases/2.0/announce/
@@ -44,25 +44,25 @@
 043,电子邮件列表,130,131,66,339,sheets 来信 回信 程序出错,第六封信里的两种取法,Ruby早期邮件可见错误报告与作者回应。,https://archive.ruby-lang.org/ruby-list/1
 044,桌面环境,132,133,67,340,fork 打开文件 输入命令 用鼠标选,同一个图标，点开以后有两条路,1996年倡议信描述设想中的桌面工作方式。,https://kde.org/announcements/announcement/
 045,互操作性,134,135,68,340,pair 年份 两位 年份 四位,如果只在行尾找年份，会漏掉哪两行？,HTTP/1.0第3.3节列出三种日期形式。,https://www.rfc-editor.org/rfc/rfc1945
-046,《大教堂与集市》,136,137,69,340,relay 取信 转交 投递,信取回来了，最后一步交给谁？,作者回顾将邮件投递交给已有SMTP服务的过程。,https://www.laputan.org/pub/papers/Cathedral-Paper.pdf
+046,《大教堂与集市》,136,137,69,340,图版 n50 埃里克·雷蒙，2004 年，原图已虚化背景,信取回来了，最后一步交给谁？,作者回顾将邮件投递交给已有SMTP服务的过程。,https://www.laputan.org/pub/papers/Cathedral-Paper.pdf
 047,分布式开发,138,139,70,341,fork 项目成员 分设下载点 审查改动,1997 年，R 的合作者分担了三件事,R的早期开发与其后扩大协作应分开叙述。,https://cloud.r-project.org/doc/html/interface98-paper/paper_2.html
 048,Debian 社会契约,140,141,71,341,fork 绘图工具 随系统分发 单独分发,同一处改进，沿两条路传出去,1997年的Debian社会契约附自由软件指导方针。,https://www.debian.org/social_contract.1.0
 049,浏览器大战,148,149,75,342,pair 用户 免费使用 开发者 取得源码,读者拿到浏览器，开发者拿到什么？,网景区分产品免费与公开后续代码。,https://www-archive.mozilla.org/src-faq
 050,开源软件,150,151,76,342,sheets 会前 会后 聚会报道,同一场聚会，两份通稿的标题变了,Peterson对提出新名称的叙述属于参与者回忆。,https://opensource.com/article/18/2/coining-term-open-source-software
 051,开源促进会,152,153,77,342,merge 工具甲 工具乙 同一许可,两件工具，哪一步可以只做一次？,开源促进会的历史说明记录1998年成立经过。,https://opensource.org/about/history-of-the-open-source-initiative
 052,《开源定义》,154,155,78,343,gate 仅供教学 照相馆 用途受限,试着给修图软件添一句限制,开放源代码定义区分针对人群和针对使用领域的限制。,https://opensource.org/osd
-053,Mozilla 公共许可证,156,157,79,343,relay 草案 评议 修订,1998 年，新写的代码用哪份许可？,Mozilla早期的NPL与MPL须分开读。,https://www-archive.mozilla.org/mpl/mpl-1.0
+053,Mozilla 公共许可证,156,157,79,343,图版 n54 米切尔·贝克，2008 年,1998 年，新写的代码用哪份许可？,Mozilla早期的NPL与MPL须分开读。,https://www-archive.mozilla.org/mpl/mpl-1.0
 054,开源商业模式,158,159,80,343,fork 红帽系统 自行下载 买盒装版,三种办法，都能拿到红帽 Linux,红帽经营者的回顾讨论发行、品牌及服务。,https://www.oreilly.com/openbook/opensources/book/young.html
 055,Apache 软件基金会,160,161,81,344,pair 基金会 接收捐赠 项目 审查代码,公司可以出人出设备，谁能改程序？,Apache软件基金会成立晚于服务器项目。,https://www.apache.org/foundation/press/pr_1999_06_30.html
 056,红旗 Linux,162,163,82,344,glyph 融 镕 róng,同音的两个字，电脑能都记住吗？,同期报道中的“利尼克斯”指Linux。名册为教学设想。,https://www.rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1999/08/1999-08-11.htm
 057,软件开发托管平台,164,165,83,345,build 源码 网页 邮件,小团队把哪四件事交给托管网站？,Audacity开发者回顾使用托管平台的做法。,https://sourceforge.net/blog/potm-2004-07/
-058,维基百科,166,167,84,345,relay 查封套 改年份 列出处,一篇新稿，读者什么时候能看见？,维基百科初创与Nupedia的关系据参与者回顾。,https://features.slashdot.org/story/05/04/18/164213/the-early-history-of-nupedia-and-wikipedia-a-memoir
+058,维基百科,166,167,84,345,图版 nr70 维基媒体基金会的服务器，2012 年,一篇新稿，读者什么时候能看见？,维基百科初创与Nupedia的关系据参与者回顾。,https://features.slashdot.org/story/05/04/18/164213/the-early-history-of-nupedia-and-wikipedia-a-memoir
 059,基于公地的同侪生产,168,169,85,345,merge 逐页校正 统一译名 合稿,一页一页分开校，谁把书接起来？,Benkler的论文讨论基于公地的同侪生产。,https://yalelawjournal.org/pdf/354_t5aih5i1.pdf
 060,开放文件格式,170,171,86,346,pair 数值 50 公式重算 55,饭费多了五元，合计会跟着变吗？,办公文档格式提案与正式标准发布时间不同。,https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?CommunityKey=4bf06d41-79ad-4c58-9e8e-018dc7d05da8&GroupId=205&MessageKey=5b10d8e5-f773-47b7-83d2-c355d82dbc41&hlmlt=VT
-061,知识共享许可,172,173,87,346,relay 标识 摘要 条文,一张鸟的照片，三种读法,知识共享许可初版发布于2002年。,https://creativecommons.org/2002/12/16/creativecommonsunveilsmachinereadablecopyrightlicenses/
+061,知识共享许可,172,173,87,346,图版 n247 莱斯格在斯坦福谈自由文化，2008 年,一张鸟的照片，三种读法,知识共享许可初版发布于2002年。,https://creativecommons.org/2002/12/16/creativecommonsunveilsmachinereadablecopyrightlicenses/
 062,Ubuntu,174,175,88,346,ubuntu 安全更新,出了新版，旧版还能更新多久？,Ubuntu首版发布于2004年，更新期限按版本查。,https://lists.ubuntu.com/archives/ubuntu-announce/2004-October/000003.html
-063,Firefox,176,177,89,347,relay 收藏夹 导入 书签,搬过去的是网址，网页还在原处,Firefox 1.0于2004年发布。,https://blog.mozilla.org/press/2004/11/mozilla-foundation-releases-the-highly-anticipated-mozilla-firefox-1-0-web-browser/
-064,开放街图,178,179,90,347,road 平交 上跨,从上面看，都是一个十字,早期制图者记录了GPS轨迹采集工作。,https://lists.openstreetmap.org/pipermail/talk/2004-December/000158.html
+063,Firefox,176,177,89,347,图版 n68 Firefox 吉祥物，FISL 16，2015 年,搬过去的是网址，网页还在原处,Firefox 1.0于2004年发布。,https://blog.mozilla.org/press/2004/11/mozilla-foundation-releases-the-highly-anticipated-mozilla-firefox-1-0-web-browser/
+064,开放街图,178,179,90,347,图版 nd25 英国布赖顿，实地调查后的地图录入,从上面看，都是一个十字,早期制图者记录了GPS轨迹采集工作。,https://lists.openstreetmap.org/pipermail/talk/2004-December/000158.html
 065,Git,186,187,94,348,merge 改街名 改路口 合并两栏,把两份新稿各自同旧稿比较,2005年Git开发与内核开发流程的变化相关。,https://marc.info/?l=git&m=111377572329534
 066,文泉驿,188,189,95,348,pixel 星期日,把中间一横向下挪两格,文泉驿以协作方式制作中文字形，图中笔画是教学简化。,https://wenq.org/legacy/index.cgi?action=browse&id=Stat1&revision=1
 067,设备锁定（TiVo 化）,190,191,96,348,gate 改大字号 装入设备 认证受阻,菜单已经改好，录像机却用不上,GPL第三版对特定用户产品的安装信息作了规定。,https://opensource.org/license/gpl-3.0
@@ -73,20 +73,20 @@
 072,GitHub,200,201,101,350,fork 托管平台 代码历史 讨论记录,同一个点，从第二行移到了第一行,早期GitHub提供展示仓库间关系的视图。,https://github.blog/news-insights/the-library/say-hello-to-the-network-graph-visualizer/
 073,Android,202,203,102,351,fork 拍摄请求 甲机镜头 乙机镜头,两部手机，怎样用同一种办法拍收据？,Android源码发布与兼容性测试承担不同功能。,https://opensource.googleblog.com/2008/10/android-open-source-cell-phone.html
 074,开放数据,204,205,103,351,clock 15 分钟 延误门槛,平均都晚到十分钟，哪一趟算延误？,到达延误以晚于计划时间至少15分钟为界。,https://www.bts.gov/explore-topics-and-geography/topics/airline-time-performance-and-causes-flight-delays
-075,RISC-V,206,207,104,352,pic 114 Raven1 伯克利实验室,同一道加法，放进两种处理器,早期RISC-V研究涉及开放指令集与多种实现。,https://people.eecs.berkeley.edu/~krste/papers/EECS-2016-1.pdf
+075,RISC-V,206,207,104,352,图版 p114 Raven1，伯克利实验室，说明指向 2012 年，文件日期为 2020 年,同一道加法，放进两种处理器,早期RISC-V研究涉及开放指令集与多种实现。,https://people.eecs.berkeley.edu/~krste/papers/EECS-2016-1.pdf
 076,云计算,208,209,105,352,fork 云平台 Nova计算 Swift存储,机器用完归还，结果留在哪里？,OpenStack初期由NASA和Rackspace合力发起。,https://www.prnewswire.com/news-releases/rackspace-announces-plans-to-collaborate-with-nasa-on-openstack-project-99223354.html
 077,代码审查,210,211,106,352,sheets 12月31日 1月1日 跨年测试,元旦的前一天，日历算对了吗？,GitHub的Pull Requests 2.0举出尚未全部完成时发起协作的例子。,https://github.blog/news-insights/the-library/pull-requests-2-0/
 078,软件分叉,212,213,107,353,fork 共同源码 原项目 新项目,办公软件有了两条发展路线,文档基金会发布LibreOffice 3.3，项目成立另计。,https://blog.documentfoundation.org/blog/2011/01/25/the-document-foundation-launches-libreoffice-3-3/
-079,开源硬件,214,215,108,353,pins 插座 孔位,挪动一个插座，哪几张图要跟着改？,CERN公开硬件许可，范围以设计文件及许可条款为准。,https://home.cern/cern-launches-open-hardware-initiative/
+079,开源硬件,214,215,108,353,图版 nr103 树莓派 2B，观察接口与安装孔的位置,挪动一个插座，哪几张图要跟着改？,CERN公开硬件许可，范围以设计文件及许可条款为准。,https://home.cern/cern-launches-open-hardware-initiative/
 080,开放获取,216,217,109,354,relay 评审 编目录 链接原文,论文存在资料库，期刊做什么？,《离散分析》把评审与存放论文的资料库分开。,https://gowers.wordpress.com/2015/09/10/discrete-analysis-an-arxiv-overlay-journal/
-081,创客文化,218,219,110,354,ruler 24 毫米,两道墨线相距 24 毫米，能锯出多宽的槽？,深圳创客活动的预告与回顾对应2012年。,https://makezine.com/article/maker-news/makerfaireshenzhen/
+081,创客文化,218,219,110,354,图版 n79 阿姆斯特丹的制作工坊，2009 年 / n80 激光切割机，2017 年摄，另一个工坊,两道墨线相距 24 毫米，能锯出多宽的槽？,深圳创客活动的预告与回顾对应2012年。,https://makezine.com/article/maker-news/makerfaireshenzhen/
 082,开放教育资源,220,221,111,354,fraction 四分之三,换一种问法，怎样看出四分之三？,南非开放教材按不同版本附有许可条件。,https://www.siyavula.com/read
 083,容器化,222,223,112,355,merge 环境甲 环境乙 共用内核,同一段程序，两套运行环境,2013年的公开演示展示了容器运行方式。,https://pyvideo.org/pycon-us-2013/the-future-of-linux-containers.html
 084,国际化与本地化,224,225,113,355,relay kaiyuan 候选词 开源,同样是 kaiyuan，怎样写出“开源”？,搜狗输入法Linux版本与优麒麟的协作有关。,https://www.ubuntukylin.com/news/240-cn.html
 085,开源软件安全,232,233,117,356,delay 更新步骤示意,同一份更新，在三家网站走到了哪一步？,核心基础设施倡议的首批投入包括OpenSSL支持。,https://www.linuxfoundation.org/press/press-release/the-linux-foundations-core-infrastructure-initiative-announces-new-backers-first-projects-to-receive-support-and-advisory-board-members
 086,Kubernetes,234,235,118,356,grid 3 3 2 少一份 目标为三份,书店要保留三份查书程序，哪一台来补？,Kubernetes于2014年公开，早期设计受到Borg经验影响。,https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/
 087,企业内源,236,237,119,356,grid 3 3 2 约2/3 曾用于重写,从代写到审稿，平台团队的时间用在哪儿？,PayPal经验讨论在组织内部引入开源协作方法。,https://www.infoq.com/news/2015/10/innersource-at-paypal/
-088,TensorFlow,238,239,120,357,grid 7 7 6 六万训练 一万测试,七万张图片，为什么要把一万张收起来？,Google于2015年开放TensorFlow。,https://blog.google/innovation-and-ai/products/tensorflow-smarter-machine-learning-for/
+088,TensorFlow,238,239,120,357,Fashion-MNIST 测试集前八件,七万张图片，为什么要把一万张收起来？,Google于2015年开放TensorFlow。,https://blog.google/innovation-and-ai/products/tensorflow-smarter-machine-learning-for/
 089,软件供应链,240,241,121,357,gate 安装 依赖包 已撤下,替代品到了，清单却对不上,2016年撤包影响依赖它的安装过程。,https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm.html
 090,软件遗产计划,242,243,122,358,relay 抢救 入藏 开放检索,在登月舱的程序里，怎样找到维护者？,软件遗产计划公开亮相与向公众开放检索不是同一天。,https://www.softwareheritage.org/2018/06/07/opening-the-door/
 091,软件维护者,244,245,123,358,half 3 兼职岗位,让三个人各做半份工，每月要筹多少钱？,Babel 2019年计划按新增三人每人每月四千美元计算。,https://babeljs.io/blog/2019/11/08/babels-funding-plans
@@ -102,7 +102,7 @@
 101,开源合规标准,264,265,133,362,relay 登记 留档 回查,设备交出去了，哪份资料要留下来？,思科公开采用OpenChain规范。,https://openchainproject.org/featured/2020/12/17/cisco-announces-conformance-to-openchain-2-1-iso-iec-5230
 102,SPDX,266,267,134,362,merge 天气应用 客流应用 共用依赖,同一份清单，两种查法,SPDX可以描述软件包间的关系。,https://spdx.github.io/spdx-spec/v2.2.2/relationships-between-SPDX-elements/
 103,开放原子开源基金会,268,269,135,363,build 代码 商标 基础设施,欧拉捐赠清单上有什么？,欧拉捐赠公告列出代码、品牌商标和社区基础设施。,https://www.huawei.com/cn/news/2021/11/huawei-openeuler-openatom-foundation
-104,开放科学,270,271,136,363,sheets 4月7日 4月8日 1923年盛花日订正,赏花的日子，就一定是花开得最盛的日子吗？,京都花期表在2026年修订了1923年的盛花日期。,https://cigs.canon/katata_date/261125sakura_katata.html
+104,开放科学,270,271,136,363,图版 nr216 京都御所建礼门，今景，非古代赏花现场,赏花的日子，就一定是花开得最盛的日子吗？,京都花期表在2026年修订了1923年的盛花日期。,https://cigs.canon/katata_date/261125sakura_katata.html
 105,训练数据集,278,279,140,364,gate 目录网址 原图 地址失效,下载了一份目录，照片在哪里？,LAION-5B按图文对计数，不能当成去重图片数。,https://proceedings.neurips.cc/paper_files/paper/2022/file/a1859debfb3b59d094f3504d5ebb6c25-Paper-Datasets_and_Benchmarks.pdf
 106,大语言模型,280,281,141,364,merge 各地语料 共同算力 BLOOM,各地交来读物，一起用一台超级计算机,BigScience合作训练BLOOM，使用法国计算设施。,https://arxiv.org/pdf/2211.05100
 107,Hugging Face,282,283,142,365,seq 字幕与原声核对,同一个名字，三份材料各能证明什么？,模型卡说明用途与局限，不能证明某节目使用了该模型。,https://huggingface.co/blog/model-cards
@@ -116,6 +116,6 @@
 115,软件自由保护协会,298,299,150,369,pair 性能 接近 来源 待查,书库里有两个版本，模型读了多少？,Vizio纠纷中的主张以起诉材料为准，不能当成裁判结论。,https://sfconservancy.org/static/docs/software-freedom-conservancy-v-vizio-complaint-2021-10-19.pdf
 116,知识蒸馏,300,301,151,369,merge 原有能力 教师示范 学生模型,跟同一位老师学，原来的本领从哪儿来？,DeepSeek-R1报告区分教师模型与蒸馏得到的学生模型。,https://arxiv.org/pdf/2501.12948v1
 117,人工智能辅助编程,302,303,152,370,diverge 预估 实测,觉得省了两成，计时结果呢？,METR的2025年研究观察到用时增加19%，限于该样本与工具。,https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf
-118,Apertus,304,305,153,370,duo 六种写法两个方向,同一个模型，六种写法，十二个成绩,Apertus论文表24按书写形式与翻译方向分别列出BLEU。,https://arxiv.org/pdf/2509.14233
+118,Apertus,304,305,153,370,图版 nd189 上恩加丁地区罗曼什语正字法著作，1857 年 / nd188 苏尔塞尔瓦方言读物的题名页 / n449 瑞士超算中心冷却设施，环境参照,同一个模型，六种写法，十二个成绩,Apertus论文表24按书写形式与翻译方向分别列出BLEU。,https://arxiv.org/pdf/2509.14233
 119,模型上下文协议,306,307,154,371,relay 查工具 填车次 取结果,查一班车，为什么要来回问两次？,MCP于2024年发布，后续版本规范另列。,https://www.anthropic.com/news/model-context-protocol
 120,数字主权,308,309,155,371,relay 当地语料 训练 出题,换一道题，还能用原来的答案吗？,智利国家人工智能中心介绍区域模型的合作开发与发布。,https://cenia.cl/en/2026/02/10/latamgpt-the-first-open-regional-ai-created-with-latin-american-data/

@@ -1,8 +1,9 @@
-234 bookmarks 15 image plates 519 ppi minimum
+234 bookmarks 50 image plates 315 ppi minimum
 build/print.pdf 12 fonts embedded, all pages rendered
 build/spread.pdf 12 fonts embedded, all pages rendered
-identical text, links Counter({1: 2290, 2: 533})
+identical text, links Counter({1: 2332, 2: 585})
 120 paired entries, index and source links, 20 listening pairs, 51 programme links
-print.pdf 18d004e099953448d265646ff1a568995f5d650f4f4294c9ac7f016a9d6d2c7d
-spread.pdf a6a607d3378a337150e87eda0d9e15b31e15706aae9c7a28df406ae4811b00ae
+print.pdf d6f1b11ed4aba2df01205e9e4eb04a223b08ccdd8c701babb350a743d92d6782
+spread.pdf 21aa76da8d540c39c9dfcfdcef86ac850eb66892aba7c06a89c4fb9aea847060
 120 matches in contents, index, notes and fact register. All existing source URLs retained.
+38 58 changed thumbnails: 213

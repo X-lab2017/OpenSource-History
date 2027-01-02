@@ -10,7 +10,7 @@ T,F,L,C=json.load(open(b/'text.json'))
 links,pics,stats,rows=json.load(open(b/'metrics.json'))
 assert len(a.get_toc())==len(s.get_toc())==len(C)
 assert all(v[2]==u[2]//2+1 for u,v in zip(a.get_toc(),s.get_toc()))
-assert len(pics)==15 and min(x[2]for x in pics)>=300
+assert len(pics)==len(read('plates.csv')) and min(x[2]for x in pics)>=300
 print(len(C),'bookmarks',len(pics),'image plates',min(x[2]for x in pics),'ppi minimum')
 for pdf in [a,s]:
  r=subprocess.run(['pdftotext',pdf.name,'/dev/null'],capture_output=True,check=True)

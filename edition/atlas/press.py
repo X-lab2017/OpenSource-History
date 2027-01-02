@@ -3,6 +3,14 @@ from drawings import *
 from collections import Counter
 T,F,L,C=json.load(open('build/text.json'))
 layer=fitz.open('build/layer.pdf')
+import paper
+paper.apply(layer)
+groups={n:[k for k,v in imgs.items() if int(v['page'])==n] for n in range(1,401)}
+levels=json.load(open('levels.json'))
+def credit(key,x,y,w):
+ v=imgs[str(key)]
+ txt(x,y,v['credit']+'  /  '+v['license'],9.1,'s',G,w)
+ link(x,y-10,w,12,v['terms']if v['terms'].startswith('https')else v['record'])
 A=list(csv.reader(open('../topics.csv')))[1:]
 E=[r.strip().split('|') for r in open('../revision/entries.txt')]
 lens=P('lens.txt').read_text().splitlines()
@@ -49,7 +57,7 @@ def opener(i,n):
  if key!=None:
   photo(key,36,61,222,159)
   txt(278,89,t,15,'t',c,185);para(278,116,desc,179,11.4,18,'s',K)
-  txt(278,215,'图版出处见第 003 页',9,'s',G);link(277,198,180,23,3)
+  txt(278,193,imgs[str(key)]['credit'],9.3,'s',G,187);txt(278,211,imgs[str(key)]['license'],10,'b',c);link(278,198,155,17,imgs[str(key)]['terms']if imgs[str(key)]['terms'].startswith('https')else imgs[str(key)]['record'])
  else:
   for j in range(207):
    x=37+j%23*9.5;y=84+j//23*10
@@ -69,13 +77,53 @@ def left(j,i):
  en=next(r[-1] for r in a[2:5] if F[r[2]][0] in ('sans','italic'))
  w=txt(101,82,word,25,'t',K,max(154,min(255,350-wid(en,9,'s'))));rt(464,81,en,11,'s',G,350-w)
  detail=''.join(r[-1]for r in v if 122<r[1]<177 and r[0]>85)
- typeset([detail],36,108,428,135,11.8,'s',K,1.36,False)
- line(36,140,464,140,gray)
- small(lens[j],c,h);line(233,153,233,226,gray)
- tag,eg,_,_=E[j];txt(249,161,tag,10.5,'b',c);typeset([eg],249,182,215,226,11.4,'r',K,1.36,False)
- line(36,238,464,238,c)
- txt(35,275,title,21.4,'t',K,430)
- typeset(prose(n,296,745),36,307,428,644,13,'r',K,1.49)
+ tag,eg,_,_=E[j]
+ keys=groups[n]
+ if len(keys)>1:
+  typeset([detail],36,104,224,146,11,'s',K,1.27,False)
+  typeset([tag+'　'+eg],271,104,193,146,10.8,'s',c,1.27,False)
+  line(261,94,261,146,gray)
+  w=440/len(keys)-12
+  for a,key in enumerate(keys):
+   x=36+a*(w+12);v=imgs[key]
+   rect(x,155,w,91,'E8E8E2');photo(key,x,155,w,91)
+   label={'11':'Altair 8800，2009 年展陈','n145':'BASIC 清单，2007 年展陈','nd189':'上恩加丁正字法，1857 年'}.get(key,v['subject'])
+   txt(x,259,label,9.6,'b',K,w)
+   if n==28:
+    if a==0:credit(key,x,272,428)
+   elif key=='nd188':txt(x,272,'S. Gabriel / Adrian Michael  /  PD',8.6,'s',G,w)
+   elif key=='nr187':txt(x,272,'José Antonio González Nieto  /  CC BY 4.0',9.1,'s',G,w);link(x,261,w,13,v['terms'])
+   else:credit(key,x,272,w)
+  base=284
+ elif keys:
+  key=keys[0];v=imgs[key]
+  rect(36,99,183,114,'E8E8E2');photo(key,36,99,183,114)
+  txt(36,227,'Raven1，说明 2012，文件 2020'if n==206 else v['subject'],9.8,'b',K,183)
+  if n==32:
+   txt(36,241,'Smithsonian SI 83-14878  /  CC BY 2.0',9,'s',G,183);link(36,231,183,13,v['terms'])
+  else:credit(key,36,241,183)
+  typeset([detail],236,111,228,164,11.7,'s',K,1.34,False)
+  line(236,173,464,173,gray)
+  typeset([tag+'　'+eg],236,191,228,241,11.6,'r',c,1.34,False)
+  base=252
+ else:
+  typeset([detail],36,108,428,135,11.8,'s',K,1.36,False)
+  line(36,140,464,140,gray)
+  if n==238:
+   data=json.load(open('fashion.json'))
+   for j0,hx in enumerate(data['samples']):
+    x=42+44*(j0%4);y=145+32*(j0//4)
+    e.p.insert_image((x,y,x+30,y+30),pixmap=fitz.Pixmap(fitz.csGRAY,28,28,bytes.fromhex(hx),False))
+   txt(36,219,'Fashion-MNIST 测试集前八张',9.4,'b',c)
+   txt(36,231,'28 × 28 像素   /   Zalando SE 2017   MIT',9,'s',G,187)
+   link(36,143,187,90,data['source'])
+  else:small(lens[j],c,h)
+  line(233,153,233,226,gray)
+  txt(249,161,tag,10.5,'b',c);typeset([eg],249,182,215,226,11.4,'r',K,1.36,False)
+  base=238
+ line(36,base,464,base,c)
+ txt(35,base+35,title,21.4,'t',K,430)
+ typeset(prose(n,296,745),36,base+65,428,644,13,'r',K,1.49)
  fol(c);link(31,45,438,47,int(ref))
 def score():
  rect(0,0,500,263,K);txt(36,25,'图解　／　118',10,'b',M);rt(464,25,'更多的人',10,'b',M)
@@ -101,8 +149,15 @@ def right(j,i):
  title=rows[0][3].strip();tm=next((b for x,y,f,b in rows if f=='bold' and x>400),'')
  detail=''.join(b for x,y,f,b in rows if f!='bold')
  line(36,476,464,476,gray)
- txt(36,495,title,11.9,'b',c,320 if tm else 428)
- if tm:rt(464,495,tm,10,'b',c,108)
+ txt(36,495,title,11.9,'b',c,206 if tm else 428)
+ if tm:
+  rt(464,495,tm,10,'b',c,108)
+  if k in levels:
+   _,_,duration,vals=levels[k]
+   for pos,amp in enumerate(vals):
+    height=max(.4,9*amp/max(vals));x=250+pos*1.17
+    line(x,491-height,x,491+height,c,.87)
+   txt(329,495,str(duration)+'s',9,'m',G)
  typeset([detail],36,515,428,563,11.5,'s',G,1.35,False)
  rect(0,586,500,62,B);rect(35,596,3,42,c)
  for q,b in enumerate(E[j][2:]):txt(49,612+q*21,b,13.4,'t',K,418)
@@ -183,18 +238,38 @@ def appendix(n):
   if 326<=n<=371:
    ix=max([ii for ii,r in enumerate(A) if int(r[-1])<=n]);i=sum(int(A[ix][3])>=j for j in starts)-1
    rect(494 if n%2 else 0,51+i*66,6,52,colors[i])
+ ends=[44,74,104,142,180,226,272,310]
+ if n in ends or 314<=n<=321:
+  end=n in ends
+  ix=ends.index(n) if end else n-314
+  dest=([28,68,102,112,188,178,270,308] if end else [30,64,86,130,170,186,244,308])[ix]
+  cc=colors[ix];line(36,620,464,620,cc,.7)
+  for z,(label,target) in enumerate([(A[D[dest]][1],dest),('八篇对读' if end else '篇末回望',314+ix if end else ends[ix]),('从原件读历史',372+2*ix)]):
+   x=36+149*z
+   txt(x,642,str(target).zfill(3),13,'n',cc);txt(x+24,642,label,10.7,'b',cc,105);link(x,625,128,25,target)
  fol(B if dark else c)
  for m,x,y,X,H,u in linksby[n]:go(n,off+x*scale,dy+y*scale,(X-x)*scale,(H-y)*scale,u)
 def titlepage():
  page(B);head('第一部　／　知识与创新','1949   -   2026',colors[0])
  txt(34,127,'全球开源科技简史',43,'t',K);txt(36,159,'A BRIEF HISTORY OF OPEN SOURCE TECHNOLOGY',15,'n',colors[0]);txt(36,213,'王  伟　著',15,'t');link(30,66,439,150,4)
- txt(36,276,'图版与署名',13,'b');rt(464,276,'原比例刊载　／　Wikimedia Commons',10,'s',G)
- for j,v in enumerate(imgs.values()):
-  y=300+j*20;line(36,y-14,464,y-14,gray,.45)
-  txt(36,y,v['page'].zfill(3),11,'n',colors[0]);txt(65,y,('歌川广重《富士三十六景》' if v['id']=='145' else v['subject'].split('，')[0]),9.4,'b',K,137)
-  txt(210,y,v['credit'],9.2,'s',G,171);rt(464,y,v['license'],9.1,'b',K)
-  link(33,y-13,354,18,v['record']);link(388,y-13,79,18,v['terms']if v['terms'].startswith('https')else v['record'])
- para(36,612,'PD 表示来源页标为公有领域。CC BY 须署名，CC BY-SA 另要求改编作品按相同方式共享。图中人物与设备的照片按图注所列年代阅读。正文小图除照片外均为示意或据文中数据重绘。',422,10,15.8,'s',G)
+ photo('nd203',36,243,428,221)
+ txt(36,489,'五孔和八孔穿孔纸带，2010 年摄',12,'b',colors[0])
+ credit('nd203',362,489,103)
+ line(36,505,464,505,gray)
+ para(36,531,'封面上，孔眼是一幅图案。在纸带上，孔眼是一串指令或数据。翻到第 28 页，可以看到当年读纸带的机器。',422,12.3,20,'r',K)
+ link(36,510,428,48,28)
+ para(36,587,'图注中的年份指拍摄或作品年代。PD 表示来源标注为公有领域。图像取自维基共享资源，点图可查原件。未署名的图解为本书绘制。',426,10.5,16,'s',G)
+ para(36,629,'播客旁的短线记录从标注时刻起一小段原声的相对强弱。每段单独定标，不能用来比较两期节目的音量。',426,10.5,16,'s',G)
+ fol()
+def returnvisit():
+ page(B);head('全书结语　／　从知识到本领','1949   -   2026')
+ txt(36,91,'下一位创造者是谁？',26,'t')
+ typeset(prose(313,120,635),36,120,428,448,12.8,'r',K,1.5)
+ txt(36,484,seq(313)[-2][-1],18,'t',colors[0])
+ for j,key in enumerate(groups[313]):
+  x=36+147*j;photo(key,x,507,134,90)
+  txt(x,612,imgs[key]['subject'],9.8,'b',K,134)
+ txt(36,637,'再访剑桥机房',10,'b',colors[0]);credit(groups[313][0],180,637,284)
  fol()
 def back():
  page(K);ribbon(246,325,.95);txt(36,54,'全球开源科技简史',16,'b',W);rt(464,54,'1949 — 2026',17,'n',M)
@@ -209,6 +284,7 @@ for n in range(4,400):
  if n in starts:opener(i,n)
  elif n-1 in starts:continue
  elif n in range(372,388,2):document(n)
+ elif n==313:returnvisit()
  elif n in D:left(D[n],i)
  elif n-1 in D:right(D[n-1],i)
  else:appendix(n)

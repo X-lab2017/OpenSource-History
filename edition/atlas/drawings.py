@@ -1,7 +1,7 @@
 from engine import *
 import engine as e
 def photo(key,x,y,w,h):
- v=imgs[str(key)];a,b=map(int,v['pixels'].split('×'));r=min(w/a,h/b)
+ v=imgs[str(key)];a,b=map(int,v['pixels'].split('×'));r=min(w/a,h/b,72/315)
  w0,h0=a*r,b*r
  x+=(w-w0)/2;y+=(h-h0)/2
  e.p.insert_image((x,y,x+w0,y+h0),filename=v['path'])
@@ -166,11 +166,11 @@ def small(spec,c,h):
   for j,t in enumerate(['登记','随访','随访']):
    y=13+j*25;rule(49,38,94,y);box(95,y-10,70,20,c if not j else K);text(130,y+4,t,10,W)
  elif kind=='seq':
-  for j,(t,col) in enumerate([('先读字幕',G),('回听原声示意',K),('核对公告',c)]):
+  for j,(t,col) in enumerate([('先读字幕',G),('原声强弱',K),('核对公告',c)]):
    y=14+j*25;text(39,y+3,t,10,col,76)
    if j==1:
     for m in range(24):
-     size=2+8*abs(sin(m*1.7)*cos(m*.43));rule(90+3.5*m,y-size,90+3.5*m,y+size,col,1.8)
+     bins=json.load(open("levels.json"))["107"][3];size=.5+9*bins[m*64//24]/max(bins);rule(90+3.5*m,y-size,90+3.5*m,y+size,col,1.8)
    else:text(130,y+3,['Walker','','Valkey'][j],12,col,91,'m')
  elif kind=='duo':
   for j,t in enumerate(['德语译入','译成德语']):

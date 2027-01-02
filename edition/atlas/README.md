@@ -1,4 +1,4 @@
-# 全球开源科技简史 · 全书视觉重构版
+# 全球开源科技简史 · 图文复审版
 
 王伟 著　｜　第一部　知识与创新　｜　1949—2026
 
@@ -8,11 +8,11 @@
 
 ## 看图与修订
 
-- [按 120 个词条查页码、屏号、主图和史料](guide.csv)。一条占两页，左页先辨认对象或关系，右页展开图解、故事和结论。120 个左页中 112 个使用矢量示意或数据图，8 个采用照片。章前另有 7 幅图版及一幅文泉驿制字进度图。进度依据见 [文泉驿统计](https://wenq.org/legacy/index.cgi?action=browse&id=Stat1&revision=1)。八组书后原件导读另绘图形，图解均为编辑重绘。
-- [图版档案](plates.csv) 逐件列出图名、页码、作者、许可链接、出处、原文件地址、像素尺寸、SHA-256 和本地位置。新引入的 6 件在 res，其余 9 件复用 [样书资产](../visual/assets)。整幅按原比例刊载。点击跨页版第 3 页图名进入来源页。拍摄或展出时间与历史事件分开。第 206 页的图像说明与文件日期不同，保留两个时间，不作当年现场的断言。
-- [核查记录](../proof/facts.csv)、[采纳的播客段落](../revision/listening-log.csv) 和 [图版资料](plates.csv) 分别维护。这次沿用原声核听结果，复核排版后的页码、起听时间与对应链接。第 282 页波形为示意。第 311 页的 51 条记录是 2026 年节目目录的检索实验。
-- [左页图解](lens.txt) 的行号对应词号。第一列为绘图函数的分支名，其余字段为显示内容或绘制参数。pic 后带 v 的图号指样书，纯数字指 res。绘制方法见 [drawings.py](drawings.py)。右页采用终审版 119 幅矢量主图及图注，重新组合正文与读图层级。第 305 页另绘 12 个 BLEU 分数，详见 [论文表 24](https://arxiv.org/pdf/2509.14233)。上一阶段的 matrix.csv 是设计提案，实际出图以 guide.csv 为准。
-- 修改文字时同步核对 [校样精修层](../revision/README.md)、[正文目录](../topics.csv) 和对应史料。基础图形与文字来自上级 art、pages、revision。不要直接修改生成物。
+- [复审说明及纸样路径](review.md) 和 [400 页审读记录](review.csv)。保留全部页码，署名随图阅读。[120 个词条](guide.csv) 按正文、跨页屏号、史料、图题、事实依据对应。
+- [50 件图版档案](plates.csv) 包含 35 件新增图像和 15 件沿用图像。逐件记录作者、条款、原件网址、像素及哈希。点击跨页版图片可进入相关记录。第 183 页的方格依据[文泉驿统计](https://wenq.org/legacy/index.cgi?action=browse&id=Stat1&revision=1)。
+- 第 238 页的 [8 个样本](fashion.json) 取自 Fashion-MNIST 测试集，见 [MIT 许可](fashion-LICENSE)。保留 28 × 28 灰度格，不计入历史图版分辨率。可用 samples.py 加本地测试集压缩文件重建。
+- [20 段音量数据](levels.json) 对应[核听记录](../revision/listening-log.csv)。用 evidence.py 加本地音频目录重算。逐文件验哈希，按建议起听时刻解码，64 格分别求均方根。第 282 页小图抽取其中 24 点。未再上传音频。
+- [左页图稿参数](lens.txt) 按词号排列。图版从 plates.csv 按页读取。其余见 drawings.py。右页颜色分配见 paper.py。第 305 页依据[论文表 24](https://arxiv.org/pdf/2509.14233)。编辑文字请同步检查[校样精修层](../revision/README.md)和[正文目录](../topics.csv)。
 
 ## 重建
 
@@ -25,10 +25,12 @@ python press.py
 python assemble.py
 python catalogue.py
 python verify.py
+python audit.py
 python jacket.py 22
 pdftoppm -singlefile -scale-to 1350 -png build/jacket.pdf jacket
 ```
 
+- audit.py 可加上一版 build/trim.pdf 的备份路径以重做缩图比对。无参数时该列留空。
 - build/print.pdf 供 A4 纵向实际大小、长边翻转、双面试印。每个书页约 176 × 247 毫米。内侧多留装订空间。400 页包含封面与封底。若另做封面，内文页序及空白页由印厂另行确认。
 - build/spread.pdf 为 201 屏。封面、封底各一屏，内页按偶数页在左排列。第 2 页、各篇目录、词条号、史料与索引均可跳转。
 - build/jacket.pdf 使用命令末尾指定的书脊毫米数。22 只是试排值。实印纸厚、折手、书脊、出血、色彩和图片使用范围应在印前复核。当前文件为桌面打样，不含印厂拼版。
