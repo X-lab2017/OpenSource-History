@@ -1,0 +1,120 @@
+pic v2 纸带阅读器 1948年，W.Renwick
+pic 33 霍珀 1984年肖像
+cells 3 103 49 搬家后，地址相差一百格
+pic 0 IBM·704 1957年航空计算
+pic 47 PDP-1 2014年展陈
+batches 12 4 全年记录 每批四个月
+fork 一套工具 按地区查 按产品查
+pair 客户 报表条件 厂商 工具本身
+sheets RFC1 RFC2 主机软件
+split 整笔租金 设备费 程序另计
+pic 88 里奇 2011年颁奖活动
+fork 排队规则 甲机驱动 乙机驱动
+circuit 电路 元件 模型
+grid 32 8 6 已运行 32人中有6人
+pic v11 牛郎星8800 2009年馆藏照
+sheets 源码 评注 2066
+sheets 安装 分发 磁带上的两张标签
+relay 甲校 乙校 丙校
+fork 复制 装入内存 交给别人
+gate 卡纸 通知用户 缺代码
+fork 招募信 捐设备 写程序
+pair 旧系统 试用工具 新系统 移入工具
+fork 编辑器 网络取得 付费寄带
+build 编辑 评语 页码
+money 150 15 磁带 手册
+rights 四项自由
+math 3+8 11 3×8 24
+bars 256 640 内存容量 千字节
+both 请求与反馈
+response 对应源码
+pair 早期BSD 另查许可 Net/1 网络代码
+timing 写入 等待时编译
+fork 试用者 寄回改法 报告失败
+keys Shift 2
+relay 软盘 内存 硬盘
+pic 77 首台Web服务器 2005年展陈
+merge 词典程序 词库 查到词
+fork Lua 排列表格 重复操作
+pair 旧底本 原有改动 新底本 逐项迁移
+merge 甲改开放日 乙改开放日 同一行
+relay 读说明 补一步 保存
+fork 软件包 文件清单 依赖清单
+sheets 来信 回信 程序出错
+fork 打开文件 输入命令 用鼠标选
+pair 年份 两位 年份 四位
+relay 取信 转交 投递
+fork 项目成员 分设下载点 审查改动
+fork 绘图工具 随系统分发 单独分发
+pair 用户 免费使用 开发者 取得源码
+sheets 会前 会后 聚会报道
+merge 工具甲 工具乙 同一许可
+gate 仅供教学 照相馆 用途受限
+relay 草案 评议 修订
+fork 红帽系统 自行下载 买盒装版
+pair 基金会 接收捐赠 项目 审查代码
+glyph 融 镕 róng
+build 源码 网页 邮件
+relay 查封套 改年份 列出处
+merge 逐页校正 统一译名 合稿
+pair 数值 50 公式重算 55
+relay 标识 摘要 条文
+ubuntu 安全更新
+relay 收藏夹 导入 书签
+road 平交 上跨
+merge 改街名 改路口 合并两栏
+pixel 星期日
+gate 改大字号 装入设备 认证受阻
+merge 制造商 用户 资料站
+relay 远程使用 取回 改版源码
+relay 翻译 辨地名 定位
+web 两种样式交错
+fork 托管平台 代码历史 讨论记录
+fork 拍摄请求 甲机镜头 乙机镜头
+clock 15 分钟 延误门槛
+pic 114 Raven1 伯克利实验室
+fork 云平台 Nova计算 Swift存储
+sheets 12月31日 1月1日 跨年测试
+fork 共同源码 原项目 新项目
+pins 插座 孔位
+relay 评审 编目录 链接原文
+ruler 24 毫米
+fraction 四分之三
+merge 环境甲 环境乙 共用内核
+relay kaiyuan 候选词 开源
+delay 更新步骤示意
+grid 3 3 2 少一份 目标为三份
+grid 3 3 2 约2/3 曾用于重写
+grid 7 7 6 六万训练 一万测试
+gate 安装 依赖包 已撤下
+relay 抢救 入藏 开放检索
+half 3 兼职岗位
+pair 公司 授权贡献 项目 审查改动
+pair 对事 指出错误 对人 评价作者
+relay 交接 引入依赖 通报
+money 200 2400 月额（美元） 年额（美元）
+units 登记与两次随访
+fork 未见记录 没有复核 工具未检出
+pair 1.0 无屏 2.0 增加带屏
+relay 提议 表决 实施
+pair 宗教读物 译文测试 疫情问卷 实际使用
+relay 登记 留档 回查
+merge 天气应用 客流应用 共用依赖
+build 代码 商标 基础设施
+sheets 4月7日 4月8日 1923年盛花日订正
+gate 目录网址 原图 地址失效
+merge 各地语料 共同算力 BLOOM
+seq 字幕与原声核对
+times 16 154 2464 训练存档
+pair 参数 650亿 显存 48GB
+sheets 6月 7月 统计与发布
+pair 按网址 10份 按正文 或仅1份
+funnel 约九万 2294
+bars 30 100 可见代码 行
+build 数据信息 代码 参数
+pair 性能 接近 来源 待查
+merge 原有能力 教师示范 学生模型
+diverge 预估 实测
+duo 六种写法两个方向
+relay 查工具 填车次 取结果
+relay 当地语料 训练 出题
