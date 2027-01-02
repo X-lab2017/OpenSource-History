@@ -11,6 +11,7 @@
 
 | 想读什么 | 入口 |
 |---|---|
+| 读第二本书的规划 | [《开源究竟改变了什么》全书思想体系、学科结构与原创命题规划](research/book-two/README.md) · [十科五题](research/book-two/matrix.csv) · [160 页逐页审读](research/book-two/pages.tsv) |
 | 按学科读思想史 | [全球开源思想史 · 十大学科、经典文献与核心命题](research/intellectual-history/README.md) |
 | 阅读纸书版、校订全书 | [400 页编辑源文件与构建说明](edition/README.md) · [八篇 120 题与史料页码](edition/catalog.md) · [资料出处](edition/sources.csv) |
 | 通读八篇 120 题 | [从程序共享到人工智能](narrative/README.md) · [序章　开源是在哪一天诞生的？](narrative/start.md) · [跨篇阅读](narrative/paths.md) · [百科与史料](narrative/sources.md) · [选题对照](narrative/review.csv) |
